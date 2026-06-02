@@ -95,7 +95,7 @@ export default function WhyUs() {
             </div>
 
             <p className="text-slate-600 dark:text-gray-400 mt-8 leading-relaxed">
-              Established in 1986, Sedvik Industries has been designing and manufacturing precision rollforming machines for India's most demanding industrial applications. Our founder brings 18+ years of experience from DEMAG AG and Tube Products of India — engineering excellence built into every machine we produce.
+              Established in 1986, Sedvik Industries has been designing and manufacturing precision rollforming machines for India&apos;s most demanding industrial applications. Our founder brings 18+ years of experience from DEMAG AG and Tube Products of India — engineering excellence built into every machine we produce.
             </p>
           </div>
 

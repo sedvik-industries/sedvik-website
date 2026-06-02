@@ -43,7 +43,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
       try {
         localStorage.setItem("sedvik-theme", next);
-      } catch (_) {}
+      } catch {}
 
       return next;
     });
