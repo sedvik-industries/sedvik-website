@@ -371,4 +371,4 @@ export function getProduct(slug: string): Product | undefined {
   return products.find((p) => p.slug === slug);
 }
 
-export const categories = [...new Set(products.map((p) => p.category))];
+export const categories = Array.from(new Set(products.map((p) => p.category)));
