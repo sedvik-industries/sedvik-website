@@ -1,0 +1,143 @@
+"use client";
+
+import { useRef, useEffect, useState } from "react";
+import { motion, useInView } from "framer-motion";
+
+const stats = [
+  { value: 38, suffix: "+", label: "Years Experience" },
+  { value: 300, suffix: "+", label: "Machines Delivered" },
+  { value: 20, suffix: "+", label: "Years Global Export" },
+  { value: 50, suffix: "+", label: "Machine Types Built" },
+];
+
+const capabilities = [
+  "COPRA software (dataM, Germany) for roll tooling design",
+  "In-house CNC turning centers for precision manufacturing",
+  "Experienced CAD designers using current computer technology",
+  "Simple to highly sophisticated rollforming machine design",
+  "Greenhouse channels with 15+ year color-coated life",
+  "Embossed rolling shutters — first of its kind in India",
+  "Guard rail machines to international highway standards",
+  "Lock joint sections, crimping and roofing machines",
+];
+
+function Counter({ value, suffix, decimals = 0 }: { value: number; suffix: string; decimals?: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true });
+  const [displayed, setDisplayed] = useState(0);
+
+  useEffect(() => {
+    if (!inView) return;
+    const duration = 1500;
+    const start = Date.now();
+    const tick = () => {
+      const elapsed = Date.now() - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setDisplayed(eased * value);
+      if (progress < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }, [inView, value]);
+
+  return (
+    <span ref={ref}>
+      {decimals > 0 ? displayed.toFixed(decimals) : Math.floor(displayed)}
+      {suffix}
+    </span>
+  );
+}
+
+export default function WhyUs() {
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInView(ref, { once: true, margin: "-80px" });
+
+  return (
+    <section
+      id="why-us"
+      className="bg-white dark:bg-[#0A0A0A] py-24 lg:py-32"
+      aria-labelledby="why-us-heading"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
+          {/* Left column */}
+          <div className="lg:pr-16 lg:border-r border-slate-200 dark:border-[#1F2937]">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="block w-8 h-px bg-blue-600" />
+              <span className="text-blue-500 text-xs font-bold tracking-[0.3em] uppercase">Why Sedvik</span>
+            </div>
+
+            <h2
+              id="why-us-heading"
+              className="font-display text-5xl lg:text-7xl text-slate-900 dark:text-white mb-12 leading-none"
+            >
+              THE SEDVIK ADVANTAGE
+            </h2>
+
+            {/* Stats grid */}
+            <div ref={ref} className="grid grid-cols-2 gap-px bg-slate-200 dark:bg-[#1F2937]">
+              {stats.map((stat, i) => (
+                <motion.div
+                  key={stat.label}
+                  initial={{ opacity: 0 }}
+                  animate={inView ? { opacity: 1 } : {}}
+                  transition={{ delay: i * 0.15 }}
+                  className="bg-white dark:bg-[#0A0A0A] p-6"
+                >
+                  <div className="font-display text-4xl lg:text-5xl text-blue-600 mb-1">
+                    <Counter value={stat.value} suffix={stat.suffix} decimals={stat.value % 1 !== 0 ? 1 : 0} />
+                  </div>
+                  <div className="text-slate-500 dark:text-gray-500 text-xs tracking-widest uppercase">
+                    {stat.label}
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+
+            <p className="text-slate-600 dark:text-gray-400 mt-8 leading-relaxed">
+              Established in 1986, Sedvik Industries has been designing and manufacturing precision rollforming machines for India's most demanding industrial applications. Our founder brings 18+ years of experience from DEMAG AG and Tube Products of India — engineering excellence built into every machine we produce.
+            </p>
+          </div>
+
+          {/* Right column */}
+          <div className="lg:pl-16 mt-12 lg:mt-0">
+            <div className="sticky top-24">
+              <h3 className="font-display text-3xl text-slate-900 dark:text-white mb-8">
+                TECHNICAL CAPABILITIES
+              </h3>
+              <ul className="space-y-0" role="list">
+                {capabilities.map((item, i) => (
+                  <motion.li
+                    key={item}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={inView ? { opacity: 1, x: 0 } : {}}
+                    transition={{ delay: 0.3 + i * 0.06 }}
+                    className="flex items-start gap-4 py-4 border-b border-slate-200 dark:border-[#1F2937] last:border-0"
+                  >
+                    <span className="mt-1 flex-shrink-0 w-5 h-5 bg-blue-600/10 border border-blue-600/30 flex items-center justify-center">
+                      <svg className="w-3 h-3 text-blue-500" viewBox="0 0 12 12" fill="currentColor">
+                        <path d="M10.28 1.28L3.989 8.575 1.695 6.28A1 1 0 00.281 7.695l3 3a1 1 0 001.414 0l7-8a1 1 0 10-1.414-1.414z" />
+                      </svg>
+                    </span>
+                    <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{item}</span>
+                  </motion.li>
+                ))}
+              </ul>
+
+              <div className="mt-8 flex gap-3 flex-wrap">
+                {["Est. 1986", "COPRA Certified", "Global Exports"].map((cert) => (
+                  <span
+                    key={cert}
+                    className="text-xs font-mono text-slate-500 dark:text-gray-500 border border-slate-200 dark:border-[#1F2937] px-3 py-1.5"
+                  >
+                    {cert}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
