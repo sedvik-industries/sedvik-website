@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import QuoteModal from "@/components/QuoteModal";
@@ -57,6 +58,23 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             </p>
           </div>
         </section>
+
+        {/* ── Product Image ── */}
+        {product.image && (
+          <div className="border-b border-slate-200 dark:border-[#1F2937]">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+              <div className="relative w-full h-64 sm:h-80 lg:h-[420px] overflow-hidden bg-slate-100 dark:bg-[#111827]">
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className="object-cover"
+                  priority
+                />
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* ── Main Content ── */}
         <section className="py-16 lg:py-20">

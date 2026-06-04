@@ -6,6 +6,7 @@ export type Product = {
   category: string;
   tagline: string;
   description: string;
+  image?: string;
   specs: ProductSpec[];
   features: string[];
   applications: string[];
@@ -18,6 +19,7 @@ export const products: Product[] = [
     name: "Standard Roll Forming Machine",
     category: "Roll Forming Machines",
     tagline: "Precision rollforming for any section profile",
+    image: "/products/standard-roll-forming-machine.jpg",
     description:
       "Sedvik's Standard Roll Forming Machine is a fully automatic, heavy-duty machine designed for precision rollforming of a wide range of structural section profiles. Built with mild steel construction and CNC-machined components, each machine is designed using COPRA roll tooling software (dataM, Germany) to meet exact customer specifications. From simple C/Z sections to highly sophisticated custom profiles, these machines deliver consistent accuracy and high output across every production run.",
     specs: [
@@ -48,6 +50,7 @@ export const products: Product[] = [
     name: "Roofing Roll Forming Machine",
     category: "Roll Forming Machines",
     tagline: "High-speed trapezoidal roofing sheet production",
+    image: "/products/roofing-roll-forming-machine.jpg",
     description:
       "A purpose-built fully automatic rollforming machine for producing trapezoidal and corrugated roofing profiles at high speed. Featuring 18 forming stations and an automatic cut-to-length system, this machine handles GI and colour-coated steel for residential, industrial, and agricultural roofing applications. Designed and manufactured at Sedvik's Peenya, Bangalore facility to deliver reliable, high-output roofing sheet production.",
     specs: [
@@ -78,6 +81,7 @@ export const products: Product[] = [
     name: "Door Frame Roll Forming Machine",
     category: "Roll Forming Machines",
     tagline: "Dedicated rollforming for steel door frame sections",
+    image: "/products/door-frame-roll-forming-machine.jpg",
     description:
       "A specialised rollforming machine designed and built for the continuous production of steel door frame sections from mild steel coil stock. Engineered to produce consistently dimensioned door frame profiles, this machine is used by door frame manufacturers across India. Configurable to single or double rabbet profiles as per customer drawing, it delivers uniform output with minimal operator intervention.",
     specs: [
@@ -108,6 +112,7 @@ export const products: Product[] = [
     name: "Roofing Crimping Machine",
     category: "Crimping Machines",
     tagline: "Semi-automatic cap crimping for corrugated roofing",
+    image: "/products/roofing-crimping-machine.jpg",
     description:
       "The Sedvik Roofing Crimping Machine is a semi-automatic cap crimping machine designed specifically for corrugated roofing sheet profiles. With 18 crimping stations and a forming speed of 8 metres per minute, it handles sheet thicknesses up to 0.6mm with precision. Widely used by roofing contractors and sheet metal fabricators for reliable crimping of installed corrugated roofing systems.",
     specs: [
@@ -137,6 +142,7 @@ export const products: Product[] = [
     name: "Corrugated Sheet Making Machine",
     category: "Crimping Machines",
     tagline: "Fully automatic corrugated sheet production",
+    image: "/products/corrugated-sheet-making-machine.jpg",
     description:
       "A high-capacity fully automatic corrugated sheet making machine with a production capacity of 1 tonne per day. Designed to handle sheet stock from 0.5mm thickness for consistent corrugated profile production, this machine minimises labour requirements while maintaining uniform sheet quality across the full production run. Made in India for Indian manufacturing conditions.",
     specs: [
@@ -167,6 +173,7 @@ export const products: Product[] = [
     name: "Lock Joint Sections",
     category: "Formed Sections",
     tagline: "Precision roll-formed lock joint hollow sections",
+    image: "/products/lock-joint-sections.jpg",
     description:
       "Sedvik's Lock Joint Sections are precision roll-formed hollow sections with integrated lock-joint geometry, manufactured from stainless steel with an anodized silver finish. Designed for curtain rod systems, greenhouse channel frameworks, gutter systems, and general industrial applications requiring a clean-locking hollow profile. Custom lengths and profile dimensions are available to customer drawing.",
     specs: [
@@ -197,6 +204,7 @@ export const products: Product[] = [
     name: "Cold Formed Section",
     category: "Formed Sections",
     tagline: "Custom cold-formed steel sections to specification",
+    image: "/products/cold-formed-section.jpg",
     description:
       "Sedvik manufactures custom cold-formed steel sections using precision rollforming equipment and COPRA-designed tooling. Available in stainless steel with a silver finish, these sections are suitable for machine components, shutter systems, and general industrial rollforming applications. Sections are produced to any profile per customer drawing with tight dimensional tolerances.",
     specs: [
@@ -227,6 +235,7 @@ export const products: Product[] = [
     name: "C Rail Festoon System",
     category: "Rail & Mounting Systems",
     tagline: "Industrial C-rail cable festoon management",
+    image: "/products/c-rail-festoon-system.jpg",
     description:
       "The Sedvik C Rail Festoon System is a roll-formed C-rail profile designed for industrial cable and hose management in overhead festoon systems. Used in cranes, overhead conveyors, and automated machinery to guide and support moving cable loops, the C-rail profile provides a smooth internal track surface compatible with standard festoon trolleys and cable clips.",
     specs: [
@@ -255,6 +264,7 @@ export const products: Product[] = [
     name: "C Channel Solar Mounting Structure",
     category: "Rail & Mounting Systems",
     tagline: "Roll-formed C-channel for solar panel mounting",
+    image: "/products/c-channel-solar-mounting-structure.jpg",
     description:
       "Sedvik's C Channel Solar Mounting Structure is a precision rollformed C-channel section used in fabricating solar panel mounting frameworks. Engineered for structural strength and easy on-site assembly, these sections form the sub-structure for rooftop and ground-mounted photovoltaic solar installations. Available in galvanized finish for outdoor corrosion resistance.",
     specs: [
@@ -285,6 +295,7 @@ export const products: Product[] = [
     name: "Steel Window Frames (GI)",
     category: "Window & Door Frames",
     tagline: "Roll-formed galvanized steel window frame sections",
+    image: "/products/steel-window-frames-gi.jpg",
     description:
       "Sedvik manufactures precision roll-formed steel window frame sections in galvanized iron (GI) as job work for window frame manufacturers and builders. The rectangular frame sections are rollformed from mild steel GI coil to consistent dimensions, ensuring accurate fitment in masonry and structural openings. Available in white finish.",
     specs: [
@@ -313,6 +324,7 @@ export const products: Product[] = [
     name: "Metal Door Frame",
     category: "Window & Door Frames",
     tagline: "Precision roll-formed mild steel door frames",
+    image: "/products/metal-door-frame.png",
     description:
       "Sedvik's Metal Door Frames are precision rollformed from 1mm mild steel, producing consistent rectangular door frame sections for commercial and outdoor applications. The sliding style profile is suitable for both single and double door installations. Manufactured at our Peenya, Bangalore facility and available in custom sizes to suit site requirements.",
     specs: [
@@ -342,6 +354,7 @@ export const products: Product[] = [
     name: "GI Window Frame",
     category: "Window & Door Frames",
     tagline: "Galvanized rectangular window frame sections",
+    image: "/products/gi-window-frame.jpg",
     description:
       "Precision rollformed GI window frame sections in a rectangular profile with 1mm frame thickness. Available in gray finish, these sections are suitable for residential and commercial window systems requiring a galvanized corrosion-resistant frame. Produced at Sedvik's Bangalore facility to consistent dimensional tolerances across every production run.",
     specs: [
