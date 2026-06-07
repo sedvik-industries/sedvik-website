@@ -65,7 +65,9 @@ export default function Products() {
                         src={product.image}
                         alt={product.name}
                         fill
-                        className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105"
+                        className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 object-cover ${
+                          product.slug === "custom-rollforming-sections" ? "object-top" : "object-center"
+                        }`}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
                       {/* Subtle dark overlay that lightens on hover */}
