@@ -16,35 +16,6 @@ export const products: Product[] = [
 
   // ── Sections & Profiles ──────────────────────────────────────────
   {
-    slug: "door-frame-section",
-    name: "Door Frame Section",
-    category: "Sections & Profiles",
-    tagline: "Precision roll-formed steel door frame sections",
-    image: "/products/door-frame-roll-forming-machine.jpg",
-    description:
-      "Sedvik manufactures precision roll-formed steel door frame sections from mild steel coil stock, supplying door frame manufacturers and builders across India. Engineered to produce consistently dimensioned profiles for single and double rabbet door frames, these sections ensure accurate fitment in masonry and structural openings. Available as job work rollforming to customer drawing.",
-    specs: [
-      { label: "Material", value: "Mild Steel" },
-      { label: "Profile", value: "As per drawing" },
-      { label: "Type", value: "Roll Formed Section" },
-      { label: "Availability", value: "Job Work" },
-      { label: "Origin", value: "Made in India" },
-    ],
-    features: [
-      "Rollformed to customer's door frame profile drawing",
-      "Consistent dimensional accuracy for uniform door fit",
-      "Suitable for single and double rabbet door profiles",
-      "Mild steel for structural rigidity and long service life",
-      "Available as job work rollforming service",
-    ],
-    applications: [
-      "Residential building door frame manufacturing",
-      "Commercial building door frame production",
-      "Industrial facility entrance door systems",
-      "Pre-hung door set manufacturing lines",
-    ],
-  },
-  {
     slug: "custom-rollforming-sections",
     name: "Custom Rollforming Sections",
     category: "Sections & Profiles",
