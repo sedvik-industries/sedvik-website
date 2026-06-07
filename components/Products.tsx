@@ -2,113 +2,157 @@
 
 import Link from "next/link";
 import { useRef } from "react";
+import type { ReactNode } from "react";
 import { motion, useInView } from "framer-motion";
 import { products } from "@/lib/products";
 
 /* ── Per-product SVG cross-section illustrations ── */
 function ProfileIcon({ slug }: { slug: string }) {
-  const icons: Record<string, React.ReactNode> = {
-    "standard-roll-forming-machine": (
-      <svg viewBox="0 0 140 70" fill="none" stroke="#1D6BE5" strokeWidth="2" className="w-full h-full max-w-[140px]">
-        <ellipse cx="48" cy="22" rx="22" ry="14" />
-        <ellipse cx="48" cy="22" rx="14" ry="8" stroke="#3B82F6" strokeWidth="0.5" />
-        <ellipse cx="92" cy="48" rx="22" ry="14" />
-        <ellipse cx="92" cy="48" rx="14" ry="8" stroke="#3B82F6" strokeWidth="0.5" />
-        <path d="M10 34 Q48 30 92 36 L130 32" stroke="#3B82F6" strokeWidth="1.5" strokeDasharray="4 2" />
+  const icons: Record<string, ReactNode> = {
+
+    /* Custom Rollforming Sections — multi-profile showcase */
+    "custom-rollforming-sections": (
+      <svg viewBox="0 0 160 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[160px]">
+        {/* C-channel */}
+        <path d="M10 12 L10 58 L40 58" />
+        <path d="M10 12 L40 12" />
+        {/* Z-section */}
+        <path d="M55 12 L85 12 L85 40 L115 40 L115 58" strokeLinecap="square" />
+        {/* Hat channel */}
+        <path d="M122 58 L122 40 L132 40 L132 20 L148 20 L148 40 L158 40 L158 58" />
+        <line x1="10" y1="64" x2="158" y2="64" stroke="#3B82F6" strokeWidth="0.5" strokeDasharray="3 3" />
       </svg>
     ),
-    "roofing-roll-forming-machine": (
-      <svg viewBox="0 0 140 60" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[140px]">
-        <path d="M5 48 L22 48 L30 18 L45 18 L53 48 L70 48 L78 18 L93 18 L101 48 L118 48 L126 18 L135 18" />
-        <path d="M5 52 L22 52 L30 22 L45 22 L53 52 L70 52 L78 22 L93 22 L101 52 L118 52 L126 22 L135 22" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="5" y1="56" x2="135" y2="56" stroke="#1F2937" strokeWidth="1" />
+
+    /* C Rail Festoon Sections — C-rail with trolley wheel */
+    "c-rail-festoon-sections": (
+      <svg viewBox="0 0 130 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[130px]">
+        {/* C-rail profile */}
+        <path d="M90 10 L20 10 L20 60 L90 60" />
+        <path d="M85 17 L27 17 L27 53 L85 53" stroke="#3B82F6" strokeWidth="0.5" />
+        {/* Trolley wheel inside rail */}
+        <circle cx="55" cy="35" r="10" stroke="#3B82F6" strokeWidth="1.2" />
+        <circle cx="55" cy="35" r="4"  stroke="#3B82F6" strokeWidth="1" />
+        {/* Cable lines */}
+        <line x1="55" y1="45" x2="55" y2="60" stroke="#3B82F6" strokeWidth="0.8" strokeDasharray="3 2" />
+        <line x1="55" y1="60" x2="40" y2="68" stroke="#3B82F6" strokeWidth="0.8" strokeDasharray="3 2" />
+        <line x1="55" y1="60" x2="70" y2="68" stroke="#3B82F6" strokeWidth="0.8" strokeDasharray="3 2" />
       </svg>
     ),
-    "door-frame-roll-forming-machine": (
-      <svg viewBox="0 0 100 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
-        <rect x="12" y="8" width="76" height="64" />
-        <rect x="20" y="16" width="60" height="48" stroke="#3B82F6" strokeWidth="0.5" />
-        <path d="M12 28 L4 28 L4 40 L12 40" />
-        <path d="M88 40 L96 40 L96 52 L88 52" />
-        <line x1="12" y1="76" x2="88" y2="76" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="12" y1="73" x2="12" y2="79" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="88" y1="73" x2="88" y2="79" stroke="#3B82F6" strokeWidth="0.5" />
+
+    /* Solar Mounting Sections — angled panel on C-channel */
+    "solar-mounting-sections": (
+      <svg viewBox="0 0 150 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="round" className="w-full h-full max-w-[150px]">
+        {/* Ground rail */}
+        <line x1="10" y1="62" x2="140" y2="62" strokeWidth="2" />
+        {/* Two C-channel uprights */}
+        <path d="M30 62 L30 38 L22 38" strokeLinecap="square" />
+        <path d="M30 62 L30 38 L38 38" strokeLinecap="square" />
+        <path d="M100 62 L100 26 L92 26" strokeLinecap="square" />
+        <path d="M100 62 L100 26 L108 26" strokeLinecap="square" />
+        {/* Solar panel surface */}
+        <line x1="28" y1="37" x2="102" y2="25" strokeWidth="2.5" />
+        {/* Panel cell lines */}
+        <line x1="46" y1="34" x2="47" y2="28" stroke="#3B82F6" strokeWidth="0.8" />
+        <line x1="63" y1="32" x2="64" y2="26" stroke="#3B82F6" strokeWidth="0.8" />
+        <line x1="80" y1="30" x2="81" y2="24" stroke="#3B82F6" strokeWidth="0.8" />
+        {/* Sun rays */}
+        <circle cx="130" cy="18" r="6" stroke="#3B82F6" strokeWidth="1" />
+        <line x1="130" y1="8"  x2="130" y2="5"  stroke="#3B82F6" strokeWidth="1" />
+        <line x1="138" y1="10" x2="140" y2="8"  stroke="#3B82F6" strokeWidth="1" />
+        <line x1="140" y1="18" x2="143" y2="18" stroke="#3B82F6" strokeWidth="1" />
       </svg>
     ),
-    "roofing-crimping-machine": (
-      <svg viewBox="0 0 140 60" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="round" className="w-full h-full max-w-[140px]">
-        <path d="M5 30 C15 10 25 10 35 30 C45 50 55 50 65 30 C75 10 85 10 95 30 C105 50 115 50 125 30 C132 15 137 15 140 22" />
-        <path d="M5 34 C15 14 25 14 35 34 C45 54 55 54 65 34 C75 14 85 14 95 34 C105 54 115 54 125 34" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="5" y1="56" x2="135" y2="56" stroke="#1F2937" strokeWidth="1" />
+
+    /* Security Fencing — vertical palisade bars with top spikes */
+    "security-fencing": (
+      <svg viewBox="0 0 150 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="round" className="w-full h-full max-w-[150px]">
+        {/* Top and bottom rails */}
+        <line x1="8"  y1="20" x2="142" y2="20" strokeWidth="2" />
+        <line x1="8"  y1="54" x2="142" y2="54" strokeWidth="2" />
+        {/* Palisade uprights with pointed tops */}
+        {[18, 36, 54, 72, 90, 108, 126].map((x) => (
+          <g key={x}>
+            <line x1={x} y1="20" x2={x} y2="62" />
+            <polygon points={`${x},8 ${x-5},20 ${x+5},20`} fill="#1D6BE5" opacity="0.7" />
+          </g>
+        ))}
       </svg>
     ),
-    "corrugated-sheet-making-machine": (
-      <svg viewBox="0 0 140 60" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="round" className="w-full h-full max-w-[140px]">
-        <path d="M5 20 C15 6 25 6 35 20 C45 34 55 34 65 20 C75 6 85 6 95 20 C105 34 115 34 125 20" />
-        <path d="M5 32 C15 18 25 18 35 32 C45 46 55 46 65 32 C75 18 85 18 95 32 C105 46 115 46 125 32" stroke="#3B82F6" strokeWidth="0.5" />
-        <path d="M5 44 C15 30 25 30 35 44 C45 58 55 58 65 44 C75 30 85 30 95 44" stroke="#3B82F6" strokeWidth="0.5" opacity="0.4" />
+
+    /* Weather Strip — thin seal profile cross-section */
+    "weather-strip": (
+      <svg viewBox="0 0 150 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[150px]">
+        {/* Door/frame edge */}
+        <rect x="8" y="10" width="18" height="50" />
+        {/* Steel carrier strip */}
+        <rect x="26" y="22" width="50" height="8" strokeWidth="2" />
+        <rect x="26" y="22" width="50" height="8" fill="#1D6BE5" fillOpacity="0.08" />
+        {/* Rubber seal bulb */}
+        <ellipse cx="100" cy="26" rx="22" ry="12" stroke="#3B82F6" strokeWidth="1.5" />
+        <ellipse cx="100" cy="26" rx="12" ry="6"  stroke="#3B82F6" strokeWidth="0.6" />
+        {/* Seal lip */}
+        <path d="M76 26 Q68 35 60 40 Q55 43 55 50" stroke="#3B82F6" strokeWidth="1.2" strokeLinecap="round" />
+        {/* Compression arrows */}
+        <line x1="128" y1="26" x2="120" y2="26" stroke="#3B82F6" strokeWidth="0.8" markerEnd="url(#a)" />
+        <line x1="8"   y1="26" x2="16"  y2="26" stroke="#3B82F6" strokeWidth="0.8" />
       </svg>
     ),
-    "lock-joint-sections": (
-      <svg viewBox="0 0 100 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
-        <rect x="15" y="12" width="70" height="56" />
-        <rect x="20" y="17" width="60" height="46" stroke="#3B82F6" strokeWidth="0.5" />
-        <path d="M15 20 L8 20 L8 26 L15 26" />
-        <path d="M85 54 L92 54 L92 60 L85 60" />
-        <line x1="15" y1="74" x2="85" y2="74" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="15" y1="71" x2="15" y2="77" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="85" y1="71" x2="85" y2="77" stroke="#3B82F6" strokeWidth="0.5" />
+
+    /* CNC Wiper Sections — guideway with wiper scraper */
+    "cnc-machines-wiper-sections": (
+      <svg viewBox="0 0 150 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[150px]">
+        {/* Machine guideway base */}
+        <rect x="10" y="42" width="130" height="16" />
+        {/* Dovetail rail on top */}
+        <path d="M10 42 L25 28 L125 28 L140 42" />
+        <path d="M25 28 L30 22 L120 22 L125 28" stroke="#3B82F6" strokeWidth="0.8" />
+        {/* Wiper carrier block */}
+        <rect x="55" y="10" width="40" height="18" strokeWidth="2" />
+        <rect x="57" y="12" width="36" height="14" stroke="#3B82F6" strokeWidth="0.5" />
+        {/* Wiper blade tip */}
+        <path d="M55 28 L48 34 L55 34" strokeLinecap="round" />
+        <path d="M95 28 L102 34 L95 34" strokeLinecap="round" />
+        {/* Swarf particles being wiped */}
+        <circle cx="36" cy="32" r="2" fill="#3B82F6" opacity="0.5" />
+        <circle cx="42" cy="28" r="1.5" fill="#3B82F6" opacity="0.4" />
+        <circle cx="30" cy="36" r="1" fill="#3B82F6" opacity="0.3" />
       </svg>
     ),
-    "cold-formed-section": (
-      <svg viewBox="0 0 100 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
-        <path d="M75 10 L20 10 L20 70 L75 70" />
-        <path d="M70 17 L27 17 L27 63 L70 63" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="10" y1="40" x2="20" y2="40" stroke="#3B82F6" strokeWidth="0.5" strokeDasharray="2 2" />
-      </svg>
-    ),
-    "c-rail-festoon-system": (
-      <svg viewBox="0 0 120 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[120px]">
-        <path d="M85 15 L25 15 L25 65 L85 65" />
-        <path d="M80 22 L32 22 L32 58 L80 58" stroke="#3B82F6" strokeWidth="0.5" />
-        <circle cx="55" cy="40" r="8" stroke="#3B82F6" strokeWidth="0.8" />
-        <circle cx="55" cy="40" r="3" stroke="#3B82F6" strokeWidth="0.8" />
-        <line x1="25" y1="40" x2="32" y2="40" stroke="#3B82F6" strokeWidth="0.5" strokeDasharray="2 2" />
-      </svg>
-    ),
-    "c-channel-solar-mounting-structure": (
-      <svg viewBox="0 0 140 70" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[140px]">
-        <path d="M38 22 L14 22 L14 48 L38 48" />
-        <rect x="42" y="14" width="88" height="42" strokeWidth="1.5" />
-        <line x1="62" y1="14" x2="62" y2="56" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="82" y1="14" x2="82" y2="56" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="102" y1="14" x2="102" y2="56" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="122" y1="14" x2="122" y2="56" stroke="#3B82F6" strokeWidth="0.5" />
-      </svg>
-    ),
+
+    /* Steel Window Frames GI — four-pane window */
     "steel-window-frames-gi": (
-      <svg viewBox="0 0 100 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
-        <rect x="8" y="8" width="84" height="64" />
-        <rect x="15" y="15" width="70" height="50" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="50" y1="8" x2="50" y2="72" strokeWidth="1.5" />
-        <line x1="8" y1="40" x2="92" y2="40" strokeWidth="1.5" />
+      <svg viewBox="0 0 110 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[110px]">
+        {/* Outer frame */}
+        <rect x="8" y="8" width="94" height="64" strokeWidth="2" />
+        {/* Inner frame reveal */}
+        <rect x="13" y="13" width="84" height="54" stroke="#3B82F6" strokeWidth="0.6" />
+        {/* Vertical mullion */}
+        <line x1="55" y1="8"  x2="55" y2="72" strokeWidth="2" />
+        {/* Horizontal transom */}
+        <line x1="8"  y1="40" x2="102" y2="40" strokeWidth="2" />
+        {/* Glazing shimmer lines */}
+        <line x1="22" y1="18" x2="48" y2="36" stroke="#3B82F6" strokeWidth="0.5" opacity="0.5" />
+        <line x1="62" y1="18" x2="88" y2="36" stroke="#3B82F6" strokeWidth="0.5" opacity="0.5" />
       </svg>
     ),
+
+    /* Metal Door Frame — door frame with handle */
     "metal-door-frame": (
-      <svg viewBox="0 0 100 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
-        <rect x="10" y="5" width="80" height="70" />
-        <rect x="18" y="13" width="64" height="54" stroke="#3B82F6" strokeWidth="0.5" />
-        <path d="M10 24 L4 24 L4 32 L10 32" />
-        <line x1="10" y1="75" x2="90" y2="75" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="10" y1="72" x2="10" y2="78" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="90" y1="72" x2="90" y2="78" stroke="#3B82F6" strokeWidth="0.5" />
-      </svg>
-    ),
-    "gi-window-frame": (
-      <svg viewBox="0 0 100 80" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
-        <rect x="8" y="8" width="84" height="64" />
-        <rect x="15" y="15" width="70" height="50" stroke="#3B82F6" strokeWidth="0.5" />
-        <line x1="50" y1="8" x2="50" y2="72" strokeWidth="1.5" />
+      <svg viewBox="0 0 100 85" fill="none" stroke="#1D6BE5" strokeWidth="2" strokeLinecap="square" className="w-full h-full max-w-[100px]">
+        {/* Outer frame */}
+        <path d="M14 80 L14 8 L86 8 L86 80" />
+        {/* Inner reveal */}
+        <path d="M20 80 L20 14 L80 14 L80 80" stroke="#3B82F6" strokeWidth="0.6" />
+        {/* Frame section detail left */}
+        <rect x="10" y="8" width="10" height="72" stroke="#3B82F6" strokeWidth="0.4" />
+        {/* Frame section detail right */}
+        <rect x="80" y="8" width="10" height="72" stroke="#3B82F6" strokeWidth="0.4" />
+        {/* Door handle */}
+        <circle cx="72" cy="46" r="3" stroke="#3B82F6" strokeWidth="1.2" />
+        <line x1="72" y1="43" x2="72" y2="38" stroke="#3B82F6" strokeWidth="1.2" />
+        {/* Floor line */}
+        <line x1="6" y1="80" x2="94" y2="80" strokeWidth="1.5" />
       </svg>
     ),
   };
@@ -141,7 +185,7 @@ export default function Products() {
             id="products-heading"
             className="font-display text-5xl lg:text-7xl text-slate-900 dark:text-white max-w-2xl"
           >
-            MACHINES BUILT TO YOUR EXACT REQUIREMENT
+            PRODUCTS BUILT TO YOUR EXACT REQUIREMENT
           </h2>
           <p className="text-slate-500 dark:text-gray-500 text-sm max-w-xs leading-relaxed lg:text-right">
             From standard rollforming machines to highly sophisticated custom systems — designed using COPRA software and manufactured in-house at Bangalore.
