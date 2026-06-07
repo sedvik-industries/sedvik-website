@@ -80,12 +80,6 @@ export default function Products() {
                     </div>
                   )}
 
-                  {/* Category badge — floats on image */}
-                  <div className="absolute top-3 left-3 z-10">
-                    <span className="text-xs font-mono text-white bg-black/50 backdrop-blur-sm px-2 py-1 border border-white/20">
-                      {product.category}
-                    </span>
-                  </div>
                 </div>
 
                 {/* ── Text content ── */}

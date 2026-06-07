@@ -69,12 +69,6 @@ export default function Machines() {
                   {/* Subtle overlay */}
                   <div className="absolute inset-0 bg-black/25 group-hover:bg-black/10 transition-colors duration-300" />
 
-                  {/* Badge — floats on image */}
-                  <div className="absolute top-3 left-3 z-10">
-                    <span className="text-xs font-mono text-white bg-black/50 backdrop-blur-sm px-2 py-1 border border-white/20">
-                      Roll Forming Machine
-                    </span>
-                  </div>
                 </div>
 
                 {/* ── Text content ── */}
