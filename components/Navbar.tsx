@@ -59,10 +59,12 @@ export default function Navbar() {
           {/* Logo */}
           <a
             href="#"
-            className="font-display text-3xl lg:text-4xl text-slate-900 dark:text-white tracking-wider hover:text-blue-600 dark:hover:text-blue-500 transition-colors"
+            className={`font-display text-3xl lg:text-4xl tracking-wider transition-colors duration-300 hover:text-blue-500 ${
+              scrolled ? "text-slate-900 dark:text-white" : "text-white"
+            }`}
             aria-label="Sedvik Industries — Home"
           >
-            SED<span className="text-blue-600">VIK</span>
+            SED<span className="text-blue-500">VIK</span>
           </a>
 
           {/* Desktop nav links */}
@@ -71,7 +73,11 @@ export default function Navbar() {
               <li key={link.label}>
                 <a
                   href={link.href}
-                  className="text-sm font-semibold tracking-widest uppercase text-slate-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white transition-colors duration-200"
+                  className={`text-sm font-semibold tracking-widest uppercase transition-colors duration-200 ${
+                    scrolled
+                      ? "text-slate-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white"
+                      : "text-white/70 hover:text-white"
+                  }`}
                 >
                   {link.label}
                 </a>
@@ -85,7 +91,11 @@ export default function Navbar() {
             <button
               onClick={toggle}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-              className="w-9 h-9 flex items-center justify-center border border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 hover:border-blue-600 dark:hover:border-blue-500 transition-colors duration-200"
+              className={`w-9 h-9 flex items-center justify-center border transition-colors duration-200 hover:text-blue-400 hover:border-blue-500 ${
+                scrolled
+                  ? "border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400"
+                  : "border-white/30 text-white/70"
+              }`}
             >
               {theme === "dark" ? <SunIcon /> : <MoonIcon />}
             </button>
@@ -104,7 +114,11 @@ export default function Navbar() {
             <button
               onClick={toggle}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-              className="w-9 h-9 flex items-center justify-center border border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-200"
+              className={`w-9 h-9 flex items-center justify-center border transition-colors duration-200 hover:text-blue-400 hover:border-blue-500 ${
+                scrolled
+                  ? "border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400"
+                  : "border-white/30 text-white/70"
+              }`}
             >
               {theme === "dark" ? <SunIcon /> : <MoonIcon />}
             </button>
@@ -116,19 +130,19 @@ export default function Navbar() {
               aria-expanded={menuOpen}
             >
               <span
-                className={`block w-6 h-0.5 bg-slate-900 dark:bg-white transition-all duration-300 ${
-                  menuOpen ? "rotate-45 translate-y-2" : ""
-                }`}
+                className={`block w-6 h-0.5 transition-all duration-300 ${
+                  scrolled ? "bg-slate-900 dark:bg-white" : "bg-white"
+                } ${menuOpen ? "rotate-45 translate-y-2" : ""}`}
               />
               <span
-                className={`block w-6 h-0.5 bg-slate-900 dark:bg-white transition-all duration-300 ${
-                  menuOpen ? "opacity-0" : ""
-                }`}
+                className={`block w-6 h-0.5 transition-all duration-300 ${
+                  scrolled ? "bg-slate-900 dark:bg-white" : "bg-white"
+                } ${menuOpen ? "opacity-0" : ""}`}
               />
               <span
-                className={`block w-6 h-0.5 bg-slate-900 dark:bg-white transition-all duration-300 ${
-                  menuOpen ? "-rotate-45 -translate-y-2" : ""
-                }`}
+                className={`block w-6 h-0.5 transition-all duration-300 ${
+                  scrolled ? "bg-slate-900 dark:bg-white" : "bg-white"
+                } ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}
               />
             </button>
           </div>
