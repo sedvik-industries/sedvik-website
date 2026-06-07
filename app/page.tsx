@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Capabilities from "@/components/Capabilities";
 import Products from "@/components/Products";
+import Machines from "@/components/Machines";
 import Industries from "@/components/Industries";
 import WhyUs from "@/components/WhyUs";
 import Process from "@/components/Process";
@@ -20,6 +21,7 @@ export default function Home() {
       <main>
         <Hero />
         <Products />
+        <Machines />
         <Capabilities />
         <Industries />
         <Gallery />

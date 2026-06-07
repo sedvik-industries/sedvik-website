@@ -6,6 +6,7 @@ import { useTheme } from "@/components/ThemeProvider";
 
 const navLinks = [
   { label: "Products", href: "/#products" },
+  { label: "Machines", href: "/#machines" },
   { label: "Capabilities", href: "/#capabilities" },
   { label: "Industries", href: "/#industries" },
   { label: "Gallery", href: "/#gallery" },
