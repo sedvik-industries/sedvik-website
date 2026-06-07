@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import FactoryStrip from "@/components/FactoryStrip";
 import Capabilities from "@/components/Capabilities";
 import Products from "@/components/Products";
 import Machines from "@/components/Machines";
@@ -20,6 +21,7 @@ export default function Home() {
       <QuoteModal />
       <main>
         <Hero />
+        <FactoryStrip />
         <Products />
         <Machines />
         <Capabilities />
