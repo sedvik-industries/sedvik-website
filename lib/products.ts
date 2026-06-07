@@ -257,35 +257,6 @@ export const products: Product[] = [
       "Residential exterior door construction",
     ],
   },
-  {
-    slug: "gi-window-frame",
-    name: "GI Window Frame",
-    category: "Window & Door Frames",
-    tagline: "Galvanized rectangular window frame sections",
-    image: "/products/gi-window-frame.jpg",
-    description:
-      "Precision rollformed GI window frame sections in a rectangular profile with 1mm frame thickness. Available in gray finish, these sections are suitable for residential and commercial window systems requiring a galvanized corrosion-resistant frame. Produced at Sedvik's Bangalore facility to consistent dimensional tolerances across every production run.",
-    specs: [
-      { label: "Material", value: "Galvanized Iron" },
-      { label: "Style", value: "Rectangular" },
-      { label: "Color", value: "Gray" },
-      { label: "Thickness", value: "1 mm" },
-      { label: "Origin", value: "Made in India" },
-    ],
-    features: [
-      "Galvanized coating for rust and corrosion resistance",
-      "Rectangular profile for standard window openings",
-      "1mm frame thickness for structural strength",
-      "Consistent dimensions across full production run",
-      "Natural gray metallic finish",
-    ],
-    applications: [
-      "Residential window frame manufacturing",
-      "Commercial building window systems",
-      "Industrial facility window construction",
-      "Replacement window frame production",
-    ],
-  },
 ];
 
 export function getProduct(slug: string): Product | undefined {
