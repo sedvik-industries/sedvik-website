@@ -173,6 +173,7 @@ export const products: Product[] = [
     name: "CNC Machines Wiper Sections",
     category: "Sealing & Wipers",
     tagline: "Custom roll-formed wiper carrier sections for CNC machine tools",
+    image: "/products/cnc-machines-wiper-sections.png",
     description:
       "Sedvik manufactures precision roll-formed wiper carrier sections used in CNC machine tool guideways, linear rails, and telescopic covers. These thin-gauge steel sections serve as the structural backing carrier for felt, rubber, and synthetic wiper elements that protect machine tool slideways from swarf, coolant, and contamination. Designed to exact OEM drawings for precise fitment in any machine tool guideway system.",
     specs: [
