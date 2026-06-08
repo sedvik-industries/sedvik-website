@@ -143,7 +143,7 @@ export const products: Product[] = [
     name: "Weather Strip",
     category: "Sealing & Wipers",
     tagline: "Precision roll-formed sealing strip sections for doors and windows",
-    image: "/products/weather-strip.png",
+    image: "/products/weather-strip-v2.png",
     description:
       "Sedvik produces precision roll-formed weather strip sections used in door and window sealing systems. These thin-gauge steel sections serve as carrier profiles for rubber, foam, and synthetic weather seal assemblies, providing consistent compression and sealing performance across the full frame length. Used by door and window manufacturers, aluminium fabricators, and OEM hardware suppliers.",
     specs: [

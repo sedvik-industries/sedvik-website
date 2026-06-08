@@ -59,7 +59,7 @@ export default function Products() {
 
                 {/* ── Photo area ── */}
                 <div className={`relative w-full h-52 overflow-hidden ${
-                  product.slug === "security-fencing"
+                  product.slug === "security-fencing" || product.slug === "weather-strip"
                     ? "bg-white"
                     : "bg-slate-100 dark:bg-[#111827]"
                 }`}>
@@ -70,8 +70,8 @@ export default function Products() {
                         alt={product.name}
                         fill
                         className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 ${
-                          product.slug === "security-fencing"
-                            ? "object-contain object-top"
+                          product.slug === "security-fencing" || product.slug === "weather-strip"
+                            ? "object-contain object-center"
                             : product.slug === "custom-rollforming-sections"
                             ? "object-cover object-top"
                             : "object-cover object-center"
