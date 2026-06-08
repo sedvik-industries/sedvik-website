@@ -80,7 +80,7 @@ export const products: Product[] = [
     name: "Solar Mounting Sections",
     category: "Rail & Mounting Sections",
     tagline: "Roll-formed sections for solar panel mounting structures",
-    image: "/products/c-channel-solar-mounting-structure.jpg",
+    image: "/products/solar-mounting-sections.jpg",
     description:
       "Sedvik's Solar Mounting Sections are precision roll-formed channel sections used in fabricating solar panel mounting sub-structures for rooftop and ground-mounted photovoltaic installations. Available in galvanized steel for long-term outdoor corrosion resistance, these sections are engineered for structural strength, ease of on-site assembly, and compatibility with standard solar mounting hardware.",
     specs: [

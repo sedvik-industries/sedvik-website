@@ -58,15 +58,19 @@ export default function Products() {
               <Link href={`/products/${product.slug}`} className="block h-full">
 
                 {/* ── Photo area ── */}
-                <div className="relative w-full h-52 overflow-hidden bg-slate-100 dark:bg-[#111827]">
+                <div className={`relative w-full h-52 overflow-hidden ${product.slug === "solar-mounting-sections" ? "bg-white" : "bg-slate-100 dark:bg-[#111827]"}`}>
                   {product.image ? (
                     <>
                       <Image
                         src={product.image}
                         alt={product.name}
                         fill
-                        className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 object-cover ${
-                          product.slug === "custom-rollforming-sections" ? "object-top" : "object-center"
+                        className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 ${
+                          product.slug === "solar-mounting-sections"
+                            ? "object-contain p-3"
+                            : product.slug === "custom-rollforming-sections"
+                            ? "object-cover object-top"
+                            : "object-cover object-center"
                         }`}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />

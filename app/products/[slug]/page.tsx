@@ -68,7 +68,13 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                   src={product.image}
                   alt={product.name}
                   fill
-                  className={`object-cover ${product.slug === "custom-rollforming-sections" ? "object-top" : "object-center"}`}
+                  className={`${
+                    product.slug === "solar-mounting-sections"
+                      ? "object-contain p-6"
+                      : product.slug === "custom-rollforming-sections"
+                      ? "object-cover object-top"
+                      : "object-cover object-center"
+                  }`}
                   priority
                 />
               </div>
