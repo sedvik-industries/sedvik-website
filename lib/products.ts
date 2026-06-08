@@ -204,7 +204,7 @@ export const products: Product[] = [
     name: "Steel Window Frames (GI)",
     category: "Window & Door Frames",
     tagline: "Roll-formed galvanized steel window frame sections",
-    image: "/products/steel-window-frames-gi.jpg",
+    image: "/products/steel-window-frames-gi.png",
     description:
       "Sedvik manufactures precision roll-formed steel window frame sections in galvanized iron (GI) as job work for window frame manufacturers and builders. The rectangular frame sections are rollformed from mild steel GI coil to consistent dimensions, ensuring accurate fitment in masonry and structural openings. Available in white finish.",
     specs: [
