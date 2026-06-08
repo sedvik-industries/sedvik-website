@@ -51,7 +51,7 @@ export const products: Product[] = [
     name: "C Rail Festoon Sections",
     category: "Rail & Mounting Sections",
     tagline: "Industrial C-rail sections for overhead cable festoon systems",
-    image: "/products/c-rail-festoon-system.jpg",
+    image: "/products/c-rail-festoon-system-v2.png",
     description:
       "Sedvik's C Rail Festoon Sections are precision roll-formed C-profile steel sections used in industrial overhead cable and hose festoon systems. Providing a smooth internal track surface for festoon trolleys, these sections are used in crane bridge systems, overhead conveyors, and automated machinery installations. Available in mild steel and galvanized finish to customer length requirements.",
     specs: [
