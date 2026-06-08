@@ -111,7 +111,7 @@ export const products: Product[] = [
     name: "Security Fencing",
     category: "Fencing & Security",
     tagline: "Roll-formed steel security fencing sections and panels",
-    image: "/products/security-fencing.png",
+    image: "/products/security-fencing-v3.png",
     description:
       "Sedvik manufactures precision roll-formed steel security fencing sections, including palisade sections, mesh frame borders, and welded panel perimeter profiles. Formed from mild steel and galvanized for outdoor corrosion resistance, these sections are used in perimeter security installations at industrial, commercial, and institutional facilities. Custom section profiles and powder-coat finishes are available to specification.",
     specs: [
