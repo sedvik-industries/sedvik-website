@@ -66,7 +66,9 @@ export default function Products() {
                         alt={product.name}
                         fill
                         className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 object-cover ${
-                          product.slug === "custom-rollforming-sections" ? "object-top" : "object-center"
+                          product.slug === "custom-rollforming-sections" || product.slug === "security-fencing"
+                            ? "object-top"
+                            : "object-center"
                         }`}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
