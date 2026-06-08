@@ -74,8 +74,6 @@ export default function Products() {
                             ? "object-contain object-top"
                             : product.slug === "custom-rollforming-sections"
                             ? "object-cover object-top"
-                            : product.slug === "steel-window-frames-gi"
-                            ? "object-cover object-[center_30%]"
                             : "object-cover object-center"
                         }`}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
