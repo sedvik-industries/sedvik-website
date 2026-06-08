@@ -63,12 +63,22 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         {product.image && (
           <div className="border-b border-slate-200 dark:border-[#1F2937]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-              <div className="relative w-full h-64 sm:h-80 lg:h-[420px] overflow-hidden bg-slate-100 dark:bg-[#111827]">
+              <div className={`relative w-full h-64 sm:h-80 lg:h-[420px] overflow-hidden ${
+                product.slug === "security-fencing" || product.slug === "weather-strip"
+                  ? "bg-white"
+                  : "bg-slate-100 dark:bg-[#111827]"
+              }`}>
                 <Image
                   src={product.image}
                   alt={product.name}
                   fill
-                  className={`object-cover ${product.slug === "custom-rollforming-sections" ? "object-top" : "object-center"}`}
+                  className={`${
+                    product.slug === "security-fencing" || product.slug === "weather-strip"
+                      ? "object-contain object-center"
+                      : product.slug === "custom-rollforming-sections"
+                      ? "object-cover object-top"
+                      : "object-cover object-center"
+                  }`}
                   priority
                 />
               </div>
