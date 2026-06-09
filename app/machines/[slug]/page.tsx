@@ -63,18 +63,14 @@ export default function MachinePage({ params }: { params: { slug: string } }) {
         <div className="border-b border-slate-200 dark:border-[#1F2937]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className={`relative w-full h-64 sm:h-80 lg:h-[420px] overflow-hidden ${
-              machine.slug === "door-frame-roll-forming-machine"
-                ? "bg-[#0A0A0A]"
-                : "bg-slate-100 dark:bg-[#111827]"
+              "bg-slate-100 dark:bg-[#111827]"
             }`}>
               <Image
                 src={machine.image}
                 alt={machine.name}
                 fill
                 className={
-                  machine.slug === "door-frame-roll-forming-machine"
-                    ? "object-contain object-center"
-                    : "object-cover"
+                  "object-cover"
                 }
                 priority
               />

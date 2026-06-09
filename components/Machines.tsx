@@ -59,18 +59,14 @@ export default function Machines() {
 
                 {/* ── Photo area ── */}
                 <div className={`relative w-full h-52 overflow-hidden ${
-                  machine.slug === "door-frame-roll-forming-machine"
-                    ? "bg-[#0A0A0A]"
-                    : "bg-slate-100 dark:bg-[#111827]"
+                  "bg-slate-100 dark:bg-[#111827]"
                 }`}>
                   <Image
                     src={machine.image}
                     alt={machine.name}
                     fill
                     className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 ${
-                      machine.slug === "door-frame-roll-forming-machine"
-                        ? "object-contain object-center"
-                        : "object-cover"
+                      "object-cover"
                     }`}
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />

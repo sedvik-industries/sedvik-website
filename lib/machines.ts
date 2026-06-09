@@ -138,7 +138,7 @@ export const machines: Machine[] = [
     tagline: "Dedicated rollforming for steel door frame sections",
     description:
       "A specialised rollforming machine designed and built for the continuous production of steel door frame sections from mild steel coil stock. Engineered to produce consistently dimensioned door frame profiles, this machine is used by door frame manufacturers across India. Configurable to single or double rabbet profiles as per customer drawing, it delivers uniform output with minimal operator intervention.",
-    image: "/products/door-frame-roll-forming-machine-v2.png",
+    image: "/products/door-frame-roll-forming-machine-v3.png",
     specs: [
       { label: "Type", value: "Roll Forming Machine" },
       { label: "Material", value: "Mild Steel" },
