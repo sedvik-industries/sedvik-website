@@ -235,7 +235,7 @@ export const products: Product[] = [
     name: "Metal Door Frame",
     category: "Window & Door Frames",
     tagline: "Precision roll-formed mild steel door frames",
-    image: "/products/metal-door-frame.png",
+    image: "/products/metal-door-frame-v2.png",
     description:
       "Sedvik's Metal Door Frames are precision rollformed from 1mm mild steel, producing consistent rectangular door frame sections for commercial and outdoor applications. The sliding style profile is suitable for both single and double door installations. Manufactured at our Peenya, Bangalore facility and available in custom sizes to suit site requirements.",
     specs: [
