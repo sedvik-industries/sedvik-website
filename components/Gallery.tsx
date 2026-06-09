@@ -4,10 +4,11 @@ import { useRef, useState } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 
 const photos = [
-  { src: "/gallery/photo-1.jpg", alt: "Stacked rollformed steel profiles with roller mechanism", label: "Roll Station Detail", span: "lg:col-span-2 lg:row-span-2" },
-  { src: "/gallery/photo-2.jpg", alt: "Square tube profile end-on showing punched apertures", label: "Profile Cross-Section", span: "lg:col-span-1 lg:row-span-2" },
-  { src: "/gallery/photo-3.jpg", alt: "Close-up of stacked channel profiles and tooling", label: "Channel Stack", span: "lg:col-span-2 lg:row-span-1" },
-  { src: "/gallery/photo-4.jpg", alt: "Galvanised and powder-coated C-channel profiles", label: "Finished Profiles", span: "lg:col-span-1 lg:row-span-1" },
+  { src: "/gallery/2b.jpg",  alt: "Sedvik Industries exhibition stand with roll forming machine on display", label: "Exhibition Stand", span: "lg:col-span-2 lg:row-span-2" },
+  { src: "/gallery/1b.jpg",  alt: "Sedvik Industries trade show booth with product displays", label: "Trade Show Display", span: "lg:col-span-1 lg:row-span-1" },
+  { src: "/gallery/8b.jpg",  alt: "Steel coil on decoiler at Sedvik factory floor", label: "Coil Feed Station", span: "lg:col-span-1 lg:row-span-1" },
+  { src: "/gallery/9b.jpg",  alt: "Coil decoiler and rollforming line in Sedvik factory", label: "Factory Floor", span: "lg:col-span-2 lg:row-span-1" },
+  { src: "/gallery/11b.jpg", alt: "Close-up of precision CNC-machined forming rolls", label: "Forming Rolls", span: "lg:col-span-1 lg:row-span-1" },
 ];
 
 export default function Gallery() {
