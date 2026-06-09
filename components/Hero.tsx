@@ -48,8 +48,8 @@ export default function Hero() {
         </motion.div>
 
         <motion.h1
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ duration: 0.65, ease: "easeOut", delay: 0.2 }}
           className="font-display leading-none mb-8"
         >
