@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useTheme } from "@/components/ThemeProvider";
 
 const navLinks = [
+  { label: "Home", href: "/" },
   { label: "Products", href: "/#products" },
   { label: "Machines", href: "/#machines" },
   { label: "Capabilities", href: "/#capabilities" },
@@ -31,10 +32,12 @@ function MoonIcon() {
   );
 }
 
-export default function Navbar() {
+export default function Navbar({ lightBg = false }: { lightBg?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const { theme, toggle } = useTheme();
+
+  const isScrolled = scrolled || lightBg;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -42,80 +45,77 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const linkClass = `hidden lg:block text-sm font-semibold tracking-widest uppercase transition-colors duration-200 ${
+    isScrolled
+      ? "text-slate-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white"
+      : "text-white/70 hover:text-white"
+  }`;
+
   return (
     <>
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
+          isScrolled
             ? "bg-white/95 dark:bg-[#0A0A0A]/95 backdrop-blur-md border-b border-slate-200 dark:border-[#1F2937]"
             : "bg-transparent"
         }`}
         role="banner"
       >
+        {/*
+          Single flat flex row — every desktop element is a direct child so
+          justify-between distributes equal gaps between all of them:
+          SEDVIK | Home | Products | … | Contact | [toggle] | Request a Quote
+        */}
         <nav
           className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 lg:h-20"
           aria-label="Main navigation"
         >
-          {/* Logo */}
+          {/* Logo — leftmost anchor */}
           <a
-            href="#"
+            href="/"
             className={`font-display text-3xl lg:text-4xl tracking-wider transition-colors duration-300 hover:text-blue-500 ${
-              scrolled ? "text-slate-900 dark:text-white" : "text-white"
+              isScrolled ? "text-slate-900 dark:text-white" : "text-white"
             }`}
             aria-label="Sedvik Industries — Home"
           >
             SED<span className="text-blue-500">VIK</span>
           </a>
 
-          {/* Desktop nav links */}
-          <ul className="hidden lg:flex items-center gap-8" role="list">
-            {navLinks.map((link) => (
-              <li key={link.label}>
-                <a
-                  href={link.href}
-                  className={`text-sm font-semibold tracking-widest uppercase transition-colors duration-200 ${
-                    scrolled
-                      ? "text-slate-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white"
-                      : "text-white/70 hover:text-white"
-                  }`}
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          {/* Nav links — flat desktop items */}
+          {navLinks.map((link) => (
+            <a key={link.label} href={link.href} className={linkClass}>
+              {link.label}
+            </a>
+          ))}
 
-          {/* Desktop right: theme toggle + CTA */}
-          <div className="hidden lg:flex items-center gap-3">
-            {/* Theme toggle */}
-            <button
-              onClick={toggle}
-              aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-              className={`w-9 h-9 flex items-center justify-center border transition-colors duration-200 hover:text-blue-400 hover:border-blue-500 ${
-                scrolled
-                  ? "border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400"
-                  : "border-white/30 text-white/70"
-              }`}
-            >
-              {theme === "dark" ? <SunIcon /> : <MoonIcon />}
-            </button>
+          {/* Theme toggle */}
+          <button
+            onClick={toggle}
+            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            className={`hidden lg:flex w-9 h-9 items-center justify-center border transition-colors duration-200 hover:text-blue-400 hover:border-blue-500 ${
+              isScrolled
+                ? "border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400"
+                : "border-white/30 text-white/70"
+            }`}
+          >
+            {theme === "dark" ? <SunIcon /> : <MoonIcon />}
+          </button>
 
-            {/* CTA */}
-            <button
-              onClick={() => window.dispatchEvent(new Event("open-quote-modal"))}
-              className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold tracking-widest uppercase px-6 py-3 transition-colors duration-200"
-            >
-              Request a Quote
-            </button>
-          </div>
+          {/* CTA — rightmost anchor */}
+          <button
+            onClick={() => window.dispatchEvent(new Event("open-quote-modal"))}
+            className="hidden lg:block bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold tracking-widest uppercase px-6 py-3 transition-colors duration-200"
+          >
+            Request a Quote
+          </button>
 
-          {/* Mobile right: theme toggle + hamburger */}
+          {/* Mobile: theme toggle + hamburger (hidden on desktop) */}
           <div className="lg:hidden flex items-center gap-2">
             <button
               onClick={toggle}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
               className={`w-9 h-9 flex items-center justify-center border transition-colors duration-200 hover:text-blue-400 hover:border-blue-500 ${
-                scrolled
+                isScrolled
                   ? "border-slate-200 dark:border-[#1F2937] text-slate-500 dark:text-gray-400"
                   : "border-white/30 text-white/70"
               }`}
@@ -129,21 +129,9 @@ export default function Navbar() {
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
             >
-              <span
-                className={`block w-6 h-0.5 transition-all duration-300 ${
-                  scrolled ? "bg-slate-900 dark:bg-white" : "bg-white"
-                } ${menuOpen ? "rotate-45 translate-y-2" : ""}`}
-              />
-              <span
-                className={`block w-6 h-0.5 transition-all duration-300 ${
-                  scrolled ? "bg-slate-900 dark:bg-white" : "bg-white"
-                } ${menuOpen ? "opacity-0" : ""}`}
-              />
-              <span
-                className={`block w-6 h-0.5 transition-all duration-300 ${
-                  scrolled ? "bg-slate-900 dark:bg-white" : "bg-white"
-                } ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}
-              />
+              <span className={`block w-6 h-0.5 transition-all duration-300 ${isScrolled ? "bg-slate-900 dark:bg-white" : "bg-white"} ${menuOpen ? "rotate-45 translate-y-2" : ""}`} />
+              <span className={`block w-6 h-0.5 transition-all duration-300 ${isScrolled ? "bg-slate-900 dark:bg-white" : "bg-white"} ${menuOpen ? "opacity-0" : ""}`} />
+              <span className={`block w-6 h-0.5 transition-all duration-300 ${isScrolled ? "bg-slate-900 dark:bg-white" : "bg-white"} ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`} />
             </button>
           </div>
         </nav>

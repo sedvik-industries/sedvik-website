@@ -43,7 +43,7 @@ export default function Hero() {
         >
           <span className="block w-8 h-px bg-blue-500" />
           <span className="text-blue-400 text-xs font-bold tracking-[0.3em] uppercase">
-            Peenya, Bangalore · Est. 1986
+            Bangalore · Est. 1986
           </span>
         </motion.div>
 
@@ -56,7 +56,7 @@ export default function Hero() {
           <span className="block text-[clamp(5rem,22vw,20rem)] tracking-tight text-white leading-[0.88]">
             SED<span className="text-blue-500">VIK</span>
           </span>
-          <span className="block text-[clamp(2rem,12vw,11rem)] text-white tracking-[0.1em] leading-[0.92]">
+          <span className="block text-[clamp(2rem,12vw,11rem)] text-blue-600 tracking-[0.1em] leading-[0.92]">
             INDUSTRIES
           </span>
         </motion.h1>

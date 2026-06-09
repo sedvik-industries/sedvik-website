@@ -27,7 +27,7 @@ export default function MachinePage({ params }: { params: { slug: string } }) {
 
   return (
     <>
-      <Navbar />
+      <Navbar lightBg />
       <QuoteModal />
 
       <main className="bg-white dark:bg-[#0A0A0A] min-h-screen">
