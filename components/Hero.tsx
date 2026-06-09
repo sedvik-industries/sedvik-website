@@ -27,8 +27,10 @@ export default function Hero() {
         />
         {/* Multi-layer overlay for legibility */}
         <div className="absolute inset-0 bg-black/60" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/50" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-transparent to-transparent" />
+        {/* Bottom fade into next section */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-black" />
       </div>
 
       {/* ── Content ── */}
@@ -51,7 +53,7 @@ export default function Hero() {
           transition={{ duration: 0.65, ease: "easeOut", delay: 0.2 }}
           className="font-display leading-none mb-8"
         >
-          <span className="block text-[clamp(5rem,22vw,20rem)] tracking-tight text-white leading-[1]">
+          <span className="block text-[clamp(5rem,22vw,20rem)] tracking-[-0.04em] text-white leading-[1]">
             SEDVIK
           </span>
           <span className="block text-[clamp(2rem,12vw,11rem)] text-blue-500 tracking-[0.08em] leading-[0.92]">
