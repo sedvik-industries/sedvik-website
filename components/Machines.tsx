@@ -58,16 +58,12 @@ export default function Machines() {
               <Link href={`/machines/${machine.slug}`} className="block h-full">
 
                 {/* ── Photo area ── */}
-                <div className={`relative w-full h-52 overflow-hidden ${
-                  "bg-slate-100 dark:bg-[#111827]"
-                }`}>
+                <div className="relative w-full h-52 overflow-hidden bg-slate-100 dark:bg-[#111827]">
                   <Image
                     src={machine.image}
                     alt={machine.name}
                     fill
-                    className={`grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105 ${
-                      "object-cover"
-                    }`}
+                    className="object-cover object-center grayscale group-hover:grayscale-0 transition-all duration-700 ease-out group-hover:scale-105"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                   {/* Subtle overlay */}
