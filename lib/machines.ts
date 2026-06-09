@@ -285,7 +285,7 @@ export const machines: Machine[] = [
     tagline: "High-speed rollforming of rolling shutter slat profiles",
     description:
       "Sedvik's Rolling Shutter Roll Forming Machine produces the interlocking slat profiles used in rolling shutter doors and shutters for commercial, industrial, and residential applications. Available for standard curved, flat, and perforated shutter slat profiles, this machine handles GI and colour-coated coil up to 0.8mm thickness at high production speed. Widely used by rolling shutter manufacturers across India and exported internationally.",
-    image: "/products/rolling-shutter-roll-forming-machine.jpg",
+    image: "/products/rolling-shutter-roll-forming-machine-v2.png",
     specs: [
       { label: "Material", value: "GI / Colour-Coated Steel" },
       { label: "Gauge", value: "Up to 0.8 mm" },
