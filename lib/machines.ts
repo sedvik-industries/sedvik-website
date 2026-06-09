@@ -310,6 +310,36 @@ export const machines: Machine[] = [
     ],
   },
   {
+    slug: "noise-barrier-roll-forming-machine",
+    name: "Noise Barrier Roll Forming Machine",
+    tagline: "Heavy-duty rollforming for highway and railway noise barrier panels",
+    description:
+      "Sedvik's Noise Barrier Roll Forming Machine is a heavy-duty machine purpose-built for producing the profiled steel panels used in highway, expressway, and railway noise barrier wall systems. Featuring a robust blue steel frame with precision hydraulic forming tooling, the machine forms thick-gauge galvanized or colour-coated steel coil into the corrugated or trapezoidal panel profiles required for acoustic barrier installations. Designed and manufactured at Sedvik's Peenya, Bangalore facility and branded with the Sedvik nameplate, this machine is built for long-service continuous production in noise barrier panel manufacturing environments.",
+    image: "/products/noise-barrier-roll-forming-machine.png",
+    specs: [
+      { label: "Type", value: "Fully Automatic" },
+      { label: "Material", value: "GI / Colour-Coated Steel" },
+      { label: "Gauge", value: "1.0 – 3.0 mm" },
+      { label: "Profile", value: "Corrugated / Trapezoidal" },
+      { label: "Frame", value: "Heavy-Duty Steel" },
+      { label: "Origin", value: "Made in India" },
+    ],
+    features: [
+      "Heavy-duty blue steel frame for high-gauge steel forming",
+      "Precision hydraulic tooling for consistent panel geometry",
+      "Handles GI and pre-painted colour-coated coil stock",
+      "Produces corrugated and trapezoidal noise barrier profiles",
+      "Sedvik-engineered and branded machine — in-house manufactured",
+    ],
+    applications: [
+      "National highway and expressway noise barrier panels",
+      "Railway corridor acoustic barrier wall fabrication",
+      "Urban road noise barrier construction",
+      "Industrial noise enclosure panel production",
+      "Airport perimeter acoustic barrier systems",
+    ],
+  },
+  {
     slug: "storage-rack-roll-forming-machine",
     name: "Storage Rack Roll Forming Machine",
     tagline: "Heavy-duty rollforming for pallet rack uprights and beams",
