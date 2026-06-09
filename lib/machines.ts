@@ -73,6 +73,36 @@ export const machines: Machine[] = [
     ],
   },
   {
+    slug: "corrugated-sheet-roll-forming-machine",
+    name: "Corrugated Sheet Roll Forming Machine",
+    tagline: "High-speed rollforming for corrugated steel sheet profiles",
+    description:
+      "Sedvik's Corrugated Sheet Roll Forming Machine is purpose-built for producing sinusoidal corrugated sheet profiles from GI and colour-coated steel coil at high production speeds. The machine features precision-machined corrugated forming rolls across multiple stations, delivering consistent wave pitch and depth across the full sheet width. Designed and manufactured at Sedvik's Peenya, Bangalore facility, it is widely used by roofing sheet manufacturers, cladding fabricators, and pre-engineered building suppliers.",
+    image: "/products/corrugated-sheet-machine.png",
+    specs: [
+      { label: "Type", value: "Fully Automatic" },
+      { label: "Material", value: "GI / Colour-Coated Steel" },
+      { label: "Gauge", value: "0.3 – 0.8 mm" },
+      { label: "Profile", value: "Sinusoidal Corrugated" },
+      { label: "Cutting", value: "Automatic Cut-to-Length" },
+      { label: "Origin", value: "Made in India" },
+    ],
+    features: [
+      "Precision-machined corrugated forming rolls for consistent wave profile",
+      "Handles GI and pre-painted colour-coated coil stock",
+      "Fully automatic cut-to-length for any sheet size",
+      "High-speed production suitable for industrial-scale output",
+      "Custom corrugation pitch and depth available to specification",
+    ],
+    applications: [
+      "Industrial warehouse and factory roofing sheets",
+      "Agricultural shed and barn roofing and cladding",
+      "Pre-engineered building roof and wall cladding",
+      "Residential roofing sheet manufacturing",
+      "Cold storage and refrigeration facility cladding",
+    ],
+  },
+  {
     slug: "door-frame-roll-forming-machine",
     name: "Door Frame Roll Forming Machine",
     tagline: "Dedicated rollforming for steel door frame sections",
