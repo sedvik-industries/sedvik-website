@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 
 const photos = [
-  { src: "/gallery/2b.jpg",  alt: "Sedvik Industries exhibition stand with roll forming machine on display", label: "IMTEX", span: "lg:col-span-2 lg:row-span-2", brightness: 1.15 },
+  { src: "/gallery/gallery-hero.png",  alt: "Sedvik Industries exhibition stand with roll forming machine on display", label: "IMTEX", span: "lg:col-span-2 lg:row-span-2", brightness: 1.15 },
   { src: "/gallery/1b.jpg",  alt: "Sedvik Industries trade show booth with product displays", label: "Trade Show Display", span: "lg:col-span-1 lg:row-span-1", brightness: 1.15 },
   { src: "/gallery/8b.jpg",  alt: "Steel coil on decoiler at Sedvik factory floor", label: "Coil Feed Station", span: "lg:col-span-1 lg:row-span-1", brightness: 0.9 },
   { src: "/gallery/9b.jpg",  alt: "Coil decoiler and rollforming line in Sedvik factory", label: "Factory Floor", span: "lg:col-span-2 lg:row-span-1", brightness: 0.9 },
