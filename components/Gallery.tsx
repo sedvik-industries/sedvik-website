@@ -46,7 +46,7 @@ export default function Gallery() {
               initial={{ opacity: 0, scale: 0.97 }}
               animate={inView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className={`group relative overflow-hidden bg-slate-100 dark:bg-[#111827] ${photo.span} cursor-zoom-in`}
+              className={`group relative overflow-hidden bg-slate-100 dark:bg-[#111827] h-64 sm:h-72 lg:h-auto ${photo.span} cursor-zoom-in`}
               onClick={() => setLightbox(i)}
               aria-label={`View ${photo.label}`}
             >
