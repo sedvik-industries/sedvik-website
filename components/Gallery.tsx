@@ -7,7 +7,7 @@ const BASE_FILTER = "saturate(0.85) sepia(0.3) hue-rotate(195deg)";
 
 const photos = [
   { src: "/gallery/gallery-hero.png",  alt: "Sedvik Industries exhibition stand with roll forming machine on display", label: "IMTEX", span: "lg:col-span-2 lg:row-span-2", filter: `brightness(1.45) ${BASE_FILTER}` },
-  { src: "/gallery/1b.jpg",  alt: "Sedvik Industries trade show booth with product displays", label: "Trade Show Display", span: "lg:col-span-1 lg:row-span-1", filter: `brightness(1.05) ${BASE_FILTER}` },
+  { src: "/gallery/trade-show-v2.png",  alt: "Sedvik Industries trade show booth with product displays", label: "Trade Show Display", span: "lg:col-span-1 lg:row-span-1", filter: `brightness(1.05) ${BASE_FILTER}` },
   { src: "/gallery/8b.jpg",  alt: "Steel coil on decoiler at Sedvik factory floor", label: "Coil Feed Station", span: "lg:col-span-1 lg:row-span-1", filter: `brightness(1.05) ${BASE_FILTER}` },
   { src: "/gallery/9b.jpg",  alt: "Coil decoiler and rollforming line in Sedvik factory", label: "Factory Floor", span: "lg:col-span-2 lg:row-span-1", filter: `brightness(1.05) ${BASE_FILTER}` },
   { src: "/gallery/11b.jpg", alt: "Close-up of precision CNC-machined forming rolls", label: "Forming Rolls", span: "lg:col-span-1 lg:row-span-1", filter: `brightness(1.05) ${BASE_FILTER}` },
