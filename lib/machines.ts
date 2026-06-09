@@ -345,7 +345,7 @@ export const machines: Machine[] = [
     tagline: "Heavy-duty rollforming for pallet rack uprights and beams",
     description:
       "Sedvik's Storage Rack Roll Forming Machine produces the structural sections used in heavy-duty pallet racking and industrial storage rack systems — including upright columns, horizontal beams, diagonal braces, and base plates. Designed for high-strength steel input to meet the load-bearing requirements of warehouse racking systems, this machine delivers consistent section geometry and high output for rack manufacturers.",
-    image: "/products/storage-rack-roll-forming-machine.jpg",
+    image: "/products/storage-rack-roll-forming-machine-v2.png",
     specs: [
       { label: "Material", value: "High Strength Steel" },
       { label: "Gauge", value: "1.5 – 3.0 mm" },
