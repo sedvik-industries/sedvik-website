@@ -103,6 +103,36 @@ export const machines: Machine[] = [
     ],
   },
   {
+    slug: "guard-rail-roll-forming-machine",
+    name: "Guard Rail Roll Forming Machine",
+    tagline: "Heavy-duty rollforming for highway and safety guard rail sections",
+    description:
+      "Sedvik's Guard Rail Roll Forming Machine is purpose-built for producing W-beam and thrie-beam highway guard rail sections from high-strength steel coil. The machine forms the distinctive corrugated W-profile guard rail at high production speeds, incorporating in-line punching for the bolt fixing holes required in highway safety barrier installations. Built with a heavy-duty green steel frame and precision hydraulic forming tooling, this machine is designed for continuous high-output production of road safety guard rail sections to national highway standards.",
+    image: "/products/guard-rail-roll-forming-machine.png",
+    specs: [
+      { label: "Type", value: "Fully Automatic" },
+      { label: "Material", value: "High Strength Steel" },
+      { label: "Gauge", value: "2.5 – 4.0 mm" },
+      { label: "Profile", value: "W-Beam / Thrie-Beam" },
+      { label: "Punching", value: "In-line Automatic" },
+      { label: "Origin", value: "Made in India" },
+    ],
+    features: [
+      "Heavy-duty frame construction for high-strength steel forming",
+      "Produces W-beam and thrie-beam highway guard rail profiles",
+      "In-line automatic punching for bolt fixing holes",
+      "High-speed production for road infrastructure projects",
+      "Hydraulic forming tooling for consistent profile geometry",
+    ],
+    applications: [
+      "National highway safety barrier manufacture",
+      "Expressway and motorway guard rail production",
+      "Bridge parapet and road divider guard rail sections",
+      "Mountain road crash barrier fabrication",
+      "Toll plaza and traffic management barrier systems",
+    ],
+  },
+  {
     slug: "door-frame-roll-forming-machine",
     name: "Door Frame Roll Forming Machine",
     tagline: "Dedicated rollforming for steel door frame sections",
