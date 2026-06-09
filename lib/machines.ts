@@ -225,7 +225,7 @@ export const machines: Machine[] = [
     tagline: "Omega and hip channel rollforming for greenhouse structures",
     description:
       "Sedvik's Greenhouse Roll Forming Machine produces the galvanized channel sections used in modern agricultural greenhouse structures — including omega profiles, hip sections, gutter channels, and purlin sections. Manufactured from 0.8–1.2mm GI coil, these sections are designed for a 15+ year service life in humid agricultural environments. The machine is configured to produce the full range of greenhouse structural sections required by greenhouse fabricators and farmers.",
-    image: "/products/greenhouse-roll-forming-machine-v2.png",
+    image: "/products/greenhouse-roll-forming-machine-v3.png",
     specs: [
       { label: "Material", value: "Galvanized Iron" },
       { label: "Gauge", value: "0.8 – 1.2 mm" },
