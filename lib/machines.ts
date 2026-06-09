@@ -166,7 +166,7 @@ export const machines: Machine[] = [
     tagline: "High-precision rollforming for automotive body and structural sections",
     description:
       "Sedvik's Automotive Roll Forming Machine is engineered for the high-precision demands of the automotive industry. Producing door channels, window guide rails, bumper reinforcements, and structural body sections from high-strength steel, this machine meets the tight dimensional tolerances required by automotive OEMs and Tier-1 suppliers. Tooling is designed using COPRA software for exact profile compliance.",
-    image: "/products/automotive-roll-forming-machine.jpg",
+    image: "/products/automotive-roll-forming-machine-v2.png",
     specs: [
       { label: "Type", value: "Fully Automatic" },
       { label: "Material", value: "High Strength Steel" },
