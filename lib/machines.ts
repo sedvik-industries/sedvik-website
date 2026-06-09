@@ -48,7 +48,7 @@ export const machines: Machine[] = [
     tagline: "High-speed trapezoidal and corrugated roofing sheet production",
     description:
       "A purpose-built fully automatic rollforming machine for producing trapezoidal and corrugated roofing profiles at high speed. Featuring 18 forming stations and an automatic cut-to-length system, this machine handles GI and colour-coated steel for residential, industrial, and agricultural roofing applications. Designed and manufactured at Sedvik's Peenya, Bangalore facility to deliver reliable, high-output roofing sheet production.",
-    image: "/products/roofing-roll-forming-machine.jpg",
+    image: "/products/roofing-roll-forming-machine-v2.png",
     specs: [
       { label: "Type", value: "Fully Automatic" },
       { label: "Stations", value: "18" },
