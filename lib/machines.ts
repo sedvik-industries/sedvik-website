@@ -18,7 +18,7 @@ export const machines: Machine[] = [
     tagline: "Precision rollforming for any section profile",
     description:
       "Sedvik's Standard Roll Forming Machine is a fully automatic, heavy-duty machine designed for precision rollforming of a wide range of structural section profiles. Built with mild steel construction and CNC-machined components, each machine is designed using COPRA roll tooling software (dataM, Germany) to meet exact customer specifications. From simple C/Z sections to highly sophisticated custom profiles, these machines deliver consistent accuracy and high output across every production run.",
-    image: "/products/standard-rollforming-machine-v2.jpg",
+    image: "/products/custom-rollforming-sections-v4.png",
     specs: [
       { label: "Power", value: "110W" },
       { label: "Type", value: "Fully Automatic" },
