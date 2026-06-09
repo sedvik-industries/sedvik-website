@@ -200,6 +200,38 @@ export const products: Product[] = [
     ],
   },
 
+  // ── Building Sections ────────────────────────────────────────────
+  {
+    slug: "interior-partition-sections",
+    name: "Interior Partition Sections",
+    category: "Building Sections",
+    tagline: "Roll-formed steel sections for interior drywall and partition systems",
+    image: "/products/interior-partition-sections.png",
+    description:
+      "Sedvik manufactures precision roll-formed steel sections for interior partition and drywall framing systems. These include studs, tracks, channels, and jamb sections used in lightweight steel frame partition walls for commercial, institutional, and residential interiors. Rollformed from mild steel and galvanized coil to consistent cross-sections, ensuring straight, accurate sections for fast on-site assembly and reliable structural performance.",
+    specs: [
+      { label: "Material", value: "Mild Steel / GI" },
+      { label: "Profile", value: "Stud / Track / Channel" },
+      { label: "Gauge", value: "0.5 – 1.2 mm" },
+      { label: "Finish", value: "Galvanized" },
+      { label: "Origin", value: "Made in India" },
+    ],
+    features: [
+      "Precision rollformed for consistent stud and track dimensions",
+      "Galvanized finish for corrosion resistance in interior environments",
+      "Lightweight sections for fast and easy on-site handling",
+      "Compatible with standard drywall and partition hardware",
+      "Custom profile and gauge available to project specification",
+    ],
+    applications: [
+      "Commercial office interior partition systems",
+      "Institutional building drywall framing",
+      "Residential lightweight steel frame walls",
+      "Hotel and hospital partition wall construction",
+      "Industrial facility interior enclosures",
+    ],
+  },
+
   // ── Window & Door Frames ─────────────────────────────────────────
   {
     slug: "steel-window-frames-gi",
