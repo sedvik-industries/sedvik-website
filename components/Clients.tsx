@@ -60,7 +60,7 @@ export default function Clients() {
           className="flex gap-0"
           animate={{ x: ["0%", "-50%"] }}
           transition={{
-            duration: 22,
+            duration: 10,
             repeat: Infinity,
             ease: "linear",
           }}
