@@ -255,7 +255,7 @@ export const machines: Machine[] = [
     tagline: "Rectangular and flat-oval duct section rollforming for HVAC",
     description:
       "Sedvik's Air Duct Roll Forming Machine produces the rectangular and flat-oval duct sections used in building HVAC (Heating, Ventilation and Air Conditioning) systems. Forming galvanized steel coil into precise duct profiles at high speed, this machine is used by ductwork fabricators supplying commercial buildings, industrial facilities, and cleanroom installations. Custom duct sizes and lock-seam profiles are available to specification.",
-    image: "/products/air-ducts-roll-forming-machine.jpg",
+    image: "/products/airduct2.png",
     specs: [
       { label: "Material", value: "Galvanized Steel" },
       { label: "Gauge", value: "0.5 – 1.5 mm" },
