@@ -145,8 +145,9 @@ export default function WhyUs() {
             <span className="text-blue-500 text-xs font-bold tracking-[0.3em] uppercase">Leadership</span>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
-            {/* Name & Title */}
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-0">
+
+            {/* Vivek Shetty — Name & Title */}
             <div className="lg:pr-12 lg:border-r border-slate-200 dark:border-[#1F2937]">
               <h3 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white leading-none mb-2">
                 VIVEK<br />SHETTY
@@ -156,11 +157,34 @@ export default function WhyUs() {
               </p>
             </div>
 
-            {/* Experience */}
+            {/* Vivek Shetty — Experience */}
             <div className="lg:px-12 lg:border-r border-slate-200 dark:border-[#1F2937] mt-10 lg:mt-0">
               <p className="text-slate-500 dark:text-gray-500 text-xs font-bold tracking-[0.3em] uppercase mb-5">Experience</p>
               <ul className="space-y-4">
                 {["Chicago Roll Company, USA", "Shape Corporation, USA"].map((co) => (
+                  <li key={co} className="flex items-start gap-3">
+                    <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full" />
+                    <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{co}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* A.S. Shetty — Name & Title */}
+            <div className="lg:px-12 lg:border-r border-slate-200 dark:border-[#1F2937] mt-14 lg:mt-0">
+              <h3 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white leading-none mb-2">
+                A.S.<br />SHETTY
+              </h3>
+              <p className="text-blue-500 text-sm font-bold tracking-[0.2em] uppercase mt-4">
+                Founder
+              </p>
+            </div>
+
+            {/* A.S. Shetty — Experience */}
+            <div className="lg:pl-12 mt-10 lg:mt-0">
+              <p className="text-slate-500 dark:text-gray-500 text-xs font-bold tracking-[0.3em] uppercase mb-5">Experience</p>
+              <ul className="space-y-4">
+                {["DEMAG AG., Germany", "Tube Products of India", "TI Metal Sections Ltd."].map((co) => (
                   <li key={co} className="flex items-start gap-3">
                     <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full" />
                     <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{co}</span>
