@@ -84,7 +84,7 @@ export const products: Product[] = [
     description:
       "Sedvik's Solar Mounting Sections are precision roll-formed channel sections used in fabricating solar panel mounting sub-structures for rooftop and ground-mounted photovoltaic installations. Available in galvanized steel for long-term outdoor corrosion resistance, these sections are engineered for structural strength, ease of on-site assembly, and compatibility with standard solar mounting hardware.",
     specs: [
-      { label: "Profile", value: "C / Z / Hat Section" },
+      { label: "Profile", value: "C / Strut Section" },
       { label: "Material", value: "Mild Steel / GI" },
       { label: "Finish", value: "Galvanized" },
       { label: "Application", value: "Solar PV Mounting" },

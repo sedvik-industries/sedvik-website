@@ -20,10 +20,10 @@ export const machines: Machine[] = [
       "Sedvik's Standard Roll Forming Machine is a fully automatic, heavy-duty machine designed for precision rollforming of a wide range of structural section profiles. Built with mild steel construction and CNC-machined components, each machine is designed using COPRA roll tooling software (dataM, Germany) to meet exact customer specifications. From simple C/Z sections to highly sophisticated custom profiles, these machines deliver consistent accuracy and high output across every production run.",
     image: "/products/custom-rollforming-sections-v4.png",
     specs: [
-      { label: "Power", value: "110W" },
+      { label: "Power", value: "Customised" },
       { label: "Type", value: "Fully Automatic" },
       { label: "Material", value: "Mild Steel" },
-      { label: "Stations", value: "Up to 18" },
+      { label: "Stations", value: "Customised" },
       { label: "Profile", value: "As per drawing" },
       { label: "Origin", value: "Made in India" },
     ],
@@ -52,9 +52,9 @@ export const machines: Machine[] = [
     specs: [
       { label: "Type", value: "Fully Automatic" },
       { label: "Stations", value: "18" },
-      { label: "Power", value: "100W" },
+      { label: "Power", value: "20 HP" },
       { label: "Voltage", value: "500V" },
-      { label: "Material", value: "Mild Steel" },
+      { label: "Material", value: "GI / Colour-Coated Steel" },
       { label: "Cutting", value: "Fully Automatic" },
     ],
     features: [
@@ -81,7 +81,7 @@ export const machines: Machine[] = [
     image: "/products/corrugated-sheet-machine.png",
     specs: [
       { label: "Type", value: "Fully Automatic" },
-      { label: "Material", value: "GI / Colour-Coated Steel" },
+      { label: "Material", value: "GI / Colour-Coated Steel / SS" },
       { label: "Gauge", value: "0.3 – 0.8 mm" },
       { label: "Profile", value: "Sinusoidal Corrugated" },
       { label: "Cutting", value: "Automatic Cut-to-Length" },
@@ -196,7 +196,7 @@ export const machines: Machine[] = [
     tagline: "Steel reinforcement strip rollforming for UPVC profiles",
     description:
       "The Sedvik UPVC Reinforcement Machine produces precision-formed steel reinforcement strips inserted into UPVC window and door profiles. These thin-gauge steel sections are rollformed to tight tolerances to ensure a perfect fit within standard UPVC extrusion channels. Available in galvanized steel for corrosion resistance, this machine is widely used by UPVC window and door fabricators across India.",
-    image: "/products/upvc-reinforcement-machine.jpg",
+    image: "/products/upvc2.png",
     specs: [
       { label: "Material", value: "Galvanized Steel" },
       { label: "Gauge", value: "1.0 – 2.0 mm" },
@@ -228,7 +228,7 @@ export const machines: Machine[] = [
     image: "/products/greenhouse-roll-forming-machine-v3.png",
     specs: [
       { label: "Material", value: "Galvanized Iron" },
-      { label: "Gauge", value: "0.8 – 1.2 mm" },
+      { label: "Gauge", value: "0.5 – 1.2 mm" },
       { label: "Profile", value: "Omega / Hip / Gutter" },
       { label: "Type", value: "Fully Automatic" },
       { label: "Finish", value: "Galvanized" },

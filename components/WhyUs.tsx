@@ -137,6 +137,41 @@ export default function WhyUs() {
             </div>
           </div>
         </div>
+
+        {/* Leadership */}
+        <div className="mt-24 pt-16 border-t border-slate-200 dark:border-[#1F2937]">
+          <div className="flex items-center gap-3 mb-12">
+            <span className="block w-8 h-px bg-blue-600" />
+            <span className="text-blue-500 text-xs font-bold tracking-[0.3em] uppercase">Leadership</span>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
+            {/* Name & Title */}
+            <div className="lg:pr-12 lg:border-r border-slate-200 dark:border-[#1F2937]">
+              <h3 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white leading-none mb-2">
+                VIVEK<br />SHETTY
+              </h3>
+              <p className="text-blue-500 text-sm font-bold tracking-[0.2em] uppercase mt-4">
+                CEO
+              </p>
+            </div>
+
+            {/* Experience */}
+            <div className="lg:px-12 lg:border-r border-slate-200 dark:border-[#1F2937] mt-10 lg:mt-0">
+              <p className="text-slate-500 dark:text-gray-500 text-xs font-bold tracking-[0.3em] uppercase mb-5">Experience</p>
+              <ul className="space-y-4">
+                {["Chicago Roll Company, USA", "Shape Corporation, USA"].map((co) => (
+                  <li key={co} className="flex items-start gap-3">
+                    <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full" />
+                    <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{co}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+          </div>
+        </div>
+
       </div>
     </section>
   );

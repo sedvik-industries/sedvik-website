@@ -1,17 +1,19 @@
 const quickLinks = [
-  { label: "Products", href: "#products" },
-  { label: "Capabilities", href: "#capabilities" },
-  { label: "Industries", href: "#industries" },
-  { label: "About Us", href: "#why-us" },
-  { label: "Request a Quote", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Products", href: "/#products" },
+  { label: "Machines", href: "/#machines" },
+  { label: "Capabilities", href: "/#capabilities" },
+  { label: "Industries", href: "/#industries" },
+  { label: "About Us", href: "/#why-us" },
+  { label: "Request a Quote", href: "/#contact" },
 ];
 
 const capabilityLinks = [
-  { label: "Rollforming", href: "#capabilities" },
-  { label: "Punching & Notching", href: "#capabilities" },
-  { label: "Cut-to-Length", href: "#capabilities" },
-  { label: "Custom Tooling", href: "#capabilities" },
-  { label: "Secondary Fabrication", href: "#capabilities" },
+  { label: "Rollforming", href: "/#capabilities" },
+  { label: "Punching & Notching", href: "/#capabilities" },
+  { label: "Cut-to-Length", href: "/#capabilities" },
+  { label: "Custom Tooling", href: "/#capabilities" },
+  { label: "Secondary Fabrication", href: "/#capabilities" },
 ];
 
 export default function Footer() {
@@ -22,7 +24,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 py-16">
           {/* Col 1: Brand */}
           <div className="lg:col-span-1">
-            <a href="#" className="font-display text-3xl text-slate-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors" aria-label="Sedvik Home">
+            <a href="/" className="font-display text-3xl text-slate-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors" aria-label="Sedvik Home">
               SED<span className="text-blue-600">VIK</span>
             </a>
             <p className="text-slate-500 dark:text-gray-500 text-sm mt-4 leading-relaxed">
