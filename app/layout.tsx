@@ -22,6 +22,9 @@ export const metadata: Metadata = {
     "Custom rollformed profiles for construction, automotive, solar, and industrial applications. 40+ years of precision manufacturing excellence.",
   keywords:
     "rollforming, metal profiles, custom fabrication, Z-purlins, C-channels, industrial manufacturing",
+  verification: {
+    google: "YvTGGMkDdbDm3c9qEc-ql8P0UIKUrr3BwrJ9I_AuDS4",
+  },
 };
 
 export default function RootLayout({
