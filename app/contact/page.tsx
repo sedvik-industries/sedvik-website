@@ -59,7 +59,6 @@ export default function ContactCardPage() {
           <h1 className="font-display text-6xl tracking-wide leading-none">
             SED<span className="text-[#224580]">VIK</span>
           </h1>
-          <p className="mt-2 text-sm font-semibold tracking-[0.25em] uppercase">Sedvik Industries</p>
           <p className="mt-3 text-sm text-[#0B1F3A]/70">
             Custom rollforming machine manufacturers · Est. 1986, Bangalore
           </p>
