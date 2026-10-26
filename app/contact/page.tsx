@@ -57,7 +57,7 @@ export default function ContactCardPage() {
       <div className="w-full max-w-md">
         <header className="text-center">
           <h1 className="font-display text-6xl tracking-wide leading-none">
-            SED<span className="text-blue-600">VIK</span>
+            SED<span className="text-[#224580]">VIK</span>
           </h1>
           <p className="mt-2 text-sm font-semibold tracking-[0.25em] uppercase">Sedvik Industries</p>
           <p className="mt-3 text-sm text-[#0B1F3A]/70">
