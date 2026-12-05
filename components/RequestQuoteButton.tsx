@@ -1,9 +1,29 @@
 "use client";
 
-export default function RequestQuoteButton({ className, label = "Request a Quote" }: { className?: string; label?: string }) {
+import { openQuoteModal, trackEvent } from "@/lib/analytics";
+
+export default function RequestQuoteButton({
+  className,
+  label = "Request a Quote",
+  trigger = "page_cta",
+  interest,
+}: {
+  className?: string;
+  label?: string;
+  trigger?: string;
+  interest?: string;
+}) {
   return (
     <button
-      onClick={() => window.dispatchEvent(new Event("open-quote-modal"))}
+      type="button"
+      onClick={() => {
+        trackEvent("cta_click", {
+          cta_label: label,
+          trigger_location: trigger,
+          interest: interest || "general",
+        });
+        openQuoteModal({ trigger, interest });
+      }}
       className={className}
     >
       {label}

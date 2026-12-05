@@ -1,10 +1,19 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
+function escapeHtml(value: unknown): string {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { name, company, email, phone, machine, message } = body;
+    const { name, company, email, phone, machine, message, attribution } = body;
 
     if (!name || !email || !message) {
       return NextResponse.json(
@@ -21,6 +30,22 @@ export async function POST(req: NextRequest) {
       },
     });
 
+    const safeName = escapeHtml(name);
+    const safeCompany = escapeHtml(company || "—");
+    const safeEmail = escapeHtml(email);
+    const safePhone = escapeHtml(phone || "—");
+    const safeMachine = escapeHtml(machine || "—");
+    const safeMessage = escapeHtml(message).replace(/\n/g, "<br/>");
+
+    const attrChannel = escapeHtml(attribution?.traffic_channel || "direct");
+    const attrSource = escapeHtml(attribution?.utm_source || "(direct)");
+    const attrMedium = escapeHtml(attribution?.utm_medium || "(none)");
+    const attrCampaign = escapeHtml(attribution?.utm_campaign || "(none)");
+    const attrAiSource = escapeHtml(attribution?.ai_source || "none");
+    const attrLanding = escapeHtml(attribution?.landing_page || "/");
+    const attrPage = escapeHtml(attribution?.submitted_from_path || "/");
+    const attrTrigger = escapeHtml(attribution?.trigger_location || "unknown");
+
     const html = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #0a0a0a; color: #ffffff; padding: 32px; border: 1px solid #1f2937;">
         <div style="border-bottom: 2px solid #1d6be5; padding-bottom: 16px; margin-bottom: 24px;">
@@ -30,34 +55,41 @@ export async function POST(req: NextRequest) {
 
         <table style="width: 100%; border-collapse: collapse;">
           <tr>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; width: 140px;">Full Name</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${name}</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; width: 150px;">Full Name</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${safeName}</td>
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Company</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${company || "—"}</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${safeCompany}</td>
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Email</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #1d6be5; font-size: 15px;"><a href="mailto:${email}" style="color: #1d6be5;">${email}</a></td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #1d6be5; font-size: 15px;"><a href="mailto:${safeEmail}" style="color: #1d6be5;">${safeEmail}</a></td>
           </tr>
           <tr>
             <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Phone</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${phone || "—"}</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${safePhone}</td>
           </tr>
           <tr>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Machine Interest</td>
-            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${machine || "—"}</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Machine / Product</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${safeMachine}</td>
           </tr>
           <tr>
             <td colspan="2" style="padding: 16px 0 8px; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Requirements / Message</td>
           </tr>
           <tr>
-            <td colspan="2" style="padding: 0 0 16px; color: #ffffff; font-size: 15px; line-height: 1.6; background: #111827; padding: 16px; border-left: 2px solid #1d6be5;">${message.replace(/\n/g, "<br/>")}</td>
+            <td colspan="2" style="padding: 16px; color: #ffffff; font-size: 15px; line-height: 1.6; background: #111827; border-left: 2px solid #1d6be5;">${safeMessage}</td>
           </tr>
         </table>
 
-        <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #1f2937; color: #9ca3af; font-size: 11px;">
+        <div style="margin-top: 24px; padding: 14px 16px; background: #111827; border: 1px solid #1f2937; font-size: 12px; color: #9ca3af; line-height: 1.7;">
+          <strong style="color: #60a5fa; text-transform: uppercase; letter-spacing: 1px;">Lead Source &amp; Attribution</strong><br/>
+          Channel: <span style="color: #ffffff;">${attrChannel}</span> · Source/Medium: <span style="color: #ffffff;">${attrSource} / ${attrMedium}</span><br/>
+          Campaign: <span style="color: #ffffff;">${attrCampaign}</span> · AI Source: <span style="color: #ffffff;">${attrAiSource}</span><br/>
+          Landing Page: <span style="color: #ffffff;">${attrLanding}</span> · Submitted From: <span style="color: #ffffff;">${attrPage}</span> (${attrTrigger})
+        </div>
+
+        <div style="margin-top: 20px; padding-top: 14px; border-top: 1px solid #1f2937; color: #9ca3af; font-size: 11px;">
           Submitted via sedvik.com · ${new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
         </div>
       </div>
@@ -66,8 +98,8 @@ export async function POST(req: NextRequest) {
     await transporter.sendMail({
       from: `"Sedvik Quote Form" <${process.env.GMAIL_USER}>`,
       to: "sedvikind@gmail.com",
-      replyTo: email,
-      subject: `New Quote Request — ${name}${company ? ` (${company})` : ""}`,
+      replyTo: String(email),
+      subject: `New Quote Request — ${String(name)}${company ? ` (${String(company)})` : ""}`,
       html,
     });
 

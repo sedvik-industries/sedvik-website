@@ -1,11 +1,13 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { motion, useInView } from "framer-motion";
 
 const industries = [
   {
     name: "Construction",
+    href: "/industries/construction-roofing",
     line: "Roofing machines, rolling shutter systems, and lock joint sections for residential and commercial projects.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="w-12 h-12">
@@ -18,6 +20,7 @@ const industries = [
   },
   {
     name: "Infrastructure",
+    href: "/industries/highway-infrastructure",
     line: "Guard rail rollforming machines for highways, expressways, and road safety barriers.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="w-12 h-12">
@@ -29,6 +32,7 @@ const industries = [
   },
   {
     name: "Agriculture",
+    href: "/industries/agriculture-greenhouse",
     line: "Greenhouse channel machines producing GI profiles with 15+ year life for modern farming structures.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="w-12 h-12">
@@ -40,8 +44,9 @@ const industries = [
     ),
   },
   {
-    name: "Architecture",
-    line: "Crimping machines and lock joint curtain rod sections for interior design and façade applications.",
+    name: "Automotive",
+    href: "/industries/automotive-oem",
+    line: "Up to 24-station OEM rollforming lines holding ±0.1 mm tolerances for door channels, bus frames, and bumpers.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="w-12 h-12">
         <rect x="8" y="10" width="32" height="28" />
@@ -51,8 +56,9 @@ const industries = [
     ),
   },
   {
-    name: "Industrial",
-    line: "Standard and custom rollforming machines for radiator fins, storage racks, and specialist metal sections.",
+    name: "Solar & Racking",
+    href: "/industries/solar-renewable-energy",
+    line: "Standard and heavy-duty rollforming lines for solar PV mounting struts, pallet storage racks, and C-rails.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="w-12 h-12">
         <rect x="8" y="28" width="14" height="12" /><rect x="26" y="28" width="14" height="12" />
@@ -97,22 +103,27 @@ export default function Industries() {
           {industries.map((industry, i) => (
             <motion.div
               key={industry.name}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0.9, y: 12 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="group bg-slate-50 dark:bg-[#111827] hover:bg-slate-100 dark:hover:bg-[#0d1520] p-8 flex flex-col gap-5 transition-colors duration-300"
+              transition={{ duration: 0.4, delay: i * 0.06 }}
+              className="group bg-slate-50 dark:bg-[#111827] hover:bg-slate-100 dark:hover:bg-[#0d1520] transition-colors duration-300"
             >
-              <div className="text-slate-400 dark:text-gray-600 group-hover:text-blue-500 transition-colors duration-300">
-                {industry.icon}
-              </div>
-              <div>
-                <h3 className="font-display text-2xl text-slate-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                  {industry.name}
-                </h3>
-                <p className="text-slate-500 dark:text-gray-500 text-sm leading-relaxed">
-                  {industry.line}
-                </p>
-              </div>
+              <Link href={industry.href} className="p-8 flex flex-col gap-5 h-full">
+                <div className="text-slate-400 dark:text-gray-500 group-hover:text-blue-500 transition-colors duration-300" aria-hidden="true">
+                  {industry.icon}
+                </div>
+                <div className="flex-1">
+                  <h3 className="font-display text-2xl text-slate-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                    {industry.name}
+                  </h3>
+                  <p className="text-slate-600 dark:text-gray-400 text-sm leading-relaxed">
+                    {industry.line}
+                  </p>
+                </div>
+                <span className="text-blue-600 dark:text-blue-400 text-xs font-bold tracking-widest uppercase">
+                  Explore →
+                </span>
+              </Link>
             </motion.div>
           ))}
         </div>

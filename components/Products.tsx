@@ -34,9 +34,17 @@ export default function Products() {
           >
             PRODUCTS BUILT TO YOUR EXACT REQUIREMENT
           </h2>
-          <p className="text-slate-500 dark:text-gray-500 text-sm max-w-xs leading-relaxed lg:text-right">
-            From standard rollforming sections to highly sophisticated custom profiles — designed using COPRA software and manufactured in-house at Bangalore.
-          </p>
+          <div className="lg:text-right space-y-2">
+            <p className="text-slate-600 dark:text-gray-400 text-sm max-w-xs leading-relaxed">
+              From standard rollforming sections to highly sophisticated custom profiles — designed using COPRA software and manufactured in-house at Bangalore.
+            </p>
+            <Link
+              href="/products"
+              className="inline-block text-blue-600 dark:text-blue-400 text-xs font-bold tracking-widest uppercase hover:underline"
+            >
+              View Full Product Catalog →
+            </Link>
+          </div>
         </div>
 
         {/* Grid */}
@@ -47,7 +55,7 @@ export default function Products() {
           {products.map((product, i) => (
             <motion.article
               key={product.slug}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0.9, y: 12 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: i * 0.06 }}
               className="group relative bg-white dark:bg-[#0A0A0A] hover:bg-slate-50 dark:hover:bg-[#0d1117] transition-colors duration-300"

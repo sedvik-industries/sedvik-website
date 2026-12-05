@@ -53,7 +53,7 @@ const actions = [
 
 export default function ContactCardPage() {
   return (
-    <main className="min-h-screen bg-[#F5F0E6] text-[#0B1F3A] flex justify-center px-4 py-10">
+    <main id="main-content" className="min-h-screen bg-[#F5F0E6] text-[#0B1F3A] flex justify-center px-4 py-10">
       <div className="w-full max-w-md">
         <header className="text-center">
           <h1 className="font-display text-6xl tracking-wide leading-none">

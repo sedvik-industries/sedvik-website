@@ -1,13 +1,15 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
+import { useRef } from "react";
+import Link from "next/link";
 import { motion, useInView } from "framer-motion";
+import { COMPANY } from "@/lib/site";
 
 const stats = [
-  { value: 38, suffix: "+", label: "Years Experience" },
-  { value: 300, suffix: "+", label: "Machines Delivered" },
-  { value: 20, suffix: "+", label: "Years Global Export" },
-  { value: 50, suffix: "+", label: "Machine Types Built" },
+  { value: COMPANY.stats.yearsExperience, label: "Years Experience" },
+  { value: COMPANY.stats.machinesDelivered, label: "Machines Delivered" },
+  { value: COMPANY.stats.yearsGlobalExport, label: "Years Global Export" },
+  { value: COMPANY.stats.machineTypesBuilt, label: "Machine Types Built" },
 ];
 
 const capabilities = [
@@ -20,33 +22,6 @@ const capabilities = [
   "Guard rail machines to international highway standards",
   "Lock joint sections, crimping and roofing machines",
 ];
-
-function Counter({ value, suffix, decimals = 0 }: { value: number; suffix: string; decimals?: number }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true });
-  const [displayed, setDisplayed] = useState(0);
-
-  useEffect(() => {
-    if (!inView) return;
-    const duration = 1500;
-    const start = Date.now();
-    const tick = () => {
-      const elapsed = Date.now() - start;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setDisplayed(eased * value);
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  }, [inView, value]);
-
-  return (
-    <span ref={ref}>
-      {decimals > 0 ? displayed.toFixed(decimals) : Math.floor(displayed)}
-      {suffix}
-    </span>
-  );
-}
 
 export default function WhyUs() {
   const ref = useRef<HTMLDivElement>(null);
@@ -63,8 +38,10 @@ export default function WhyUs() {
           {/* Left column */}
           <div className="lg:pr-16 lg:border-r border-slate-200 dark:border-[#1F2937]">
             <div className="flex items-center gap-3 mb-4">
-              <span className="block w-8 h-px bg-blue-600" />
-              <span className="text-blue-500 text-xs font-bold tracking-[0.3em] uppercase">Why Sedvik</span>
+              <span className="block w-8 h-px bg-blue-600" aria-hidden="true" />
+              <span className="text-blue-600 dark:text-blue-400 text-xs font-bold tracking-[0.3em] uppercase">
+                Why Sedvik
+              </span>
             </div>
 
             <h2
@@ -74,20 +51,20 @@ export default function WhyUs() {
               THE SEDVIK ADVANTAGE
             </h2>
 
-            {/* Stats grid */}
+            {/* Stats grid — renders real values in SSR HTML for SEO & AI crawlers */}
             <div ref={ref} className="grid grid-cols-2 gap-px bg-slate-200 dark:bg-[#1F2937]">
               {stats.map((stat, i) => (
                 <motion.div
                   key={stat.label}
-                  initial={{ opacity: 0 }}
+                  initial={{ opacity: 0.9 }}
                   animate={inView ? { opacity: 1 } : {}}
-                  transition={{ delay: i * 0.15 }}
+                  transition={{ delay: i * 0.08 }}
                   className="bg-white dark:bg-[#0A0A0A] p-6"
                 >
                   <div className="font-display text-4xl lg:text-5xl text-blue-600 mb-1">
-                    <Counter value={stat.value} suffix={stat.suffix} decimals={stat.value % 1 !== 0 ? 1 : 0} />
+                    {stat.value}
                   </div>
-                  <div className="text-slate-500 dark:text-gray-500 text-xs tracking-widest uppercase">
+                  <div className="text-slate-600 dark:text-gray-400 text-xs tracking-widest uppercase">
                     {stat.label}
                   </div>
                 </motion.div>
@@ -95,8 +72,20 @@ export default function WhyUs() {
             </div>
 
             <p className="text-slate-600 dark:text-gray-400 mt-8 leading-relaxed">
-              Established in 1986, Sedvik Industries has been designing and manufacturing precision rollforming machines for India&apos;s most demanding industrial applications. Our founder brings 18+ years of experience from DEMAG AG and Tube Products of India — engineering excellence built into every machine we produce.
+              Established in 1986, Sedvik Industries has been designing and manufacturing precision
+              rollforming machines for India&apos;s most demanding industrial applications. Our
+              founder brings 18+ years of experience from DEMAG AG and Tube Products of India —
+              engineering excellence built into every machine we produce.
             </p>
+
+            <div className="mt-6">
+              <Link
+                href="/about"
+                className="text-blue-600 dark:text-blue-400 text-xs font-bold tracking-widest uppercase hover:underline"
+              >
+                Read Our Full Story &amp; Leadership Credentials →
+              </Link>
+            </div>
           </div>
 
           {/* Right column */}
@@ -109,26 +98,35 @@ export default function WhyUs() {
                 {capabilities.map((item, i) => (
                   <motion.li
                     key={item}
-                    initial={{ opacity: 0, x: 20 }}
+                    initial={{ opacity: 0.9, x: 10 }}
                     animate={inView ? { opacity: 1, x: 0 } : {}}
-                    transition={{ delay: 0.3 + i * 0.06 }}
+                    transition={{ delay: 0.1 + i * 0.04 }}
                     className="flex items-start gap-4 py-4 border-b border-slate-200 dark:border-[#1F2937] last:border-0"
                   >
-                    <span className="mt-1 flex-shrink-0 w-5 h-5 bg-blue-600/10 border border-blue-600/30 flex items-center justify-center">
-                      <svg className="w-3 h-3 text-blue-500" viewBox="0 0 12 12" fill="currentColor">
+                    <span
+                      className="mt-1 flex-shrink-0 w-5 h-5 bg-blue-600/10 border border-blue-600/30 flex items-center justify-center"
+                      aria-hidden="true"
+                    >
+                      <svg
+                        className="w-3 h-3 text-blue-600 dark:text-blue-400"
+                        viewBox="0 0 12 12"
+                        fill="currentColor"
+                      >
                         <path d="M10.28 1.28L3.989 8.575 1.695 6.28A1 1 0 00.281 7.695l3 3a1 1 0 001.414 0l7-8a1 1 0 10-1.414-1.414z" />
                       </svg>
                     </span>
-                    <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{item}</span>
+                    <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">
+                      {item}
+                    </span>
                   </motion.li>
                 ))}
               </ul>
 
               <div className="mt-8 flex gap-3 flex-wrap">
-                {["Est. 1986", "COPRA Certified", "Global Exports"].map((cert) => (
+                {["Est. 1986", "COPRA Germany Tooling", "Global Exports"].map((cert) => (
                   <span
                     key={cert}
-                    className="text-xs font-mono text-slate-500 dark:text-gray-500 border border-slate-200 dark:border-[#1F2937] px-3 py-1.5"
+                    className="text-xs font-mono text-slate-600 dark:text-gray-400 border border-slate-200 dark:border-[#1F2937] px-3 py-1.5"
                   >
                     {cert}
                   </span>
@@ -141,61 +139,78 @@ export default function WhyUs() {
         {/* Leadership */}
         <div className="mt-24 pt-16 border-t border-slate-200 dark:border-[#1F2937]">
           <div className="flex items-center gap-3 mb-12">
-            <span className="block w-8 h-px bg-blue-600" />
-            <span className="text-blue-500 text-xs font-bold tracking-[0.3em] uppercase">Leadership</span>
+            <span className="block w-8 h-px bg-blue-600" aria-hidden="true" />
+            <span className="text-blue-600 dark:text-blue-400 text-xs font-bold tracking-[0.3em] uppercase">
+              Leadership
+            </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
-
-            {/* ── Vivek Shetty ── */}
             <div className="flex gap-10 lg:pr-16 lg:border-r border-b lg:border-b-0 border-slate-200 dark:border-[#1F2937] pb-12 lg:pb-0">
               <div className="flex-shrink-0">
                 <h3 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white leading-none mb-2">
-                  VIVEK<br />SHETTY
+                  VIVEK
+                  <br />
+                  SHETTY
                 </h3>
-                <p className="text-blue-500 text-sm font-bold tracking-[0.2em] uppercase mt-4">
+                <p className="text-blue-600 dark:text-blue-400 text-sm font-bold tracking-[0.2em] uppercase mt-4">
                   CEO
                 </p>
               </div>
               <div className="flex-1">
-                <p className="text-slate-500 dark:text-gray-500 text-xs font-bold tracking-[0.3em] uppercase mb-5">Experience</p>
+                <p className="text-slate-600 dark:text-gray-400 text-xs font-bold tracking-[0.3em] uppercase mb-5">
+                  Experience
+                </p>
                 <ul className="space-y-4">
                   {["Chicago Roll Company, USA", "Shape Corporation, USA"].map((co) => (
                     <li key={co} className="flex items-start gap-3">
-                      <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full" />
-                      <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{co}</span>
+                      <span
+                        className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full"
+                        aria-hidden="true"
+                      />
+                      <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">
+                        {co}
+                      </span>
                     </li>
                   ))}
                 </ul>
               </div>
             </div>
 
-            {/* ── A.S. Shetty ── */}
             <div className="flex gap-10 lg:pl-16 pt-12 lg:pt-0">
               <div className="flex-shrink-0">
                 <h3 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white leading-none mb-2">
-                  A.S.<br />SHETTY
+                  A.S.
+                  <br />
+                  SHETTY
                 </h3>
-                <p className="text-blue-500 text-sm font-bold tracking-[0.2em] uppercase mt-4">
+                <p className="text-blue-600 dark:text-blue-400 text-sm font-bold tracking-[0.2em] uppercase mt-4">
                   Founder
                 </p>
               </div>
               <div className="flex-1">
-                <p className="text-slate-500 dark:text-gray-500 text-xs font-bold tracking-[0.3em] uppercase mb-5">Experience</p>
+                <p className="text-slate-600 dark:text-gray-400 text-xs font-bold tracking-[0.3em] uppercase mb-5">
+                  Experience
+                </p>
                 <ul className="space-y-4">
-                  {["DEMAG AG., Germany", "Tube Products of India", "TI Metal Sections Ltd."].map((co) => (
-                    <li key={co} className="flex items-start gap-3">
-                      <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full" />
-                      <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">{co}</span>
-                    </li>
-                  ))}
+                  {["DEMAG AG., Germany", "Tube Products of India", "TI Metal Sections Ltd."].map(
+                    (co) => (
+                      <li key={co} className="flex items-start gap-3">
+                        <span
+                          className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 bg-blue-600 rounded-full"
+                          aria-hidden="true"
+                        />
+                        <span className="text-slate-700 dark:text-gray-300 text-sm leading-relaxed">
+                          {co}
+                        </span>
+                      </li>
+                    )
+                  )}
                 </ul>
               </div>
             </div>
-
           </div>
         </div>
-
       </div>
     </section>
   );

@@ -34,9 +34,17 @@ export default function Machines() {
           >
             ROLL FORMING MACHINES FOR EVERY APPLICATION
           </h2>
-          <p className="text-slate-500 dark:text-gray-500 text-sm max-w-xs leading-relaxed lg:text-right">
-            From standard structural rollforming to specialist automotive, greenhouse, and HVAC duct machines — designed using COPRA software and built in Bangalore.
-          </p>
+          <div className="lg:text-right space-y-2">
+            <p className="text-slate-600 dark:text-gray-400 text-sm max-w-xs leading-relaxed">
+              From standard structural rollforming to specialist automotive, greenhouse, and HVAC duct machines — designed using COPRA software and built in Bangalore.
+            </p>
+            <Link
+              href="/machines"
+              className="inline-block text-blue-600 dark:text-blue-400 text-xs font-bold tracking-widest uppercase hover:underline"
+            >
+              Compare All 11 Machines →
+            </Link>
+          </div>
         </div>
 
         {/* Grid */}
@@ -47,7 +55,7 @@ export default function Machines() {
           {machines.map((machine, i) => (
             <motion.article
               key={machine.slug}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0.9, y: 12 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: i * 0.06 }}
               className="group relative bg-white dark:bg-[#0A0A0A] hover:bg-slate-50 dark:hover:bg-[#0d1117] transition-colors duration-300"
