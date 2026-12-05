@@ -24,7 +24,7 @@ export const globalFaqs: FaqItem[] = [
     category: "Machines & Tooling",
     question: "What types of roll forming machines does Sedvik Industries build?",
     answer:
-      "Sedvik designs and manufactures 11 primary machine lines plus bespoke custom machines: Standard Roll Forming Machines (C/Z purlins, cable trays, solar rails), Roofing Roll Forming Machines (18-station trapezoidal/corrugated), Corrugated Sheet Machines, Highway Guard Rail Machines (W-beam and thrie-beam), Door Frame Machines, Automotive Roll Forming Lines (up to 24 stations, ±0.1 mm), UPVC Reinforcement Strip Machines, Greenhouse Channel Machines, HVAC Air Duct Machines, Rolling Shutter Machines, Highway/Railway Noise Barrier Machines, and Pallet Storage Rack Machines.",
+      "Sedvik designs and manufactures 12 primary machine lines plus bespoke custom machines: Standard Roll Forming Machines (C/Z purlins, cable trays, solar rails), Roofing Roll Forming Machines (18-station trapezoidal/corrugated), Corrugated Sheet Machines, Highway Guard Rail Machines (W-beam and thrie-beam), Door Frame Machines, Automotive Roll Forming Lines (up to 24 stations, ±0.1 mm), UPVC Reinforcement Strip Machines, Greenhouse Channel Machines, HVAC Air Duct Machines, Rolling Shutter Machines, Highway/Railway Noise Barrier Machines, and Pallet Storage Rack Machines.",
   },
   {
     category: "Machines & Tooling",

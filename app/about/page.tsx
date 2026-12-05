@@ -203,20 +203,20 @@ export default function AboutPage() {
                 {COMPANY.address.postalCode} · {COMPANY.phoneMobile}
               </p>
             </div>
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap lg:flex-nowrap gap-3 shrink-0">
               <RequestQuoteButton
                 trigger="about_cta"
-                className="bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold tracking-widest uppercase px-8 py-4 transition-colors"
+                className="bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold tracking-widest uppercase px-6 py-4 transition-colors whitespace-nowrap"
               />
               <Link
                 href="/machines"
-                className="border border-slate-300 dark:border-[#1F2937] hover:border-blue-600 text-slate-800 dark:text-white text-xs font-bold tracking-widest uppercase px-8 py-4 transition-colors"
+                className="border border-slate-300 dark:border-[#1F2937] hover:border-blue-600 text-slate-800 dark:text-white text-xs font-bold tracking-widest uppercase px-6 py-4 transition-colors whitespace-nowrap"
               >
                 Explore Machines
               </Link>
               <Link
                 href="/products"
-                className="border border-slate-300 dark:border-[#1F2937] hover:border-blue-600 text-slate-800 dark:text-white text-xs font-bold tracking-widest uppercase px-8 py-4 transition-colors"
+                className="border border-slate-300 dark:border-[#1F2937] hover:border-blue-600 text-slate-800 dark:text-white text-xs font-bold tracking-widest uppercase px-6 py-4 transition-colors whitespace-nowrap"
               >
                 Explore Products
               </Link>

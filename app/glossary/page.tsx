@@ -58,18 +58,29 @@ export default function GlossaryPage() {
             <h1 className="font-display text-5xl lg:text-8xl text-slate-900 dark:text-white leading-none mb-4">
               ROLL FORMING ENGINEERING GLOSSARY
             </h1>
-            <p className="text-slate-600 dark:text-gray-300 text-lg max-w-2xl leading-relaxed">
+            <p className="text-slate-600 dark:text-gray-300 text-lg max-w-2xl leading-relaxed mb-8">
               Clear, concise definitions of cold roll forming processes, COPRA tooling concepts,
               forming defects, and industrial section standards — compiled by Sedvik&apos;s Peenya,
               Bangalore engineering team.
             </p>
+            <div className="flex flex-wrap gap-3">
+              {categories.map((cat) => (
+                <a
+                  key={cat}
+                  href={`#cat-${cat.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                  className="text-xs font-mono uppercase tracking-wider border border-slate-300 dark:border-[#1F2937] hover:border-blue-600 text-slate-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 px-4 py-2 transition-colors"
+                >
+                  {cat}
+                </a>
+              ))}
+            </div>
           </div>
         </section>
 
         <section className="py-16 lg:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
             {categories.map((cat) => (
-              <div key={cat}>
+              <div key={cat} id={`cat-${cat.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} className="scroll-mt-24">
                 <h2 className="font-display text-3xl lg:text-4xl text-slate-900 dark:text-white mb-6 pb-3 border-b border-slate-200 dark:border-[#1F2937]">
                   {cat.toUpperCase()}
                 </h2>

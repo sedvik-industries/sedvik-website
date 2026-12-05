@@ -13,7 +13,7 @@ import { collectionPageSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Roll Forming Machines Catalog — Custom & Heavy-Duty Lines",
   description:
-    "Explore all 11 custom cold roll forming machine lines engineered in Bangalore by Sedvik Industries: Roofing, Guard Rail (W/Thrie-beam), Automotive, Solar, Greenhouse, HVAC Ducts, Rolling Shutter, Noise Barrier & Storage Rack lines.",
+    "Explore all 12 custom cold roll forming machine lines engineered in Bangalore by Sedvik Industries: Standard, Roofing, Corrugated, Guard Rail (W/Thrie-beam), Door Frame, Automotive, UPVC, Greenhouse, HVAC Ducts, Rolling Shutter, Noise Barrier & Storage Rack lines.",
   alternates: {
     canonical: absoluteUrl("/machines"),
   },
@@ -30,7 +30,7 @@ export default function MachinesIndexPage() {
   const schema = collectionPageSchema({
     name: "Roll Forming Machines",
     description:
-      "Complete catalog of 11 precision cold roll forming machine lines engineered by Sedvik Industries in Bangalore, India.",
+      `Complete catalog of ${machines.length} precision cold roll forming machine lines engineered by Sedvik Industries in Bangalore, India.`,
     path: "/machines",
     items: machines.map((m) => ({
       name: m.name,
@@ -69,7 +69,7 @@ export default function MachinesIndexPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="block w-8 h-px bg-blue-600" aria-hidden="true" />
                 <span className="text-blue-600 dark:text-blue-400 text-xs font-bold tracking-[0.3em] uppercase">
-                  11 Machine Lines · COPRA Germany Tooling
+                  {machines.length} Machine Lines · COPRA Germany Tooling
                 </span>
               </div>
               <h1 className="font-display text-5xl lg:text-8xl text-slate-900 dark:text-white leading-none mb-4">
@@ -98,13 +98,31 @@ export default function MachinesIndexPage() {
                   className="group bg-white dark:bg-[#0A0A0A] hover:bg-slate-50 dark:hover:bg-[#0d1117] transition-colors flex flex-col"
                 >
                   <Link href={`/machines/${machine.slug}`} className="flex flex-col h-full">
-                    <div className="relative w-full h-56 bg-slate-100 dark:bg-[#111827] overflow-hidden">
+                    <div
+                      className={`relative w-full h-56 overflow-hidden ${
+                        [
+                          "greenhouse-roll-forming-machine",
+                          "upvc-reinforcement-machine",
+                          "air-ducts-roll-forming-machine",
+                        ].includes(machine.slug)
+                          ? "bg-white"
+                          : "bg-slate-100 dark:bg-[#111827]"
+                      }`}
+                    >
                       <Image
                         src={machine.image}
                         alt={`${machine.name} manufactured by Sedvik Industries Bangalore`}
                         fill
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        className={`${
+                          [
+                            "greenhouse-roll-forming-machine",
+                            "upvc-reinforcement-machine",
+                            "air-ducts-roll-forming-machine",
+                          ].includes(machine.slug)
+                            ? "object-contain object-center p-2"
+                            : "object-cover object-center"
+                        } group-hover:scale-105 transition-transform duration-500`}
                       />
                     </div>
                     <div className="p-6 flex flex-col flex-1">
@@ -164,12 +182,20 @@ export default function MachinesIndexPage() {
                 <tbody className="divide-y divide-slate-200 dark:divide-[#1F2937]">
                   {machines.map((m) => {
                     const mat = m.specs.find((s) => s.label === "Material")?.value || "Steel Coil";
-                    const gauge =
-                      m.specs.find((s) => ["Gauge", "Tolerance", "Stations"].includes(s.label))
-                        ?.value || "Custom";
+                    const specEntry = m.specs.find((s) =>
+                      ["Gauge", "Tolerance", "Stations", "Power"].includes(s.label)
+                    );
+                    const keySpec = specEntry
+                      ? `${specEntry.label}: ${specEntry.value}`
+                      : "Custom Engineered";
+                    const profileEntry = m.specs.find((s) =>
+                      ["Profile", "Sections"].includes(s.label)
+                    );
+                    const rawProfile = profileEntry
+                      ? profileEntry.value
+                      : m.tagline.replace(/^(High-speed|Heavy-duty|Dedicated|Precision)\s+/i, "");
                     const profile =
-                      m.specs.find((s) => ["Profile", "Sections", "Type"].includes(s.label))
-                        ?.value || "Custom";
+                      rawProfile.charAt(0).toUpperCase() + rawProfile.slice(1);
                     return (
                       <tr key={m.slug} className="hover:bg-slate-50 dark:hover:bg-[#111827]/50">
                         <td className="px-4 py-3 font-medium">
@@ -182,7 +208,7 @@ export default function MachinesIndexPage() {
                         </td>
                         <td className="px-4 py-3 text-slate-700 dark:text-gray-300">{mat}</td>
                         <td className="px-4 py-3 font-mono text-slate-700 dark:text-gray-300">
-                          {gauge}
+                          {keySpec}
                         </td>
                         <td className="px-4 py-3 text-slate-700 dark:text-gray-300">{profile}</td>
                       </tr>

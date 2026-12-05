@@ -151,15 +151,18 @@ export default function Gallery() {
               initial={{ scale: 0.95 }}
               animate={{ scale: 1 }}
               exit={{ scale: 0.95 }}
-              className="relative max-w-5xl w-full max-h-[90vh] aspect-[4/3]"
+              transition={{ duration: 0.18 }}
+              className="relative max-w-5xl w-full h-[75vh] bg-black"
               onClick={(e) => e.stopPropagation()}
             >
               <Image
+                key={photos[lightbox].src}
                 src={photos[lightbox].src}
                 alt={photos[lightbox].alt}
                 fill
-                sizes="100vw"
-                quality={90}
+                sizes="(max-width: 1024px) 100vw, 1024px"
+                priority
+                quality={80}
                 className="object-contain"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 p-6">

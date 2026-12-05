@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import QuoteModal from "@/components/QuoteModal";
+import RequestQuoteButton from "@/components/RequestQuoteButton";
 import JsonLd from "@/components/JsonLd";
 import { industries } from "@/lib/industries";
 import { absoluteUrl } from "@/lib/site";
@@ -115,6 +116,36 @@ export default function IndustriesIndexPage() {
                 </Link>
               </article>
             ))}
+
+            {/* 6th symmetrical card — Custom OEM Sectors */}
+            <article className="bg-slate-900 dark:bg-[#111827] border border-blue-600/40 p-8 flex flex-col justify-between text-white">
+              <div>
+                <div className="text-blue-400 text-xs font-mono uppercase tracking-[0.25em] mb-3">
+                  Bespoke Engineering
+                </div>
+                <h2 className="font-display text-4xl text-white mb-3">
+                  CUSTOM OEM &amp; SPECIALIST PROFILES
+                </h2>
+                <p className="text-slate-300 text-sm leading-relaxed mb-6">
+                  Have a unique cross-section for railways, defence, material handling, CNC machine
+                  tools, or custom industrial frames? Our Bangalore engineers design COPRA-simulated
+                  lines to any CAD drawing.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 pt-4 border-t border-white/15">
+                <RequestQuoteButton
+                  trigger="industries_custom_card"
+                  label="Submit Your Drawing"
+                  className="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold tracking-widest uppercase px-5 py-3 transition-colors"
+                />
+                <Link
+                  href="/tools/roll-forming-estimator"
+                  className="border border-white/30 hover:border-blue-400 text-white text-xs font-bold tracking-widest uppercase px-5 py-3 transition-colors"
+                >
+                  Line Estimator →
+                </Link>
+              </div>
+            </article>
           </div>
         </section>
       </main>

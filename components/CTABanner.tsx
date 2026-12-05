@@ -30,41 +30,23 @@ export default function CTABanner() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left — CTA content */}
           <div>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5 }}
-              className="text-blue-100 text-xs font-bold tracking-[0.3em] uppercase mb-4"
-            >
+            <p className="text-blue-100 text-xs font-bold tracking-[0.3em] uppercase mb-4">
               Get Started Today
-            </motion.p>
+            </p>
 
-            <motion.h2
+            <h2
               id="cta-heading"
-              initial={{ opacity: 0, y: 30 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: 0.1 }}
               className="font-display text-5xl lg:text-7xl text-white leading-none mb-6"
             >
               READY TO START YOUR PROJECT?
-            </motion.h2>
+            </h2>
 
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              className="text-blue-50 text-lg mb-10 leading-relaxed"
-            >
+            <p className="text-blue-50 text-lg mb-10 leading-relaxed">
               Share your profile drawing or machine requirement. Our engineering team in Bangalore
               will review and respond with a detailed proposal promptly.
-            </motion.p>
+            </p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: 0.3 }}
-              className="flex flex-wrap gap-4"
-            >
+            <div className="flex flex-wrap gap-4">
               <button
                 type="button"
                 onClick={() => {
@@ -84,15 +66,10 @@ export default function CTABanner() {
               >
                 Call {COMPANY.phoneMobile}
               </a>
-            </motion.div>
+            </div>
 
             {/* Trust signals */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={inView ? { opacity: 1 } : {}}
-              transition={{ duration: 0.5, delay: 0.5 }}
-              className="mt-12 flex flex-wrap gap-6 items-center"
-            >
+            <div className="mt-12 flex flex-wrap gap-6 items-center">
               {[
                 "Est. 1986 Bangalore",
                 "COPRA Roll Tooling Design",
@@ -111,14 +88,14 @@ export default function CTABanner() {
                   {trust}
                 </div>
               ))}
-            </motion.div>
+            </div>
           </div>
 
           {/* Right — Google Map (High-Contrast Slate-900 card in both light & dark modes) */}
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
+            initial={{ opacity: 0.95, x: 10 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.7, delay: 0.3 }}
+            transition={{ duration: 0.5 }}
             className="flex flex-col gap-0 shadow-2xl"
           >
             {/* Map header */}

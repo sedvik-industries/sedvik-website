@@ -42,7 +42,7 @@ export default function Machines() {
               href="/machines"
               className="inline-block text-blue-600 dark:text-blue-400 text-xs font-bold tracking-widest uppercase hover:underline"
             >
-              Compare All 11 Machines →
+              Compare All {machines.length} Machines →
             </Link>
           </div>
         </div>

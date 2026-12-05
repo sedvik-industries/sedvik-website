@@ -54,7 +54,7 @@ export default function Navbar({ lightBg = false }: { lightBg?: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const { theme, toggle } = useTheme();
 
-  const isScrolled = scrolled || lightBg;
+  const isScrolled = scrolled || lightBg || menuOpen;
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
