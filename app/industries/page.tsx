@@ -70,8 +70,8 @@ export default function IndustriesIndexPage() {
               INDUSTRIES WE SERVE
             </h1>
             <p className="text-slate-600 dark:text-gray-300 text-lg max-w-2xl leading-relaxed">
-              Engineered cold roll forming lines and custom steel profiles tailored to Indian and
-              global manufacturing standards across five core industrial verticals.
+              Cold roll forming lines and custom steel profiles built to Indian and international
+              manufacturing standards across five core industrial verticals.
             </p>
           </div>
         </section>
@@ -121,7 +121,7 @@ export default function IndustriesIndexPage() {
             <article className="bg-slate-900 dark:bg-[#111827] border border-blue-600/40 p-8 flex flex-col justify-between text-white">
               <div>
                 <div className="text-blue-400 text-xs font-mono uppercase tracking-[0.25em] mb-3">
-                  Bespoke Engineering
+                  Custom Engineering
                 </div>
                 <h2 className="font-display text-4xl text-white mb-3">
                   CUSTOM OEM &amp; SPECIALIST PROFILES

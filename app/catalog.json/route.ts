@@ -25,6 +25,7 @@ export function GET() {
         rss_feed: `${SITE_URL}/feed.xml`,
         blog_json: `${SITE_URL}/blog/index.json`,
         estimator_tool: `${SITE_URL}/tools/roll-forming-estimator`,
+        exports: `${SITE_URL}/exports`,
       },
       machines: machines.map((m) => ({
         ...m,

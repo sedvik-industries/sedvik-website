@@ -32,6 +32,7 @@ function checkHostRedirect(path, host) {
 const htmlRoutes = [
   "/",
   "/about",
+  "/exports",
   "/machines",
   "/machines/guard-rail-roll-forming-machine",
   "/machines/automotive-roll-forming-machine",

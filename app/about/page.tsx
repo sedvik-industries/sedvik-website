@@ -62,10 +62,9 @@ export default function AboutPage() {
             </h1>
             <p className="text-slate-600 dark:text-gray-300 text-lg lg:text-xl max-w-3xl leading-relaxed">
               Sedvik Industries designs and manufactures custom cold roll forming machines,
-              COPRA-engineered roll tooling, and precision cold-formed steel sections from our
-              facility in Peenya Industrial Area, Bengaluru — trusted by Volvo, JBM, Tata
-              Marcopolo, Kirby (Kuwait), and global industrial manufacturers for over{" "}
-              {COMPANY.stats.yearsExperience} years.
+              COPRA-engineered roll tooling, and cold-formed steel sections from our facility in
+              Peenya Industrial Area, Bengaluru. Trusted by Volvo, JBM, Tata Marcopolo, Kirby
+              (Kuwait), and industrial manufacturers for over {COMPANY.stats.yearsExperience} years.
             </p>
           </div>
         </section>
@@ -101,18 +100,18 @@ export default function AboutPage() {
                 GERMAN &amp; US ROLLFORMING LINEAGE, BUILT IN INDIA
               </h2>
               <p className="text-slate-600 dark:text-gray-300 leading-relaxed">
-                Founded in 1986 by <strong>A.S. Shetty</strong> — who brought 18+ years of
-                heavy industrial rollforming and tube-mill engineering experience from{" "}
+                Founded in 1986 by <strong>A.S. Shetty</strong>, who brought 18+ years of heavy
+                industrial rollforming and tube-mill engineering experience from{" "}
                 <strong>DEMAG AG (Germany)</strong>, <strong>Tube Products of India</strong>, and{" "}
-                <strong>TI Metal Sections Ltd.</strong> — Sedvik Industries pioneered precision
-                custom roll forming machinery in South India, including India&apos;s first embossed
-                rolling shutter roll forming machines.
+                <strong>TI Metal Sections Ltd.</strong>, Sedvik Industries built South India&apos;s
+                custom roll forming machinery base, including India&apos;s first embossed rolling
+                shutter machines.
               </p>
               <p className="text-slate-600 dark:text-gray-300 leading-relaxed">
-                Today, under CEO <strong>Vivek Shetty</strong> — whose international rollforming
-                career includes <strong>Chicago Roll Company (USA)</strong> and{" "}
-                <strong>Shape Corporation (USA)</strong> — Sedvik pairs global automotive-grade
-                tooling methodology with in-house CNC turning centers and{" "}
+                Today, under CEO <strong>Vivek Shetty</strong> (formerly of{" "}
+                <strong>Chicago Roll Company, USA</strong> and{" "}
+                <strong>Shape Corporation, USA</strong>), Sedvik pairs automotive-grade tooling
+                standards with in-house CNC turning centers and{" "}
                 <strong>COPRA RF roll tooling design software (dataM, Germany)</strong>.
               </p>
             </div>
@@ -140,7 +139,7 @@ export default function AboutPage() {
                 <li>
                   <strong className="text-slate-900 dark:text-white">Pre-Dispatch Coil Trials:</strong>{" "}
                   Every machine is tested on customer-grade MS, GI, SS, or High-Strength Steel coil
-                  at Peenya, Bangalore prior to domestic or export dispatch.
+                  at Peenya, Bangalore before domestic or export dispatch.
                 </li>
               </ul>
             </div>

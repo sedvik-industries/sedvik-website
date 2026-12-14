@@ -40,7 +40,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     slug: "springback",
     category: "Quality & Defects",
     definition:
-      "The elastic recovery of cold-formed metal after passing through a forming roll station, causing bend angles to open slightly beyond the roll angle. High-Strength Steel (HSS) exhibits significantly higher springback than mild steel and requires calculated over-bending in the final stations.",
+      "The elastic recovery of cold-formed metal after passing through a forming roll station, causing bend angles to open slightly beyond the roll angle. High-Strength Steel (HSS) shows much higher springback than mild steel and requires calculated over-bending in the final stations.",
     relatedPath: "/machines/automotive-roll-forming-machine",
     relatedLabel: "Automotive HSS Roll Forming",
   },

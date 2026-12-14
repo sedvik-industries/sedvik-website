@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
+const MAX_ATTACHMENT_BYTES = 5 * 1024 * 1024;
+const ALLOWED_EXTS = [".pdf", ".dwg", ".dxf", ".step", ".stp", ".png", ".jpg", ".jpeg"];
+
 function escapeHtml(value: unknown): string {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -10,16 +13,50 @@ function escapeHtml(value: unknown): string {
     .replace(/'/g, "&#39;");
 }
 
+function sanitizeFilename(name: string): string {
+  return name.replace(/[^a-zA-Z0-9._-]/g, "_").slice(0, 120) || "drawing.pdf";
+}
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { name, company, email, phone, machine, message, attribution } = body;
+    const { name, company, email, phone, machine, message, attribution, attachment } = body;
 
     if (!name || !email || !message) {
       return NextResponse.json(
         { error: "Name, email, and message are required." },
         { status: 400 }
       );
+    }
+
+    const attachments: { filename: string; content: Buffer; contentType?: string }[] = [];
+    let attachmentLabel = "None";
+
+    if (attachment && attachment.filename && attachment.contentBase64) {
+      const cleanName = sanitizeFilename(String(attachment.filename));
+      const lower = cleanName.toLowerCase();
+      if (!ALLOWED_EXTS.some((ext) => lower.endsWith(ext))) {
+        return NextResponse.json(
+          { error: "Unsupported drawing file type. Use PDF, DWG, DXF, STEP, PNG, or JPG." },
+          { status: 400 }
+        );
+      }
+      const buf = Buffer.from(String(attachment.contentBase64), "base64");
+      if (buf.length > MAX_ATTACHMENT_BYTES) {
+        return NextResponse.json(
+          { error: "Drawing file exceeds 5 MB limit." },
+          { status: 400 }
+        );
+      }
+      attachments.push({
+        filename: cleanName,
+        content: buf,
+        contentType:
+          typeof attachment.contentType === "string"
+            ? attachment.contentType
+            : "application/octet-stream",
+      });
+      attachmentLabel = `${escapeHtml(cleanName)} (${Math.max(1, Math.round(buf.length / 1024))} KB)`;
     }
 
     const transporter = nodemailer.createTransport({
@@ -75,6 +112,10 @@ export async function POST(req: NextRequest) {
             <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #ffffff; font-size: 15px;">${safeMachine}</td>
           </tr>
           <tr>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Drawing Attached</td>
+            <td style="padding: 10px 0; border-bottom: 1px solid #1f2937; color: #60a5fa; font-size: 14px;">${attachmentLabel}</td>
+          </tr>
+          <tr>
             <td colspan="2" style="padding: 16px 0 8px; color: #9ca3af; font-size: 12px; text-transform: uppercase; letter-spacing: 1px;">Requirements / Message</td>
           </tr>
           <tr>
@@ -101,6 +142,7 @@ export async function POST(req: NextRequest) {
       replyTo: String(email),
       subject: `New Quote Request — ${String(name)}${company ? ` (${String(company)})` : ""}`,
       html,
+      attachments,
     });
 
     return NextResponse.json({ success: true });

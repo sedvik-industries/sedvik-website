@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import QuoteModal from "@/components/QuoteModal";
 import RequestQuoteButton from "@/components/RequestQuoteButton";
+import PrintSpecButton from "@/components/PrintSpecButton";
 import FaqSection from "@/components/FaqSection";
 import JsonLd from "@/components/JsonLd";
 import { getProduct, products } from "@/lib/products";
@@ -258,6 +259,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                     trigger={`product_${product.slug}`}
                     interest={product.name}
                   />
+                  <PrintSpecButton itemName={product.name} itemType="product" />
                   <a
                     href={COMPANY.phoneMobileHref}
                     className="block w-full border border-slate-300 dark:border-[#1F2937] hover:border-blue-600 text-slate-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-white font-bold text-sm tracking-widest uppercase py-3 transition-colors duration-200 text-center"
@@ -296,7 +298,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         />
 
         {/* Related Products */}
-        <section className="py-16 border-t border-slate-200 dark:border-[#1F2937] bg-slate-50 dark:bg-[#0D1117]">
+        <section className="print:hidden py-16 border-t border-slate-200 dark:border-[#1F2937] bg-slate-50 dark:bg-[#0D1117]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between gap-4 mb-8">
               <h2 className="font-display text-3xl lg:text-4xl text-slate-900 dark:text-white">

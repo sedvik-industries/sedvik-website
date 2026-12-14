@@ -13,6 +13,9 @@ import {
 
 type Status = "idle" | "sending" | "success" | "error";
 
+const MAX_FILE_BYTES = 5 * 1024 * 1024; // 5 MB
+const ALLOWED_EXTS = [".pdf", ".dwg", ".dxf", ".step", ".stp", ".png", ".jpg", ".jpeg"];
+
 export default function QuoteModal() {
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
@@ -20,12 +23,19 @@ export default function QuoteModal() {
   const [selectedInterest, setSelectedInterest] = useState("");
   const [messageText, setMessageText] = useState("");
   const [triggerLocation, setTriggerLocation] = useState("unknown");
+  const [drawingFile, setDrawingFile] = useState<{
+    name: string;
+    type: string;
+    size: number;
+    base64: string;
+  } | null>(null);
+  const [fileError, setFileError] = useState("");
 
   const firstInput = useRef<HTMLInputElement>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
 
-  // Drop-off funnel refs
   const openedAtRef = useRef<number>(0);
   const startedRef = useRef<boolean>(false);
   const submittedRef = useRef<boolean>(false);
@@ -68,6 +78,8 @@ export default function QuoteModal() {
       setTriggerLocation(trigger);
       setSelectedInterest(interest);
       setMessageText(prefill);
+      setDrawingFile(null);
+      setFileError("");
       setStatus("idle");
       setErrorMsg("");
       openedAtRef.current = Date.now();
@@ -93,7 +105,6 @@ export default function QuoteModal() {
     }
   }, [open]);
 
-  // Escape key & focus trap + tab-hide abandon tracking
   useEffect(() => {
     if (!open) return;
 
@@ -154,6 +165,47 @@ export default function QuoteModal() {
     }
   }
 
+  function handleFileChange(e: React.ChangeEvent<HTMLInputElement>) {
+    setFileError("");
+    const file = e.target.files?.[0];
+    if (!file) {
+      setDrawingFile(null);
+      return;
+    }
+
+    const lower = file.name.toLowerCase();
+    const validExt = ALLOWED_EXTS.some((ext) => lower.endsWith(ext));
+    if (!validExt) {
+      setFileError("Accepted formats: PDF, DWG, DXF, STEP, STP, PNG, or JPG.");
+      setDrawingFile(null);
+      return;
+    }
+    if (file.size > MAX_FILE_BYTES) {
+      setFileError("File size must be under 5 MB. For larger CAD packages, email sedvikind@gmail.com.");
+      setDrawingFile(null);
+      return;
+    }
+
+    const reader = new FileReader();
+    reader.onload = () => {
+      const result = typeof reader.result === "string" ? reader.result : "";
+      const base64 = result.includes(",") ? result.split(",")[1] : result;
+      setDrawingFile({
+        name: file.name,
+        type: file.type || "application/octet-stream",
+        size: file.size,
+        base64,
+      });
+      handleFieldFocus("drawing_attachment");
+      handleFieldBlur("drawing_attachment", file.name);
+      trackEvent("quote_drawing_attached", {
+        file_extension: lower.slice(lower.lastIndexOf(".")),
+        file_size_kb: Math.round(file.size / 1024),
+      });
+    };
+    reader.readAsDataURL(file);
+  }
+
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("sending");
@@ -169,6 +221,13 @@ export default function QuoteModal() {
       phone: (form.elements.namedItem("phone") as HTMLInputElement).value,
       machine: interest,
       message: (form.elements.namedItem("message") as HTMLTextAreaElement).value,
+      attachment: drawingFile
+        ? {
+            filename: drawingFile.name,
+            contentType: drawingFile.type,
+            contentBase64: drawingFile.base64,
+          }
+        : undefined,
       attribution: {
         ...(attribution || {}),
         submitted_from_path: window.location.pathname,
@@ -415,6 +474,49 @@ export default function QuoteModal() {
                       Custom Roll Tooling / Other
                     </option>
                   </select>
+                </div>
+
+                {/* CAD / Profile Drawing Attachment */}
+                <div>
+                  <label
+                    className="block text-slate-600 dark:text-gray-400 text-xs tracking-widest uppercase mb-2"
+                    htmlFor="quote-drawing"
+                  >
+                    Profile Drawing (Optional — PDF, DWG, DXF, STEP, Image, max 5 MB)
+                  </label>
+                  <div className="flex items-center gap-3">
+                    <input
+                      ref={fileInputRef}
+                      id="quote-drawing"
+                      name="drawing"
+                      type="file"
+                      accept=".pdf,.dwg,.dxf,.step,.stp,.png,.jpg,.jpeg"
+                      onChange={handleFileChange}
+                      className="block w-full text-xs text-slate-600 dark:text-gray-300 file:mr-3 file:py-2.5 file:px-4 file:border file:border-slate-300 dark:file:border-[#1F2937] file:text-xs file:font-bold file:uppercase file:tracking-wider file:bg-slate-100 dark:file:bg-[#111827] file:text-slate-800 dark:file:text-white hover:file:border-blue-600 cursor-pointer"
+                    />
+                    {drawingFile && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setDrawingFile(null);
+                          if (fileInputRef.current) fileInputRef.current.value = "";
+                        }}
+                        className="text-xs text-slate-500 hover:text-red-500 whitespace-nowrap"
+                      >
+                        Remove
+                      </button>
+                    )}
+                  </div>
+                  {drawingFile && (
+                    <p className="text-xs font-mono text-blue-600 dark:text-blue-400 mt-1.5">
+                      Attached: {drawingFile.name} ({Math.max(1, Math.round(drawingFile.size / 1024))} KB)
+                    </p>
+                  )}
+                  {fileError && (
+                    <p role="alert" className="text-xs text-red-600 dark:text-red-400 mt-1.5">
+                      {fileError}
+                    </p>
+                  )}
                 </div>
 
                 <div>

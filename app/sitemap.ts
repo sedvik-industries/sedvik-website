@@ -58,6 +58,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/exports`,
+      lastModified: SITE_LAST_MOD,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
       url: `${SITE_URL}/faq`,
       lastModified: SITE_LAST_MOD,
       changeFrequency: "monthly",

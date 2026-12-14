@@ -34,6 +34,7 @@ export function GET() {
     "## Core Pages & Interactive Tools",
     `- [Homepage](${SITE_URL}/): Overview of Sedvik Industries roll forming machines, metal sections, capabilities, and clients`,
     `- [About Sedvik Industries](${SITE_URL}/about): Company history since 1986, leadership credentials, Peenya facility, and COPRA engineering`,
+    `- [Global Exports](${SITE_URL}/exports): 20+ years exporting roll forming lines from Bangalore to the Middle East, Asia, and Africa`,
     `- [Roll Forming Machines Catalog](${SITE_URL}/machines): Full catalog & spec matrix of all ${machines.length} custom roll forming machine lines`,
     `- [Roll Formed Products & Sections Catalog](${SITE_URL}/products): Full catalog of all ${products.length} cold-formed steel profile lines`,
     `- [Industries Served](${SITE_URL}/industries): Sector-specific roll forming solutions across ${industries.length} industrial verticals`,

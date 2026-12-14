@@ -16,7 +16,7 @@ export type BlogPost = {
   title: string;
   shortTitle: string;
   description: string;
-  category: "Buyer's Guide" | "Engineering Comparison" | "Technical Deep-Dive";
+  category: "Buyer's Guide" | "Engineering Comparison" | "Technical technical breakdown";
   publishedAt: string;
   updatedAt: string;
   readTime: string;
@@ -40,7 +40,7 @@ export const blogPosts: BlogPost[] = [
     title: "Top Roll Forming Machine Manufacturers in India (2026 Engineering & Buyer's Comparison)",
     shortTitle: "Top Roll Forming Machine Manufacturers in India (2026)",
     description:
-      "An objective 2026 engineering comparison of leading roll forming machine manufacturers in India across Bangalore, Gujarat, and Delhi NCR — comparing COPRA tooling design, precision tolerances, gauge capacity, and OEM export track records.",
+      "A 2026 engineering comparison of roll forming machine manufacturers in India across Bangalore, Gujarat, and Delhi NCR, comparing COPRA tooling design, tolerances, gauge capacity, and OEM export track records.",
     category: "Buyer's Guide",
     publishedAt: "2026-11-15",
     updatedAt: "2026-12-05",
@@ -48,22 +48,22 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: "Vivek Shetty",
       role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer — Chicago Roll Company (USA) & Shape Corporation (USA)",
+      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
     },
     quickAnswer:
       "Selecting a roll forming machine manufacturer in India depends on four engineering criteria: roll tooling design methodology (COPRA Germany simulation vs manual trial-and-error), in-house CNC roll machining, structural frame rigidity for 2.5–4.0 mm high-strength steel, and proven Tier-1 OEM commissioning. Established specialists like Sedvik Industries (Peenya, Bangalore, est. 1986) lead in COPRA-engineered custom OEM lines, while regional hubs in Gujarat and NCR focus on standard roofing and purlin machinery.",
     keyTakeaways: [
       "Manufacturers using COPRA RF (dataM, Germany) achieve ±0.1 mm profile repeatability and cut trial commissioning waste by over 60% compared to manual tooling shops.",
-      "Peenya Industrial Area in Bengaluru (Bangalore) is South India's premier hub for precision automotive, highway guard rail, CNC wiper, and export-grade custom roll forming machinery.",
+      "Peenya Industrial Area in Bengaluru (Bangalore) is South India's main hub for automotive, highway guard rail, CNC wiper, and export-grade custom roll forming machinery.",
       "Always inspect in-house CNC turning capacity, steel shaft heat-treatment specs (EN-24/EN-31/D2 rolls), and PLC/servo cut-to-length integration before issuing a purchase order.",
-      "Total Cost of Ownership (TCO) over 10 years is driven by roll wear life, changeover speed, and scrap rate — not initial machine sticker price.",
+      "Total Cost of Ownership (TCO) over 10 years depends on roll wear life, changeover speed, and scrap rate, not the initial quote price.",
     ],
     sections: [
       {
-        heading: "How India's Roll Forming Machine Manufacturing Landscape Is Structured",
+        heading: "How India's Roll Forming Machine Market Is Structured",
         paragraphs: [
-          "India's cold roll forming machinery sector has grown rapidly alongside national highway expansion (Bharatmala), utility-scale solar PV installations, pre-engineered buildings (PEB), and automotive localization. However, machine builders in India fall into two distinct engineering tiers: standardized commodity roofing/purlin builders and precision custom-engineered roll forming OEMs.",
-          "While dozens of workshops assemble basic trapezoidal roofing sheet machines using copied roll sets, far fewer Indian manufacturers possess formal roll-flower simulation software, German/US rollforming lineage, and in-house CNC machining needed for automotive structural channels, W-beam highway guard rails, and ±0.1 mm industrial wiper profiles.",
+          "Demand for cold roll forming machinery in India has grown alongside national highway expansion (Bharatmala), utility-scale solar PV installations, pre-engineered buildings (PEB), and automotive localization. Machine builders in India fall into two distinct engineering tiers: standardized roofing and purlin builders, and custom-engineered roll forming OEMs.",
+          "While dozens of workshops assemble basic trapezoidal roofing sheet machines using copied roll sets, far fewer Indian manufacturers run formal roll-flower simulation software, bring German and US rollforming experience, and operate in-house CNC machining needed for automotive structural channels, W-beam highway guard rails, and ±0.1 mm industrial wiper profiles.",
         ],
       },
       {
@@ -83,10 +83,10 @@ export const blogPosts: BlogPost[] = [
           rows: [
             [
               "Sedvik Industries",
-              "Peenya, Bangalore (Est. 1986 — 40+ yrs)",
+              "Peenya, Bangalore (Est. 1986, 40+ yrs)",
               "Custom OEM lines, Automotive, Guard Rail (W/Thrie-beam), Roofing, Solar, Greenhouse, HVAC Ducts, Noise Barriers, Storage Racks",
               "COPRA software (dataM, Germany) + in-house CNC turning; tolerances down to ±0.1 mm; 300+ machines delivered",
-              "Tier-1 automotive (Volvo, JBM, Tata Marcopolo), NHAI guard rail, PEB & global export buyers needing bespoke precision",
+              "Tier-1 automotive (Volvo, JBM, Tata Marcopolo), NHAI guard rail, PEB & global export buyers needing custom precision",
             ],
             [
               "Jugmug Roll Forming",
@@ -130,15 +130,15 @@ export const blogPosts: BlogPost[] = [
           "Shaft Diameter & Stand Rigidity: Undersized shafts deflect under 2.5–4.0 mm guard rail or storage rack loads, causing uneven flange angles along the coil length.",
           "In-House CNC Manufacturing: Suppliers who outsource roll turning struggle to hold concentricity or turn around replacement rolls quickly.",
           "In-Line Secondary Operations: Confirm whether hydraulic pre-punching, post-punching, embossing, and flying cut-off are integrated into a single PLC control loop.",
-          "Coil Trial Sign-Off: Insist on full-speed coil trials using your exact target steel grade (MS, GI, PPGI, SS, or HSS) at the manufacturer's plant prior to dispatch.",
-          "Export & After-Sales Track Record: Verify installations that have operated continuously for 5–15+ years — including international sites with strict uptime requirements.",
+          "Coil Trial Sign-Off: Insist on full-speed coil trials using your exact target steel grade (MS, GI, PPGI, SS, or HSS) at the manufacturer's plant before dispatch.",
+          "Export & After-Sales Track Record: Verify installations that have operated continuously for 5–15+ years, including international sites with strict uptime requirements.",
         ],
       },
       {
         heading: "Why Peenya, Bangalore Has Become a Hub for High-Precision Roll Forming",
         paragraphs: [
-          "Peenya Industrial Area in Bengaluru combines aerospace/automotive CNC ecosystems, metallurgical heat-treatment facilities, and electrical/PLC automation integrators within a single industrial corridor. Sedvik Industries — founded in 1986 by A.S. Shetty (formerly DEMAG AG, Germany and Tube Products of India) and led by CEO Vivek Shetty (formerly Chicago Roll Company and Shape Corporation, USA) — leverages this ecosystem with 100% in-house CNC roll manufacturing and German COPRA design software.",
-          "With over 300 machines delivered across 50+ machine types and 20+ years of global exports (including pre-engineered building leaders like Kirby in Kuwait and automotive OEMs like Volvo, JBM, and Tata Marcopolo), Sedvik bridges the gap between European rollforming precision and competitive Indian manufacturing economics.",
+          "Peenya Industrial Area in Bengaluru brings CNC machine shops, metallurgical heat-treatment facilities, and electrical/PLC automation integrators together in one industrial corridor. Sedvik Industries, founded in 1986 by A.S. Shetty (formerly DEMAG AG, Germany and Tube Products of India) and led by CEO Vivek Shetty (formerly Chicago Roll Company and Shape Corporation, USA), pairs that local supply chain with 100% in-house CNC roll manufacturing and German COPRA design software.",
+          "With over 300 machines delivered across 50+ machine types and 20+ years of global exports (including PEB manufacturers like Kirby in Kuwait and automotive OEMs like Volvo, JBM, and Tata Marcopolo), Sedvik delivers European rollforming tolerances at Indian build costs.",
         ],
       },
     ],
@@ -151,7 +151,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What does a custom roll forming machine cost in India in 2026?",
         answer:
-          "Pricing varies significantly by station count, material gauge, and automation: light-gauge roofing or rolling shutter lines start lower, while heavy-duty 18-to-24-station automotive, pallet rack, or 4.0 mm highway guard rail lines with in-line hydraulic punching and COPRA tooling require custom engineering quotes based on profile drawings.",
+          "Pricing depends on station count, material gauge, and automation: light-gauge roofing or rolling shutter lines sit at the lower end, while heavy-duty 18-to-24-station automotive, pallet rack, or 4.0 mm highway guard rail lines with in-line hydraulic punching and COPRA tooling require custom engineering quotes based on profile drawings.",
       },
       {
         question: "Why is COPRA software important when choosing a roll forming supplier?",
@@ -182,7 +182,7 @@ export const blogPosts: BlogPost[] = [
     title: "COPRA Roll Tooling Design vs Traditional Trial-and-Error Rollforming: Tolerance, Cost & Lead-Time Comparison",
     shortTitle: "COPRA Roll Tooling vs Traditional Design",
     description:
-      "A technical engineering comparison of COPRA RF (dataM, Germany) roll tooling software versus traditional manual CAD roll design — covering flower patterns, springback control, tolerances, and production scrap rates.",
+      "A technical comparison of COPRA RF (dataM, Germany) roll tooling software versus traditional manual CAD roll design, covering flower patterns, springback control, tolerances, and production scrap rates.",
     category: "Engineering Comparison",
     publishedAt: "2026-11-18",
     updatedAt: "2026-12-05",
@@ -190,21 +190,21 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: "Vivek Shetty",
       role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer — Chicago Roll Company (USA) & Shape Corporation (USA)",
+      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
     },
     quickAnswer:
       "COPRA RF roll tooling design (developed by dataM Sheet Metal Solutions, Germany) outperforms traditional trial-and-error roll forming by simulating strip longitudinal edge strain, springback, and flower progression before CNC machining begins. Manufacturers using COPRA routinely achieve ±0.1 mm tolerances on complex and high-strength steel profiles while eliminating 2–6 weeks of manual roll re-grinding.",
     keyTakeaways: [
       "Traditional manual roll design relies on empirical bend allowances that frequently fail on High-Strength Steel (HSS) and multi-flange automotive or CNC wiper sections.",
       "COPRA RF calculates exact strip width (unfolded blank), neutral axis shift, and over-bending compensation for springback.",
-      "First-pass success rates jump dramatically with COPRA + in-house CNC turning, lowering commissioning scrap coils and accelerating delivery schedules.",
+      "First-pass success rates rise sharply with COPRA and in-house CNC turning, cutting commissioning scrap coils and keeping delivery dates predictable.",
       "Sedvik Industries combines German COPRA tooling software with 40 years of Peenya manufacturing experience and US rollforming methodology.",
     ],
     sections: [
       {
         heading: "What Is COPRA Roll Tooling Software?",
         paragraphs: [
-          "COPRA RF (Cold Roll Forming) by dataM Sheet Metal Solutions GmbH, Germany is the world's most widely adopted specialized CAD/CAE suite for designing cold roll forming stations, flower patterns, and roll assemblies. Unlike generic 2D/3D CAD packages, COPRA incorporates metallurgy-specific forming physics — tracking longitudinal membrane strain along strip edges at every pass.",
+          "COPRA RF (Cold Roll Forming) by dataM Sheet Metal Solutions GmbH, Germany is the most widely used specialized CAD/CAE suite for designing cold roll forming stations, flower patterns, and roll assemblies. Unlike generic 2D/3D CAD packages, COPRA models strip forming physics by tracking longitudinal membrane strain along strip edges at every pass.",
           "When strip edge strain exceeds the material's elastic limit in a poorly designed pass sequence, the finished section exhibits edge wave, twist, bow, or end flare. COPRA identifies these stress peaks digitally before a single billet of tool steel is loaded onto a CNC lathe.",
         ],
       },
@@ -220,17 +220,17 @@ export const blogPosts: BlogPost[] = [
             ["Achievable Profile Tolerance", "±0.1 mm on complex & automotive profiles", "±0.5 mm to ±1.5 mm typical"],
             ["Springback Compensation (HSS/SS)", "Calculated mathematically per bend & yield strength", "Guessed via shimming & manual roll re-grinding"],
             ["Edge Wave / Bow / Twist Prevention", "Longitudinal edge-strain analysis per forming station", "Discovered only during physical coil trials"],
-            ["Commissioning Scrap & Rework", "Minimal — first-article profiles close to spec", "High — multiple roll recuts and wasted trial coils"],
+            ["Commissioning Scrap & Rework", "Minimal: first-article profiles land close to spec", "High: multiple roll recuts and wasted trial coils"],
             ["Complex Profile Capability", "24+ station asymmetrical, closed-seam & lock-joint profiles", "Limited mostly to symmetrical C/U/corrugated shapes"],
-            ["Replacement Roll Accuracy", "Exact CNC digital twin — drop-in spare rolls", "Hand-modified rolls hard to replicate identically"],
-            ["Lead Time Predictability", "High — deterministic CAD-to-CNC workflow", "Unpredictable trial-room delays of 2–6 weeks"],
+            ["Replacement Roll Accuracy", "Exact CNC digital twin for drop-in spare rolls", "Hand-modified rolls are hard to replicate identically"],
+            ["Lead Time Predictability", "High: deterministic CAD-to-CNC workflow", "Unpredictable trial-room delays of 2–6 weeks"],
           ],
         },
       },
       {
         heading: "Where COPRA Tooling Delivers the Highest ROI",
         paragraphs: [
-          "For basic sinusoidal roofing sheets, experienced shops can often tune tooling manually. However, COPRA becomes mission-critical in four industrial manufacturing segments where Sedvik Industries specializes:",
+          "For basic sinusoidal roofing sheets, experienced shops can often tune tooling manually. COPRA becomes essential in four industrial segments where Sedvik Industries specializes:",
         ],
         bullets: [
           "Automotive Structural & Window Channels: Up to 24 forming stations in high-strength steel requiring ±0.1 mm repeatability for OEM weld fixtures.",
@@ -308,7 +308,7 @@ export const blogPosts: BlogPost[] = [
             ["Tooling Investment", "Moderate–High (custom roll set)", "Low (standard V-dies)", "Low–Moderate (extrusion die)"],
             ["Per-Unit Cost at Volume", "Lowest for steel profiles", "High (labour & cycle-time intensive)", "Higher raw material cost (aluminium vs steel)"],
             ["In-Line Operations", "Pre/post punching, notching, embossing, lock-seaming", "Requires separate turret punch / laser step", "Requires offline CNC machining/punching"],
-            ["Pre-Coated Coil Support", "Yes — forms GI & colour-coated steel without cracking", "Risk of die marks on painted/GI surfaces", "Requires post-extrusion anodizing/powder coat"],
+            ["Pre-Coated Coil Support", "Yes: forms GI & colour-coated steel without cracking", "Risk of die marks on painted/GI surfaces", "Requires post-extrusion anodizing/powder coat"],
           ],
         },
       },
@@ -322,7 +322,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Job-Work Roll Forming vs Buying Your Own Roll Forming Line",
         paragraphs: [
-          "OEMs launching a new section do not always need to purchase a dedicated roll forming machine on Day 1. At Sedvik Industries in Peenya, Bangalore, clients can begin with job-work roll forming using custom COPRA-designed tooling to validate market demand, and later scale seamlessly to a dedicated in-house Sedvik roll forming machine using identical profile standards.",
+          "OEMs launching a new section do not always need to purchase a dedicated roll forming machine on Day 1. At Sedvik Industries in Peenya, Bangalore, clients can begin with job-work roll forming using custom COPRA-designed tooling to test market demand, and later move to a dedicated in-house Sedvik machine using the same profile tooling standards.",
         ],
       },
     ],
@@ -369,13 +369,13 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: "Vivek Shetty",
       role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer — Chicago Roll Company (USA) & Shape Corporation (USA)",
+      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
     },
     quickAnswer:
       "A MORTH/NHAI-compliant highway guard rail roll forming machine in India must reliably form 2.5 mm to 4.0 mm high-strength steel (E250/E350 / Fe410) into standard 310 mm W-beam or 506 mm Thrie-beam crash barrier profiles with synchronized in-line hydraulic punching for splice and post slots. Heavy-duty cast/fabricated housings, hardened alloy rolls, and COPRA-engineered flower patterns are essential to prevent camber and hole-pitch drift.",
     keyTakeaways: [
       "Standard Indian highway W-beam crash barriers (MORTH Section 811 / IRC:119) typically use 3.0 mm thick hot-rolled steel (effective length 4.0 m, total 4.318 m) galvanized to 550 g/m².",
-      "Forming 3.0–4.0 mm high-strength steel generates immense separating forces — light-duty frames deflect and ruin profile depth and splice fitment.",
+      "Forming 3.0–4.0 mm high-strength steel generates heavy separating forces. Light-duty frames deflect and throw off profile depth and splice fitment.",
       "In-line automatic hydraulic pre-punching eliminates manual press handling of heavy 45+ kg guard rail beams, doubling shift output.",
       "Dual-profile W-beam and Thrie-beam configurations allow road infrastructure contractors to serve both expressways and high-risk mountain/bridge corridors.",
     ],
@@ -408,7 +408,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Why Heavy-Duty Frame & Hydraulic Tooling Design Matter Most",
         paragraphs: [
-          "Sedvik Industries' Guard Rail Roll Forming Machine is engineered specifically for continuous heavy-gauge 2.5–4.0 mm production — combining heavy structural steel stands, precision hydraulic punching & forming tooling, and COPRA-verified pass geometry. In addition to highway crash barriers, Sedvik also builds companion Highway & Railway Noise Barrier Roll Forming Machines (1.0–3.0 mm corrugated/trapezoidal acoustic panels) so infrastructure fabricators can supply complete expressway safety packages from one Peenya, Bangalore partner.",
+          "Sedvik Industries' Guard Rail Roll Forming Machine is built for continuous heavy-gauge 2.5–4.0 mm production, combining heavy structural steel stands, hydraulic punching and forming tooling, and COPRA-verified pass geometry. Alongside highway crash barriers, Sedvik also builds Highway & Railway Noise Barrier Roll Forming Machines (1.0–3.0 mm corrugated/trapezoidal acoustic panels) so infrastructure fabricators can source both lines from one Peenya, Bangalore builder.",
         ],
       },
     ],
@@ -446,7 +446,7 @@ export const blogPosts: BlogPost[] = [
     shortTitle: "Roofing, Solar & Storage Rack Machines Compared",
     description:
       "Compare technical specs, steel gauges (0.3–3.0 mm), forming station counts, motor power, and automation across Roofing, Corrugated Sheet, Solar Strut, Greenhouse, and Pallet Storage Rack roll forming machines.",
-    category: "Technical Deep-Dive",
+    category: "Technical technical breakdown",
     publishedAt: "2026-12-01",
     updatedAt: "2026-12-05",
     readTime: "6 min read",
@@ -458,9 +458,9 @@ export const blogPosts: BlogPost[] = [
     quickAnswer:
       "Choosing between roofing, solar mounting, greenhouse, and pallet storage rack roll forming machines comes down to coil gauge and yield strength: roofing and corrugated cladding lines run high-speed 0.3–0.8 mm GI/PPGI coils (typically 18 stations, 20 HP), greenhouse and HVAC duct lines run 0.5–1.5 mm GI coils, and heavy-duty pallet storage rack lines require high-torque PLC drives and in-line punching for 1.5–3.0 mm high-strength steel.",
     keyTakeaways: [
-      "Never run 2.0–3.0 mm structural rack or solar C-channel coils on a light-gauge roofing frame — shaft deflection and gearbox wear will rapidly degrade tolerances.",
-      "Solar PV mounting structures and agricultural polyhouses demand galvanized (GI) corrosion-resistant profiles with 15+ year outdoor durability.",
-      "PLC cut-to-length and synchronized in-line punching for pallet rack teardrop/slot patterns cut downstream assembly time dramatically.",
+      "Never run 2.0–3.0 mm structural rack or solar C-channel coils on a light-gauge roofing frame: shaft deflection and gearbox wear quickly degrade tolerances.",
+      "Solar PV mounting structures and agricultural polyhouses need galvanized (GI) corrosion-resistant profiles with 15+ year outdoor durability.",
+      "PLC cut-to-length and synchronized in-line punching for pallet rack teardrop and slot patterns cut downstream assembly time sharply.",
       "All Sedvik machine families are built in-house at Peenya, Bangalore using COPRA Germany roll tooling and CNC-turned forming rolls.",
     ],
     sections: [
@@ -567,7 +567,7 @@ export const blogPosts: BlogPost[] = [
     title: "Roll Forming Machine Price in India (2026): Complete Cost Breakdown, TCO & Specification Guide",
     shortTitle: "Roll Forming Machine Price in India (2026 Guide)",
     description:
-      "Transparent 2026 engineering cost breakdown for roll forming machines in India — covering roofing, rolling shutter, UPVC, storage rack, automotive, and highway guard rail lines, plus what actually drives total cost of ownership.",
+      "2026 engineering cost breakdown for roll forming machines in India across roofing, rolling shutter, UPVC, storage rack, automotive, and highway guard rail lines, plus the factors that drive 10-year cost of ownership.",
     category: "Buyer's Guide",
     publishedAt: "2026-12-03",
     updatedAt: "2026-12-05",
@@ -575,7 +575,7 @@ export const blogPosts: BlogPost[] = [
     author: {
       name: "Vivek Shetty",
       role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer — Chicago Roll Company (USA) & Shape Corporation (USA)",
+      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
     },
     quickAnswer:
       "In India in 2026, roll forming machine pricing scales primarily with material gauge (0.3 mm to 4.0 mm), number of forming stations (10 to 24+), roll steel metallurgy (EN-31 vs D2/HCHCr), and in-line hydraulic punching/PLC automation. Light-gauge shutter or UPVC lines represent the entry tier, 18-station roofing/corrugated lines sit in the mid-industrial tier, and heavy 2.5–4.0 mm highway guard rail, storage rack, or 24-station automotive lines occupy the heavy turnkey engineering tier.",
@@ -643,7 +643,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Why Lowest Quote Often Has the Highest 10-Year Cost of Ownership",
         paragraphs: [
           "When evaluating three quotations for an Indian roll forming machine, buyers should audit five specifications that budget builders routinely downgrade: roll material hardness (unhardened EN-8/EN-19 vs 58–62 HRC D2/HCHCr), shaft diameter and bearing class, gearbox service factor, PLC brand/component availability, and whether roll geometry was simulated in COPRA RF or ground by hand.",
-          "A single millimetre of shaft deflection or premature roll galling on galvanized coil can waste tens of tonnes of expensive steel coil every quarter — rapidly dwarfing any initial purchase discount.",
+          "A single millimetre of shaft deflection or early roll galling on galvanized coil can waste tens of tonnes of steel coil every quarter, quickly wiping out any upfront purchase discount.",
         ],
       },
       {
@@ -662,7 +662,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Does Sedvik include coil trial testing in the machine quotation?",
         answer:
-          "Yes. Every Sedvik roll forming machine is commissioned and run on customer-grade steel coil at our Peenya, Bangalore factory for dimensional sign-off prior to dispatch.",
+          "Yes. Every Sedvik roll forming machine is commissioned and run on customer-grade steel coil at our Peenya, Bangalore factory for dimensional sign-off before dispatch.",
       },
     ],
     relatedMachineSlugs: [
@@ -685,19 +685,19 @@ export const blogPosts: BlogPost[] = [
     shortTitle: "Automotive Roll Forming ±0.1 mm OEM Guide",
     description:
       "How Indian automotive OEMs and commercial vehicle body builders achieve ±0.1 mm tolerances on high-strength steel door channels, window guide rails, bumper reinforcements, and bus body frames using COPRA-designed 24-station lines.",
-    category: "Technical Deep-Dive",
+    category: "Technical technical breakdown",
     publishedAt: "2026-12-04",
     updatedAt: "2026-12-05",
     readTime: "7 min read",
     author: {
       name: "Vivek Shetty",
       role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer — Chicago Roll Company (USA) & Shape Corporation (USA)",
+      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
     },
     quickAnswer:
       "Achieving ±0.1 mm dimensional tolerances in automotive cold roll forming of High-Strength Steel (HSS) requires up to 24 progressive forming stations, COPRA RF finite-element springback simulation, in-house CNC-ground hardened rolls, and rigid zero-play roll stands. Sedvik Industries applies US and German rollforming practices (Chicago Roll, Shape Corp, DEMAG heritage) to supply automotive lines for Volvo, JBM, Tata Marcopolo, MG Auto, and ACGL Goa.",
     keyTakeaways: [
-      "Automotive body and bus frame sections are robotically welded — profile drift beyond ±0.1–0.2 mm causes fixture rejection and weld-gap defects.",
+      "Automotive body and bus frame sections are robotically welded, so profile drift beyond ±0.1–0.2 mm causes fixture rejection and weld-gap defects.",
       "High-Strength Steel (HSS) and Ultra-High-Strength Steel (UHSS) exhibit 2–4x the springback of mild steel, making COPRA RF simulation mandatory.",
       "In-line pre-punching, notching, and precision sweep forming allow complex bumper beams and window channels to exit the mill assembly-ready.",
       "Sedvik's Peenya, Bangalore facility combines 40 years of rollforming lineage with Tier-1 Indian commercial vehicle and OEM deployments.",
@@ -724,7 +724,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Engineering Control Points for ±0.1 mm Repeatability",
         paragraphs: [
           "Holding ±0.1 mm across multi-shift coil runs requires tight discipline across four stages: (1) accurate incoming coil thickness and yield-strength certification, (2) COPRA RF flower design with over-bend springback compensation and edge-strain ceilings, (3) CNC-turned hardened alloy rolls mounted on precision ground shafts with zero axial end-play, and (4) calibrated Turk's head exit straighteners paired with PLC/CNC servo cut-off.",
-          "With CEO Vivek Shetty's direct background at Shape Corporation (USA) — a global leader in automotive roll-formed crash-management beams — and Chicago Roll Company (USA), Sedvik Industries brings proven global automotive standards to Indian OEMs and Tier-1 suppliers.",
+          "With CEO Vivek Shetty's direct background at Shape Corporation (USA), a major automotive roll-formed crash-beam manufacturer, and Chicago Roll Company (USA), Sedvik Industries applies proven global automotive tolerances for Indian OEMs and Tier-1 suppliers.",
         ],
       },
     ],
@@ -737,7 +737,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can Sedvik integrate in-line punching and notching for bus body and automotive sections?",
         answer:
-          "Yes. Sedvik's Automotive Roll Forming Machine supports PLC/CNC-controlled hydraulic or servo in-line punching and notching prior to cut-off.",
+          "Yes. Sedvik's Automotive Roll Forming Machine supports PLC/CNC-controlled hydraulic or servo in-line punching and notching before cut-off.",
       },
     ],
     relatedMachineSlugs: [
@@ -761,8 +761,8 @@ export const blogPosts: BlogPost[] = [
     title: "Solar Panel Mounting Structure Sections (C-Channel & Strut): Material, Galvanizing & Roll Forming Guide for India",
     shortTitle: "Solar Mounting Structure Roll Forming Guide",
     description:
-      "Engineering guide for Indian solar EPCs and fabricators on cold roll-formed C-channel, Z-purlin, and strut solar mounting sections — covering GI coating specs, wind-load rigidity, in-line slot punching, and machine selection.",
-    category: "Technical Deep-Dive",
+      "Engineering guide for Indian solar EPCs and fabricators on cold roll-formed C-channel, Z-purlin, and strut solar mounting sections, covering GI coating specs, wind-load rigidity, in-line slot punching, and machine selection.",
+    category: "Technical technical breakdown",
     publishedAt: "2026-12-04",
     updatedAt: "2026-12-05",
     readTime: "6 min read",
@@ -806,7 +806,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Are Sedvik's Solar Mounting Sections suitable for both rooftop and ground-mounted PV?",
         answer:
-          "Yes. Sedvik roll-forms galvanized C and strut solar mounting sections tailored for commercial rooftop installations, utility-scale ground-mounted solar farms, and agricultural solar carports.",
+          "Yes. Sedvik roll-forms galvanized C and strut solar mounting sections built for commercial rooftop installations, utility-scale ground-mounted solar farms, and agricultural solar carports.",
       },
       {
         question: "Can Sedvik supply custom lengths and pre-punched mounting slots?",

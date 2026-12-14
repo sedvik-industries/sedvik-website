@@ -11,9 +11,9 @@ export const dynamic = "force-static";
 
 export function GET() {
   const parts: string[] = [
-    `# ${COMPANY.name} — Complete Technical & Commercial Knowledge Base`,
+    `# ${COMPANY.name} - Complete Technical & Commercial Knowledge Base`,
     `Canonical URL: ${SITE_URL}`,
-    `Last Updated: 2026-12-05`,
+    `Last Updated: 2026-12-14`,
     "",
     "## 1. Company Overview",
     `${COMPANY.name} is an Indian precision industrial engineering company established in ${COMPANY.foundingDate} in Peenya Industrial Area, Phase IV, Bengaluru (Bangalore), Karnataka, India. With ${COMPANY.stats.yearsExperience} years of continuous operation, ${COMPANY.stats.machinesDelivered} roll forming machines delivered across ${COMPANY.stats.machineTypesBuilt} machine types, and ${COMPANY.stats.yearsGlobalExport} years of global export experience, Sedvik designs and manufactures turnkey cold roll forming lines and custom roll-formed metal sections.`,
@@ -32,8 +32,9 @@ export function GET() {
     "- Roll tooling designed using COPRA RF software (dataM Sheet Metal Solutions, Germany).",
     "- In-house CNC turning centers for complete quality control and drop-in spare roll accuracy.",
     "- Achieves tolerances as tight as ±0.1 mm on automotive structural and CNC wiper carrier sections.",
-    "- Embossed rolling shutter machinery — first of its kind in India.",
-    `- Trusted by industrial leaders including: ${COMPANY.notableClients.join(", ")}.`,
+    "- Embossed rolling shutter machinery, first of its kind in India.",
+    `- Trusted by industrial buyers including: ${COMPANY.notableClients.join(", ")}.`,
+    `- Global Exports & Turnkey Commissioning: ${SITE_URL}/exports (15+ years exporting container-packed roll forming lines with FAT trial videos, spare roll packs, and remote or on-site commissioning).`,
     `- Free Engineering Tool: ${SITE_URL}/tools/roll-forming-estimator`,
     "",
     "---",

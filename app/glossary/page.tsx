@@ -11,7 +11,7 @@ import { glossaryPageSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Cold Roll Forming Engineering Glossary — 20 Essential Terms",
   description:
-    "Authoritative industrial engineering glossary by Sedvik Industries defining Cold Roll Forming, COPRA RF, Flower Pattern, Springback, Edge Wave, Oil Canning, W-Beam Guard Rail, Flying Cut-Off, K-Factor, and more.",
+    "Industrial engineering glossary by Sedvik Industries defining Cold Roll Forming, COPRA RF, Flower Pattern, Springback, Edge Wave, Oil Canning, W-Beam Guard Rail, Flying Cut-Off, K-Factor, and more.",
   alternates: { canonical: absoluteUrl("/glossary") },
   openGraph: {
     title: "Cold Roll Forming Engineering Glossary | Sedvik Industries",
@@ -59,8 +59,8 @@ export default function GlossaryPage() {
               ROLL FORMING ENGINEERING GLOSSARY
             </h1>
             <p className="text-slate-600 dark:text-gray-300 text-lg max-w-2xl leading-relaxed mb-8">
-              Clear, concise definitions of cold roll forming processes, COPRA tooling concepts,
-              forming defects, and industrial section standards — compiled by Sedvik&apos;s Peenya,
+              Plain-spoken definitions of cold roll forming processes, COPRA tooling concepts,
+              forming defects, and industrial section standards, compiled by Sedvik&apos;s Peenya,
               Bangalore engineering team.
             </p>
             <div className="flex flex-wrap gap-3">

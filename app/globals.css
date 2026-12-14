@@ -49,3 +49,25 @@ html.dark ::-webkit-scrollbar-thumb { background: #1D6BE5; }
 @layer utilities {
   .text-balance { text-wrap: balance; }
 }
+
+/* Clean engineering datasheet layout when printing/saving as PDF */
+@media print {
+  header,
+  footer,
+  nav[aria-label="Breadcrumb"] {
+    display: none !important;
+  }
+  body,
+  html.dark body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  main {
+    padding-top: 0 !important;
+  }
+  section {
+    break-inside: avoid;
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+}

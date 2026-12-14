@@ -11,7 +11,7 @@ import { collectionPageSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Roll Forming Engineering Guides, Rankings & Buyer's Comparisons",
   description:
-    "In-depth technical comparisons, manufacturer buyer's guides, and cold roll forming engineering articles by Sedvik Industries (Bangalore) — covering COPRA tooling, highway guard rails, roofing, solar mounting, and press brake comparisons.",
+    "Technical comparisons, manufacturer buyer's guides, and cold roll forming engineering articles by Sedvik Industries (Bangalore), covering COPRA tooling, highway guard rails, roofing, solar mounting, and press brake tradeoffs.",
   alternates: {
     canonical: absoluteUrl("/blog"),
     types: {
@@ -78,7 +78,7 @@ export default function BlogIndexPage() {
               </h1>
               <p className="text-slate-600 dark:text-gray-300 text-lg max-w-2xl leading-relaxed">
                 Objective engineering comparisons, Indian manufacturer buyer&apos;s guides, and
-                technical deep-dives written by Sedvik&apos;s rollforming specialists in Bangalore.
+                technical breakdowns written by Sedvik&apos;s rollforming engineers in Bangalore.
               </p>
             </div>
             <div className="flex flex-wrap gap-3 text-xs font-mono">

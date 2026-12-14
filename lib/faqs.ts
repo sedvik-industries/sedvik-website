@@ -24,7 +24,7 @@ export const globalFaqs: FaqItem[] = [
     category: "Machines & Tooling",
     question: "What types of roll forming machines does Sedvik Industries build?",
     answer:
-      "Sedvik designs and manufactures 12 primary machine lines plus bespoke custom machines: Standard Roll Forming Machines (C/Z purlins, cable trays, solar rails), Roofing Roll Forming Machines (18-station trapezoidal/corrugated), Corrugated Sheet Machines, Highway Guard Rail Machines (W-beam and thrie-beam), Door Frame Machines, Automotive Roll Forming Lines (up to 24 stations, ±0.1 mm), UPVC Reinforcement Strip Machines, Greenhouse Channel Machines, HVAC Air Duct Machines, Rolling Shutter Machines, Highway/Railway Noise Barrier Machines, and Pallet Storage Rack Machines.",
+      "Sedvik designs and manufactures 12 primary machine lines plus custom custom machines: Standard Roll Forming Machines (C/Z purlins, cable trays, solar rails), Roofing Roll Forming Machines (18-station trapezoidal/corrugated), Corrugated Sheet Machines, Highway Guard Rail Machines (W-beam and thrie-beam), Door Frame Machines, Automotive Roll Forming Lines (up to 24 stations, ±0.1 mm), UPVC Reinforcement Strip Machines, Greenhouse Channel Machines, HVAC Air Duct Machines, Rolling Shutter Machines, Highway/Railway Noise Barrier Machines, and Pallet Storage Rack Machines.",
   },
   {
     category: "Machines & Tooling",
@@ -36,7 +36,7 @@ export const globalFaqs: FaqItem[] = [
     category: "Products & Job Work",
     question: "Does Sedvik Industries supply roll-formed metal sections as job work, or only machines?",
     answer:
-      "Sedvik Industries offers both turnkey roll forming machines and custom cold-formed metal sections (including job-work rollforming). Available section lines include Custom Rollforming Sections (C, Z, U, hat, omega, bespoke profiles), C Rail Festoon Sections, Solar Mounting Sections, Security Fencing Profiles, Weather Strips, CNC Machine Wiper Carrier Sections, Interior Drywall Partition Sections, GI Steel Window Frames, and 1 mm Mild Steel Door Frames.",
+      "Sedvik Industries offers both turnkey roll forming machines and custom cold-formed metal sections (including job-work rollforming). Available section lines include Custom Rollforming Sections (C, Z, U, hat, omega, custom profiles), C Rail Festoon Sections, Solar Mounting Sections, Security Fencing Profiles, Weather Strips, CNC Machine Wiper Carrier Sections, Interior Drywall Partition Sections, GI Steel Window Frames, and 1 mm Mild Steel Door Frames.",
   },
   {
     category: "Machines & Tooling",
@@ -48,7 +48,7 @@ export const globalFaqs: FaqItem[] = [
     category: "Ordering & Exports",
     question: "Does Sedvik Industries export roll forming machines outside India?",
     answer:
-      "Yes. Sedvik Industries has over 20 years of global export experience, supplying custom roll forming machines and tooling to industrial clients across the Middle East (including Kirby in Kuwait), Asia, Africa, and international markets. Machines are pre-tested on customer-grade coil at our Peenya, Bangalore factory prior to export dispatch.",
+      "Yes. Sedvik Industries has over 20 years of global export experience, supplying custom roll forming machines and tooling to industrial clients across the Middle East (including Kirby in Kuwait), Asia, Africa, and international markets. Machines are pre-tested on customer-grade coil at our Peenya, Bangalore factory before export dispatch.",
   },
   {
     category: "Ordering & Exports",
@@ -66,7 +66,7 @@ export const globalFaqs: FaqItem[] = [
     category: "Products & Job Work",
     question: "When should a manufacturer choose cold roll forming over press brake bending?",
     answer:
-      "Cold roll forming becomes significantly more economical and accurate than press brake bending for continuous profiles longer than 3 metres, complex multi-bend cross-sections, tight tolerances (±0.1 mm), and medium-to-high annual volumes where consistent cross-sectional geometry and in-line punching eliminate secondary labour.",
+      "Cold roll forming becomes far more economical and accurate than press brake bending for continuous profiles longer than 3 metres, multi-bend cross-sections, tight tolerances (±0.1 mm), and medium-to-high annual volumes where consistent cross-sectional geometry and in-line punching eliminate secondary labour.",
   },
 ];
 
@@ -75,7 +75,7 @@ export function getMachineFaqs(machine: Machine): { question: string; answer: st
   return [
     {
       question: `What are the key technical specifications of the Sedvik ${machine.name}?`,
-      answer: `The Sedvik ${machine.name} is manufactured in Peenya, Bangalore with specifications including ${specSummary}. Custom station counts, coil widths, and PLC automation options can be tailored to your profile drawing.`,
+      answer: `The Sedvik ${machine.name} is manufactured in Peenya, Bangalore with specifications including ${specSummary}. Station counts, coil widths, and PLC automation options can be configured to your profile drawing.`,
     },
     {
       question: `What applications is the ${machine.name} built for?`,

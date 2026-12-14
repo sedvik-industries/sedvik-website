@@ -133,7 +133,7 @@ export const industries: Industry[] = [
     tagline:
       "Up to 24-station PLC/CNC roll forming lines for bus body frames, door channels, bumper reinforcements, and CNC wiper carriers.",
     description:
-      "Automotive OEMs and Tier-1 commercial vehicle body builders require repeatable ±0.1 mm tolerances in high-strength and ultra-high-strength steels so sections drop seamlessly into robotic weld jigs. Backed by leadership experience from Chicago Roll Company (USA), Shape Corporation (USA), and DEMAG AG (Germany), Sedvik Industries has supplied roll forming machinery and precision profiles to Volvo, JBM, Tata Marcopolo, MG Auto, and ACGL Goa.",
+      "Automotive OEMs and Tier-1 commercial vehicle body builders require repeatable ±0.1 mm tolerances in high-strength and ultra-high-strength steels so sections fit directly into robotic weld jigs. Backed by leadership experience from Chicago Roll Company (USA), Shape Corporation (USA), and DEMAG AG (Germany), Sedvik Industries has supplied roll forming machinery and precision profiles to Volvo, JBM, Tata Marcopolo, MG Auto, and ACGL Goa.",
     standards: [
       "±0.1 mm cross-sectional tolerance across production coils",
       "COPRA RF finite-element edge-strain verification for HSS/UHSS",

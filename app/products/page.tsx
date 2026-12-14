@@ -76,7 +76,7 @@ export default function ProductsIndexPage() {
                 ROLL FORMED METAL SECTIONS
               </h1>
               <p className="text-slate-600 dark:text-gray-300 text-lg max-w-2xl leading-relaxed">
-                Precision cold-formed sections in mild steel, galvanized iron, and stainless steel —
+                Cold-formed sections in mild steel, galvanized iron, and stainless steel,
                 produced to customer CAD drawings at our Peenya, Bangalore manufacturing facility.
               </p>
             </div>

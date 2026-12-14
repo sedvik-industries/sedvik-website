@@ -6,6 +6,7 @@ const quickLinks = [
   { label: "Roll Forming Machines", href: "/machines" },
   { label: "Roll Formed Products", href: "/products" },
   { label: "Industries Served", href: "/industries" },
+  { label: "Global Exports", href: "/exports" },
   { label: "Line & Coil Estimator", href: "/tools/roll-forming-estimator" },
   { label: "Engineering Guides", href: "/blog" },
   { label: "Engineering Glossary", href: "/glossary" },
