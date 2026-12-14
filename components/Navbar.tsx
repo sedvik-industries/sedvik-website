@@ -189,10 +189,10 @@ export default function Navbar({ lightBg = false }: { lightBg?: boolean }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 bg-white dark:bg-[#0A0A0A] pt-20 px-6 lg:hidden overflow-y-auto"
+            className="fixed inset-0 z-40 bg-white dark:bg-[#0A0A0A] pt-20 pb-12 px-6 lg:hidden overflow-y-auto"
           >
             <ul className="flex flex-col gap-5 mt-8" role="list">
-              {navLinks.map((link) => (
+              {[...navLinks, { label: "Exports", href: "/exports" }].map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}

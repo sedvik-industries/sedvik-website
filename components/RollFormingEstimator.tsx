@@ -153,7 +153,7 @@ export default function RollFormingEstimator() {
                 value: e.target.value,
               });
             }}
-            className="w-full bg-slate-50 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] text-slate-900 dark:text-white text-sm px-4 py-3"
+            className="w-full bg-slate-50 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] text-slate-900 dark:text-white text-sm px-4 pr-9 py-3 truncate"
           >
             {APPLICATIONS.map((a) => (
               <option key={a.key} value={a.key}>
@@ -174,7 +174,7 @@ export default function RollFormingEstimator() {
             id="est-mat"
             value={material}
             onChange={(e) => setMaterial(e.target.value as MaterialKey)}
-            className="w-full bg-slate-50 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] text-slate-900 dark:text-white text-sm px-4 py-3"
+            className="w-full bg-slate-50 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] text-slate-900 dark:text-white text-sm px-4 pr-9 py-3 truncate"
           >
             {Object.entries(MATERIALS).map(([k, v]) => (
               <option key={k} value={k}>

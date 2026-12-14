@@ -158,9 +158,12 @@ export default function MachinesIndexPage() {
         {/* Machine Comparison Table for AEO/GEO */}
         <section className="py-16 border-t border-slate-200 dark:border-[#1F2937] bg-slate-50 dark:bg-[#0D1117]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white mb-8">
+            <h2 className="font-display text-4xl lg:text-5xl text-slate-900 dark:text-white mb-6">
               QUICK SPECIFICATION COMPARISON MATRIX
             </h2>
+            <p className="md:hidden text-[11px] font-mono text-slate-500 dark:text-gray-400 mb-2">
+              Swipe table horizontally →
+            </p>
             <div className="overflow-x-auto border border-slate-200 dark:border-[#1F2937] bg-white dark:bg-[#0A0A0A]">
               <table className="w-full text-left text-sm">
                 <thead className="bg-slate-100 dark:bg-[#111827] border-b border-slate-200 dark:border-[#1F2937]">

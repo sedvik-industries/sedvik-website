@@ -279,7 +279,7 @@ export default function QuoteModal() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 dark:bg-black/80 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/60 dark:bg-black/80 backdrop-blur-sm"
           onClick={() => closeModal("backdrop")}
           role="dialog"
           aria-modal="true"
@@ -292,18 +292,18 @@ export default function QuoteModal() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.97 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="relative bg-white dark:bg-[#0A0A0A] border border-slate-200 dark:border-[#1F2937] w-full max-w-xl max-h-[90vh] overflow-y-auto"
+            className="relative flex flex-col bg-white dark:bg-[#0A0A0A] border border-slate-200 dark:border-[#1F2937] w-full max-w-xl max-h-[92dvh] overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="flex items-center justify-between px-8 pt-8 pb-6 border-b border-slate-200 dark:border-[#1F2937]">
+            <div className="flex-shrink-0 flex items-center justify-between px-5 sm:px-8 pt-5 sm:pt-7 pb-4 sm:pb-5 border-b border-slate-200 dark:border-[#1F2937] bg-white dark:bg-[#0A0A0A]">
               <div>
                 <span className="text-blue-600 dark:text-blue-400 text-xs font-bold tracking-[0.3em] uppercase">
                   Get in Touch
                 </span>
                 <h2
                   id="quote-modal-title"
-                  className="font-display text-4xl text-slate-900 dark:text-white mt-1"
+                  className="font-display text-3xl sm:text-4xl text-slate-900 dark:text-white mt-1"
                 >
                   REQUEST A QUOTE
                 </h2>
@@ -314,7 +314,7 @@ export default function QuoteModal() {
               <button
                 type="button"
                 onClick={() => closeModal("close_button")}
-                className="text-slate-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white w-9 h-9 flex items-center justify-center border border-slate-200 dark:border-[#1F2937] hover:border-slate-400 dark:hover:border-gray-500 transition-colors text-xl"
+                className="text-slate-500 dark:text-gray-400 hover:text-slate-900 dark:hover:text-white w-9 h-9 flex-shrink-0 flex items-center justify-center border border-slate-200 dark:border-[#1F2937] hover:border-slate-400 dark:hover:border-gray-500 transition-colors text-xl"
                 aria-label="Close quote modal"
               >
                 ×
@@ -322,7 +322,7 @@ export default function QuoteModal() {
             </div>
 
             {status === "success" ? (
-              <div className="px-8 py-12 text-center" role="status" aria-live="polite">
+              <div className="px-5 sm:px-8 py-10 sm:py-12 text-center overflow-y-auto flex-1" role="status" aria-live="polite">
                 <div className="w-14 h-14 bg-blue-600/10 border border-blue-600/30 flex items-center justify-center mx-auto mb-6">
                   <svg
                     className="w-7 h-7 text-blue-500"
@@ -355,7 +355,7 @@ export default function QuoteModal() {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="px-8 py-6 space-y-4">
+              <form onSubmit={handleSubmit} className="px-5 sm:px-8 py-5 sm:py-6 space-y-4 overflow-y-auto flex-1">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label
@@ -453,7 +453,7 @@ export default function QuoteModal() {
                       handleFieldBlur("interest", e.target.value);
                     }}
                     onFocus={() => handleFieldFocus("interest")}
-                    className={inputClass + " cursor-pointer"}
+                    className={inputClass + " cursor-pointer pr-10 truncate"}
                   >
                     <option value="">Select a machine or product</option>
                     <optgroup label="Roll Forming Machines">

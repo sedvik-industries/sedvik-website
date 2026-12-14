@@ -254,7 +254,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                     in Bangalore will respond with a detailed proposal.
                   </p>
                   <RequestQuoteButton
-                    className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm tracking-widest uppercase py-4 transition-colors duration-200"
+                    className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm tracking-widest uppercase py-4 transition-colors duration-200 print:hidden"
                     label="Request a Quote"
                     trigger={`product_${product.slug}`}
                     interest={product.name}

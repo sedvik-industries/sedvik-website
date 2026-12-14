@@ -201,7 +201,11 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 )}
 
                 {sec.table && (
-                  <div className="overflow-x-auto border border-slate-200 dark:border-[#1F2937] my-6">
+                  <div className="my-6">
+                    <p className="md:hidden text-[11px] font-mono text-slate-500 dark:text-gray-400 mb-1.5">
+                      Swipe table horizontally →
+                    </p>
+                    <div className="overflow-x-auto border border-slate-200 dark:border-[#1F2937]">
                     <table className="w-full text-left text-sm border-collapse">
                       <caption className="text-left px-4 py-3 text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-gray-400 bg-slate-50 dark:bg-[#111827] border-b border-slate-200 dark:border-[#1F2937]">
                         {sec.table.caption}
@@ -241,6 +245,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                         ))}
                       </tbody>
                     </table>
+                    </div>
                   </div>
                 )}
               </section>
