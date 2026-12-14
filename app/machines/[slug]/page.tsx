@@ -281,12 +281,14 @@ export default function MachinePage({ params }: { params: { slug: string } }) {
         </section>
 
         {/* Machine FAQs */}
-        <FaqSection
-          faqs={faqs}
-          title={`${machine.name.toUpperCase()} - FAQ`}
-          eyebrow="Machine Questions"
-          id="machine-faq"
-        />
+        <div className="print:hidden">
+          <FaqSection
+            faqs={faqs}
+            title={`${machine.name.toUpperCase()} - FAQ`}
+            eyebrow="Machine Questions"
+            id="machine-faq"
+          />
+        </div>
 
         {/* Related Machines */}
         <section className="print:hidden py-16 border-t border-slate-200 dark:border-[#1F2937] bg-slate-50 dark:bg-[#0D1117]">

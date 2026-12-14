@@ -290,12 +290,14 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         </section>
 
         {/* Product FAQs */}
-        <FaqSection
-          faqs={faqs}
-          title={`${product.name.toUpperCase()} - FAQ`}
-          eyebrow="Product Questions"
-          id="product-faq"
-        />
+        <div className="print:hidden">
+          <FaqSection
+            faqs={faqs}
+            title={`${product.name.toUpperCase()} - FAQ`}
+            eyebrow="Product Questions"
+            id="product-faq"
+          />
+        </div>
 
         {/* Related Products */}
         <section className="print:hidden py-16 border-t border-slate-200 dark:border-[#1F2937] bg-slate-50 dark:bg-[#0D1117]">
