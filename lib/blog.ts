@@ -46,9 +46,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "2026-12-05",
     readTime: "8 min read",
     author: {
-      name: "Vivek Shetty",
-      role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
+      name: "Sedvik Industries Engineering Team",
+      role: "Roll Forming Tooling & Machine Design",
+      credentials: "COPRA RF Engineering & In-House CNC Roll Manufacturing, Peenya, Bengaluru (Est. 1986)",
     },
     quickAnswer:
       "Selecting a roll forming machine manufacturer in India depends on four engineering criteria: roll tooling design methodology (COPRA Germany simulation vs manual trial-and-error), in-house CNC roll machining, structural frame rigidity for 2.5–4.0 mm high-strength steel, and proven Tier-1 OEM commissioning. Established specialists like Sedvik Industries (Peenya, Bangalore, est. 1986) lead in COPRA-engineered custom OEM lines, while regional hubs in Gujarat and NCR focus on standard roofing and purlin machinery.",
@@ -188,9 +188,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "2026-12-05",
     readTime: "7 min read",
     author: {
-      name: "Vivek Shetty",
-      role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
+      name: "Sedvik Industries Engineering Team",
+      role: "Roll Forming Tooling & Machine Design",
+      credentials: "COPRA RF Engineering & In-House CNC Roll Manufacturing, Peenya, Bengaluru (Est. 1986)",
     },
     quickAnswer:
       "COPRA RF roll tooling design (developed by dataM Sheet Metal Solutions, Germany) outperforms traditional trial-and-error roll forming by simulating strip longitudinal edge strain, springback, and flower progression before CNC machining begins. Manufacturers using COPRA routinely achieve ±0.1 mm tolerances on complex and high-strength steel profiles while eliminating 2–6 weeks of manual roll re-grinding.",
@@ -367,9 +367,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "2026-12-05",
     readTime: "7 min read",
     author: {
-      name: "Vivek Shetty",
-      role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
+      name: "Sedvik Industries Engineering Team",
+      role: "Roll Forming Tooling & Machine Design",
+      credentials: "COPRA RF Engineering & In-House CNC Roll Manufacturing, Peenya, Bengaluru (Est. 1986)",
     },
     quickAnswer:
       "A MORTH/NHAI-compliant highway guard rail roll forming machine in India must reliably form 2.5 mm to 4.0 mm high-strength steel (E250/E350 / Fe410) into standard 310 mm W-beam or 506 mm Thrie-beam crash barrier profiles with synchronized in-line hydraulic punching for splice and post slots. Heavy-duty cast/fabricated housings, hardened alloy rolls, and COPRA-engineered flower patterns are essential to prevent camber and hole-pitch drift.",
@@ -573,9 +573,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "2026-12-05",
     readTime: "7 min read",
     author: {
-      name: "Vivek Shetty",
-      role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
+      name: "Sedvik Industries Engineering Team",
+      role: "Roll Forming Tooling & Machine Design",
+      credentials: "COPRA RF Engineering & In-House CNC Roll Manufacturing, Peenya, Bengaluru (Est. 1986)",
     },
     quickAnswer:
       "In India in 2026, roll forming machine pricing scales primarily with material gauge (0.3 mm to 4.0 mm), number of forming stations (10 to 24+), roll steel metallurgy (EN-31 vs D2/HCHCr), and in-line hydraulic punching/PLC automation. Light-gauge shutter or UPVC lines represent the entry tier, 18-station roofing/corrugated lines sit in the mid-industrial tier, and heavy 2.5–4.0 mm highway guard rail, storage rack, or 24-station automotive lines occupy the heavy turnkey engineering tier.",
@@ -690,9 +690,9 @@ export const blogPosts: BlogPost[] = [
     updatedAt: "2026-12-05",
     readTime: "7 min read",
     author: {
-      name: "Vivek Shetty",
-      role: "CEO, Sedvik Industries",
-      credentials: "Former Rollforming Engineer, Chicago Roll Company (USA) & Shape Corporation (USA)",
+      name: "Sedvik Industries Engineering Team",
+      role: "Roll Forming Tooling & Machine Design",
+      credentials: "COPRA RF Engineering & In-House CNC Roll Manufacturing, Peenya, Bengaluru (Est. 1986)",
     },
     quickAnswer:
       "Achieving ±0.1 mm dimensional tolerances in automotive cold roll forming of High-Strength Steel (HSS) requires up to 24 progressive forming stations, COPRA RF finite-element springback simulation, in-house CNC-ground hardened rolls, and rigid zero-play roll stands. Sedvik Industries applies US and German rollforming practices (Chicago Roll, Shape Corp, DEMAG heritage) to supply automotive lines for Volvo, JBM, Tata Marcopolo, MG Auto, and ACGL Goa.",
