@@ -249,7 +249,7 @@ export default function IndustryDetailPage({ params }: { params: { slug: string 
 
         <FaqSection
           faqs={industry.faqs}
-          title={`${industry.name.toUpperCase()} — FAQ`}
+          title={`${industry.name.toUpperCase()} - FAQ`}
           eyebrow="Sector Questions"
           id="industry-faq"
         />

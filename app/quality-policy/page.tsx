@@ -6,7 +6,7 @@ import QuoteModal from "@/components/QuoteModal";
 import { COMPANY, absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Quality Policy — COPRA Engineering & Dimensional Inspection",
+  title: "Quality Policy - COPRA Engineering & Dimensional Inspection",
   description:
     "Sedvik Industries' manufacturing quality policy: COPRA Germany roll tooling simulation, in-house CNC turning, 100% dimensional inspection, and pre-dispatch coil trials in Bangalore.",
   alternates: { canonical: absoluteUrl("/quality-policy") },

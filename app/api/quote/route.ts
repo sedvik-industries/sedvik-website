@@ -68,10 +68,10 @@ export async function POST(req: NextRequest) {
     });
 
     const safeName = escapeHtml(name);
-    const safeCompany = escapeHtml(company || "—");
+    const safeCompany = escapeHtml(company || "-");
     const safeEmail = escapeHtml(email);
-    const safePhone = escapeHtml(phone || "—");
-    const safeMachine = escapeHtml(machine || "—");
+    const safePhone = escapeHtml(phone || "-");
+    const safeMachine = escapeHtml(machine || "-");
     const safeMessage = escapeHtml(message).replace(/\n/g, "<br/>");
 
     const attrChannel = escapeHtml(attribution?.traffic_channel || "direct");
@@ -140,7 +140,7 @@ export async function POST(req: NextRequest) {
       from: `"Sedvik Quote Form" <${process.env.GMAIL_USER}>`,
       to: "sedvikind@gmail.com",
       replyTo: String(email),
-      subject: `New Quote Request — ${String(name)}${company ? ` (${String(company)})` : ""}`,
+      subject: `New Quote Request - ${String(name)}${company ? ` (${String(company)})` : ""}`,
       html,
       attachments,
     });

@@ -36,7 +36,7 @@ export default function Machines() {
           </h2>
           <div className="lg:text-right space-y-2">
             <p className="text-slate-600 dark:text-gray-400 text-sm max-w-xs leading-relaxed">
-              From standard structural rollforming to specialist automotive, greenhouse, and HVAC duct machines — designed using COPRA software and built in Bangalore.
+              From standard structural rollforming to specialist automotive, greenhouse, and HVAC duct machines - designed using COPRA software and built in Bangalore.
             </p>
             <Link
               href="/machines"

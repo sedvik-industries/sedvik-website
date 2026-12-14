@@ -21,7 +21,7 @@ const ThemeContext = createContext<ThemeContextValue>({
 });
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  // Default is light — the FOUC script only adds dark class if user chose dark.
+  // Default is light - the FOUC script only adds dark class if user chose dark.
   const [theme, setTheme] = useState<Theme>("light");
 
   // On mount, sync state with whatever class the FOUC script set (dark only if user chose it).

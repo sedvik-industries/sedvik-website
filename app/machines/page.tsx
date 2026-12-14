@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/site";
 import { collectionPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Roll Forming Machines Catalog — Custom & Heavy-Duty Lines",
+  title: "Roll Forming Machines Catalog - Custom & Heavy-Duty Lines",
   description:
     "Explore all 12 custom cold roll forming machine lines engineered in Bangalore by Sedvik Industries: Standard, Roofing, Corrugated, Guard Rail (W/Thrie-beam), Door Frame, Automotive, UPVC, Greenhouse, HVAC Ducts, Rolling Shutter, Noise Barrier & Storage Rack lines.",
   alternates: {

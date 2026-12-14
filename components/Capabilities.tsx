@@ -18,7 +18,7 @@ const capabilities = [
   },
   {
     title: "COPRA Roll Tooling",
-    desc: "Roll tooling designed using COPRA software from dataM, Germany — the global standard for rollforming.",
+    desc: "Roll tooling designed using COPRA software from dataM, Germany - the global standard for rollforming.",
     icon: (
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="w-10 h-10">
         <circle cx="24" cy="24" r="10" /><circle cx="24" cy="24" r="4" />

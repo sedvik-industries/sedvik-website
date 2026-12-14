@@ -9,7 +9,7 @@ import { absoluteUrl } from "@/lib/site";
 import { glossaryPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Cold Roll Forming Engineering Glossary — 20 Essential Terms",
+  title: "Cold Roll Forming Engineering Glossary - 20 Essential Terms",
   description:
     "Industrial engineering glossary by Sedvik Industries defining Cold Roll Forming, COPRA RF, Flower Pattern, Springback, Edge Wave, Oil Canning, W-Beam Guard Rail, Flying Cut-Off, K-Factor, and more.",
   alternates: { canonical: absoluteUrl("/glossary") },

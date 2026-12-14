@@ -224,7 +224,7 @@ export const machines: Machine[] = [
     name: "Greenhouse Roll Forming Machine",
     tagline: "Omega and hip channel rollforming for greenhouse structures",
     description:
-      "Sedvik's Greenhouse Roll Forming Machine produces the galvanized channel sections used in modern agricultural greenhouse structures — including omega profiles, hip sections, gutter channels, and purlin sections. Manufactured from 0.8–1.2mm GI coil, these sections are designed for a 15+ year service life in humid agricultural environments. The machine is configured to produce the full range of greenhouse structural sections required by greenhouse fabricators and farmers.",
+      "Sedvik's Greenhouse Roll Forming Machine produces the galvanized channel sections used in modern agricultural greenhouse structures - including omega profiles, hip sections, gutter channels, and purlin sections. Manufactured from 0.8–1.2mm GI coil, these sections are designed for a 15+ year service life in humid agricultural environments. The machine is configured to produce the full range of greenhouse structural sections required by greenhouse fabricators and farmers.",
     image: "/products/greenhouse-roll-forming-machine-v3.png",
     specs: [
       { label: "Material", value: "Galvanized Iron" },
@@ -329,7 +329,7 @@ export const machines: Machine[] = [
       "Precision hydraulic tooling for consistent panel geometry",
       "Handles GI and pre-painted colour-coated coil stock",
       "Produces corrugated and trapezoidal noise barrier profiles",
-      "Sedvik-engineered and branded machine — in-house manufactured",
+      "Sedvik-engineered and branded machine - in-house manufactured",
     ],
     applications: [
       "National highway and expressway noise barrier panels",
@@ -344,7 +344,7 @@ export const machines: Machine[] = [
     name: "Storage Rack Roll Forming Machine",
     tagline: "Heavy-duty rollforming for pallet rack uprights and beams",
     description:
-      "Sedvik's Storage Rack Roll Forming Machine produces the structural sections used in heavy-duty pallet racking and industrial storage rack systems — including upright columns, horizontal beams, diagonal braces, and base plates. Designed for high-strength steel input to meet the load-bearing requirements of warehouse racking systems, this machine delivers consistent section geometry and high output for rack manufacturers.",
+      "Sedvik's Storage Rack Roll Forming Machine produces the structural sections used in heavy-duty pallet racking and industrial storage rack systems - including upright columns, horizontal beams, diagonal braces, and base plates. Designed for high-strength steel input to meet the load-bearing requirements of warehouse racking systems, this machine delivers consistent section geometry and high output for rack manufacturers.",
     image: "/products/storage-rack-roll-forming-machine-v2.png",
     specs: [
       { label: "Material", value: "High Strength Steel" },

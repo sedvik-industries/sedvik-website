@@ -336,7 +336,7 @@ export function blogPostSchema(post: BlogPost) {
         author: {
           "@type": post.author.name.includes("Team") ? "Organization" : "Person",
           name: post.author.name,
-          description: `${post.author.role} — ${post.author.credentials}`,
+          description: `${post.author.role} - ${post.author.credentials}`,
         },
         publisher: {
           "@id": ORG_ID,
@@ -367,7 +367,7 @@ export function aboutPageSchema() {
       {
         "@type": "AboutPage",
         "@id": `${SITE_URL}/about#aboutpage`,
-        name: "About Sedvik Industries — Roll Forming Pioneers Since 1986",
+        name: "About Sedvik Industries - Roll Forming Pioneers Since 1986",
         url: absoluteUrl("/about"),
         mainEntity: { "@id": ORG_ID },
       },

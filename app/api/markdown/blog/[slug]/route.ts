@@ -66,7 +66,7 @@ export function GET(
 
   lines.push(
     "---",
-    `Source: [Sedvik Industries](${SITE_URL}/blog/${post.slug}) — Peenya Industrial Area, Bengaluru, India (Est. 1986).`
+    `Source: [Sedvik Industries](${SITE_URL}/blog/${post.slug}) - Peenya Industrial Area, Bengaluru, India (Est. 1986).`
   );
 
   return new NextResponse(lines.join("\n"), {

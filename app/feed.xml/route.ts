@@ -30,9 +30,9 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${xmlEscape(COMPANY.name)} — Engineering Guides &amp; Roll Forming Insights</title>
+    <title>${xmlEscape(COMPANY.name)} - Engineering Guides &amp; Roll Forming Insights</title>
     <link>${SITE_URL}/blog</link>
-    <description>Technical comparisons, buyer's guides, and rollforming engineering insights from Sedvik Industries (Bangalore, India — Est. 1986).</description>
+    <description>Technical comparisons, buyer's guides, and rollforming engineering insights from Sedvik Industries (Bangalore, India - Est. 1986).</description>
     <language>en-in</language>
     <lastBuildDate>${new Date("2026-12-05T00:00:00Z").toUTCString()}</lastBuildDate>
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />

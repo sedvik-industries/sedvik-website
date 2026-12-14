@@ -9,7 +9,7 @@ import { COMPANY, absoluteUrl } from "@/lib/site";
 import { aboutPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "About Sedvik Industries — Roll Forming Pioneers in Bangalore Since 1986",
+  title: "About Sedvik Industries - Roll Forming Pioneers in Bangalore Since 1986",
   description:
     "Founded in 1986 in Peenya Industrial Area, Bangalore by A.S. Shetty (formerly DEMAG AG, Germany) and led by CEO Vivek Shetty (formerly Chicago Roll & Shape Corp, USA). 300+ custom roll forming machines delivered worldwide.",
   alternates: {

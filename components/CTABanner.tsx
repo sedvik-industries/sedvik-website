@@ -28,7 +28,7 @@ export default function CTABanner() {
 
       <div ref={ref} className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Left — CTA content */}
+          {/* Left - CTA content */}
           <div>
             <p className="text-blue-100 text-xs font-bold tracking-[0.3em] uppercase mb-4">
               Get Started Today
@@ -91,7 +91,7 @@ export default function CTABanner() {
             </div>
           </div>
 
-          {/* Right — Google Map (High-Contrast Slate-900 card in both light & dark modes) */}
+          {/* Right - Google Map (High-Contrast Slate-900 card in both light & dark modes) */}
           <motion.div
             initial={{ opacity: 0.95, x: 10 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -139,7 +139,7 @@ export default function CTABanner() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Sedvik Industries location — Peenya Industrial Area, Bangalore"
+                title="Sedvik Industries location - Peenya Industrial Area, Bangalore"
               />
             </div>
 

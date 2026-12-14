@@ -20,7 +20,7 @@ export function GET() {
     <loc>${SITE_URL}</loc>
     <image:image>
       <image:loc>${SITE_URL}/factory.jpg</image:loc>
-      <image:title>Sedvik Industries Roll Forming Production Floor — Peenya, Bangalore</image:title>
+      <image:title>Sedvik Industries Roll Forming Production Floor - Peenya, Bangalore</image:title>
       <image:caption>Precision cold roll forming machine manufacturing facility in Peenya Industrial Area, Bengaluru, India</image:caption>
     </image:image>
     <image:image>
@@ -37,7 +37,7 @@ export function GET() {
     <loc>${SITE_URL}/machines/${m.slug}</loc>
     <image:image>
       <image:loc>${SITE_URL}${m.image}</image:loc>
-      <image:title>${esc(`${m.name} — Sedvik Industries Bangalore`)}</image:title>
+      <image:title>${esc(`${m.name} - Sedvik Industries Bangalore`)}</image:title>
       <image:caption>${esc(m.tagline)}</image:caption>
     </image:image>
   </url>`
@@ -49,7 +49,7 @@ export function GET() {
     <loc>${SITE_URL}/products/${p.slug}</loc>
     <image:image>
       <image:loc>${SITE_URL}${p.image}</image:loc>
-      <image:title>${esc(`${p.name} — ${p.category} by Sedvik Industries`)}</image:title>
+      <image:title>${esc(`${p.name} - ${p.category} by Sedvik Industries`)}</image:title>
       <image:caption>${esc(p.tagline)}</image:caption>
     </image:image>
   </url>`

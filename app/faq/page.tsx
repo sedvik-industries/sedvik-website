@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/site";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions — Roll Forming Machines & Metal Sections",
+  title: "Frequently Asked Questions - Roll Forming Machines & Metal Sections",
   description:
     "Answers to technical and commercial questions about Sedvik Industries' roll forming machines, COPRA Germany roll tooling, material gauges (0.3–4.0 mm), job work profiles, export deliveries, and quotation process.",
   alternates: {

@@ -10,7 +10,7 @@ import { absoluteUrl } from "@/lib/site";
 import { collectionPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Industries Served — Construction, Highway, Automotive, Solar & Agriculture",
+  title: "Industries Served - Construction, Highway, Automotive, Solar & Agriculture",
   description:
     "Explore how Sedvik Industries engineers custom cold roll forming machines and precision steel profiles for Construction & Roofing, Highway Infrastructure, Automotive OEMs, Solar PV & Racking, and Agriculture/HVAC.",
   alternates: { canonical: absoluteUrl("/industries") },
@@ -117,7 +117,7 @@ export default function IndustriesIndexPage() {
               </article>
             ))}
 
-            {/* 6th symmetrical card — Custom OEM Sectors */}
+            {/* 6th symmetrical card - Custom OEM Sectors */}
             <article className="bg-slate-900 dark:bg-[#111827] border border-blue-600/40 p-8 flex flex-col justify-between text-white">
               <div>
                 <div className="text-blue-400 text-xs font-mono uppercase tracking-[0.25em] mb-3">

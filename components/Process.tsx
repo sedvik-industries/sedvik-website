@@ -78,7 +78,7 @@ export default function Process() {
         </h2>
 
         <div ref={ref} className="relative">
-          {/* Connecting line — desktop */}
+          {/* Connecting line - desktop */}
           <div className="hidden lg:block absolute top-12 left-0 right-0 h-px bg-slate-200 dark:bg-[#1F2937]" aria-hidden="true">
             <motion.div
               className="h-full bg-blue-600"

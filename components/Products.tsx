@@ -36,7 +36,7 @@ export default function Products() {
           </h2>
           <div className="lg:text-right space-y-2">
             <p className="text-slate-600 dark:text-gray-400 text-sm max-w-xs leading-relaxed">
-              From standard rollforming sections to highly sophisticated custom profiles — designed using COPRA software and manufactured in-house at Bangalore.
+              From standard rollforming sections to highly sophisticated custom profiles - designed using COPRA software and manufactured in-house at Bangalore.
             </p>
             <Link
               href="/products"

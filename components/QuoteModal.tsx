@@ -482,7 +482,7 @@ export default function QuoteModal() {
                     className="block text-slate-600 dark:text-gray-400 text-xs tracking-widest uppercase mb-2"
                     htmlFor="quote-drawing"
                   >
-                    Profile Drawing (Optional — PDF, DWG, DXF, STEP, Image, max 5 MB)
+                    Profile Drawing (Optional - PDF, DWG, DXF, STEP, Image, max 5 MB)
                   </label>
                   <div className="flex items-center gap-3">
                     <input

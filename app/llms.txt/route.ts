@@ -17,7 +17,7 @@ export function GET() {
     `- Legal Entity: ${COMPANY.name}`,
     `- Established: ${COMPANY.foundingDate} (${COMPANY.stats.yearsExperience} years)`,
     `- Location: ${COMPANY.address.streetAddress}, ${COMPANY.address.addressLocality}, ${COMPANY.address.addressRegion} ${COMPANY.address.postalCode}, India`,
-    `- Leadership: A.S. Shetty (Founder — formerly DEMAG AG Germany, Tube Products of India, TI Metal Sections Ltd.) & Vivek Shetty (CEO — formerly Chicago Roll Company USA, Shape Corporation USA)`,
+    `- Leadership: A.S. Shetty (Founder - formerly DEMAG AG Germany, Tube Products of India, TI Metal Sections Ltd.) & Vivek Shetty (CEO - formerly Chicago Roll Company USA, Shape Corporation USA)`,
     `- Roll Tooling Software: COPRA RF (dataM Sheet Metal Solutions, Germany) with in-house CNC machining`,
     `- Track Record: ${COMPANY.stats.machinesDelivered} roll forming machines delivered, ${COMPANY.stats.machineTypesBuilt} machine types built, ${COMPANY.stats.yearsGlobalExport} years global exports`,
     `- Notable Clients: ${COMPANY.notableClients.join(", ")}`,

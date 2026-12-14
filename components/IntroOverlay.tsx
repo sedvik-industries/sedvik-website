@@ -31,7 +31,7 @@ export default function IntroOverlay() {
   return (
     <AnimatePresence
       onExitComplete={() => {
-        // Restore scroll only after fully gone — scrollbar reappearance won't
+        // Restore scroll only after fully gone - scrollbar reappearance won't
         // coincide with visible content, preventing any width-shift jump.
         document.documentElement.style.overflow = "";
       }}
@@ -44,7 +44,7 @@ export default function IntroOverlay() {
           className="fixed inset-0 z-[200] bg-white dark:bg-[#0A0A0A] overflow-hidden"
           aria-hidden="true"
         >
-          {/* Subtle grid — matches site aesthetic */}
+          {/* Subtle grid - matches site aesthetic */}
           <div
             className="absolute inset-0 pointer-events-none opacity-[0.03] dark:opacity-[0.025]"
             style={{
@@ -66,7 +66,7 @@ export default function IntroOverlay() {
             */}
             <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 flex-1 flex flex-col justify-center">
 
-              {/* Invisible label — same height as hero's label */}
+              {/* Invisible label - same height as hero's label */}
               <div className="flex items-center gap-3 mb-6 invisible select-none" aria-hidden="true">
                 <span className="block w-8 h-px bg-blue-500" />
                 <span className="text-blue-400 text-xs font-bold tracking-[0.3em] uppercase">
@@ -88,7 +88,7 @@ export default function IntroOverlay() {
                 </span>
               </motion.h1>
 
-              {/* Invisible paragraph — same height as hero's paragraph */}
+              {/* Invisible paragraph - same height as hero's paragraph */}
               <p
                 className="text-white/70 text-lg lg:text-xl max-w-xl mb-10 leading-relaxed invisible select-none"
                 aria-hidden="true"
@@ -97,7 +97,7 @@ export default function IntroOverlay() {
                 greenhouse sections, and more. Designed in Bangalore. Delivered worldwide.
               </p>
 
-              {/* Invisible buttons — same height as hero's buttons */}
+              {/* Invisible buttons - same height as hero's buttons */}
               <div className="flex flex-wrap gap-4 invisible select-none" aria-hidden="true">
                 <span className="inline-block bg-blue-600 text-white font-bold text-sm tracking-widest uppercase px-8 py-4">
                   Explore Products
@@ -108,7 +108,7 @@ export default function IntroOverlay() {
               </div>
             </div>
 
-            {/* Invisible stat bar — same height as hero's stat bar so the section bottom aligns */}
+            {/* Invisible stat bar - same height as hero's stat bar so the section bottom aligns */}
             <div
               className="relative z-10 border-t border-slate-200 dark:border-[#1F2937] invisible select-none"
               aria-hidden="true"

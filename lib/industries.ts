@@ -70,7 +70,7 @@ export const industries: Industry[] = [
       {
         question: "Does Sedvik manufacture embossed rolling shutter machines?",
         answer:
-          "Yes. Sedvik Industries pioneered embossed rolling shutter roll forming machinery — the first of its kind in India — alongside curved, flat, and perforated shutter slat lines.",
+          "Yes. Sedvik Industries pioneered embossed rolling shutter roll forming machinery - the first of its kind in India - alongside curved, flat, and perforated shutter slat lines.",
       },
     ],
   },

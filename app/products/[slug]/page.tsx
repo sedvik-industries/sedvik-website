@@ -26,7 +26,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const desc = `${product.tagline}. Precision cold-formed in Peenya, Bangalore by Sedvik Industries using COPRA Germany roll tooling.`;
 
   return {
-    title: `${product.name} — ${product.category} Manufacturer in Bangalore`,
+    title: `${product.name} - ${product.category} Manufacturer in Bangalore`,
     description: desc.slice(0, 160),
     alternates: { canonical: url },
     openGraph: {
@@ -39,7 +39,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
             images: [
               {
                 url: absoluteUrl(product.image),
-                alt: `${product.name} — Sedvik Industries`,
+                alt: `${product.name} - Sedvik Industries`,
               },
             ],
           }
@@ -131,7 +131,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               >
                 <Image
                   src={product.image}
-                  alt={`${product.name} — ${product.category} manufactured by Sedvik Industries`}
+                  alt={`${product.name} - ${product.category} manufactured by Sedvik Industries`}
                   fill
                   sizes="(max-width: 1024px) 100vw, 1216px"
                   className={
@@ -151,7 +151,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         <section className="py-16 lg:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-16">
-              {/* Left — Description, Features, Applications */}
+              {/* Left - Description, Features, Applications */}
               <div className="lg:col-span-2 space-y-14">
                 <div>
                   <div className="flex items-center gap-3 mb-5">
@@ -215,7 +215,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                 </div>
               </div>
 
-              {/* Right — Specs + CTA */}
+              {/* Right - Specs + CTA */}
               <aside className="space-y-8 lg:sticky lg:top-24 self-start">
                 <div>
                   <div className="flex items-center gap-3 mb-5">
@@ -292,7 +292,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         {/* Product FAQs */}
         <FaqSection
           faqs={faqs}
-          title={`${product.name.toUpperCase()} — FAQ`}
+          title={`${product.name.toUpperCase()} - FAQ`}
           eyebrow="Product Questions"
           id="product-faq"
         />

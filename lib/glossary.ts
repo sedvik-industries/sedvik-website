@@ -125,7 +125,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     slug: "ppgi-ppgl-coil",
     category: "Profiles & Machinery",
     definition:
-      "Pre-Painted Galvanized Iron (PPGI) and Pre-Painted Galvalume Steel (PPGL) — factory colour-coated corrosion-resistant steel coils widely roll-formed into trapezoidal roofing, sinusoidal corrugated sheets, rolling shutters, and acoustic noise barrier panels.",
+      "Pre-Painted Galvanized Iron (PPGI) and Pre-Painted Galvalume Steel (PPGL) - factory colour-coated corrosion-resistant steel coils widely roll-formed into trapezoidal roofing, sinusoidal corrugated sheets, rolling shutters, and acoustic noise barrier panels.",
     relatedPath: "/machines/corrugated-sheet-roll-forming-machine",
     relatedLabel: "Corrugated Sheet Roll Forming Machine",
   },

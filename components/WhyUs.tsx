@@ -18,7 +18,7 @@ const capabilities = [
   "Experienced CAD designers using current computer technology",
   "Simple to highly sophisticated rollforming machine design",
   "Greenhouse channels with 15+ year color-coated life",
-  "Embossed rolling shutters — first of its kind in India",
+  "Embossed rolling shutters - first of its kind in India",
   "Guard rail machines to international highway standards",
   "Lock joint sections, crimping and roofing machines",
 ];
@@ -51,7 +51,7 @@ export default function WhyUs() {
               THE SEDVIK ADVANTAGE
             </h2>
 
-            {/* Stats grid — renders real values in SSR HTML for SEO & AI crawlers */}
+            {/* Stats grid - renders real values in SSR HTML for SEO & AI crawlers */}
             <div ref={ref} className="grid grid-cols-2 gap-px bg-slate-200 dark:bg-[#1F2937]">
               {stats.map((stat, i) => (
                 <motion.div
@@ -74,7 +74,7 @@ export default function WhyUs() {
             <p className="text-slate-600 dark:text-gray-400 mt-8 leading-relaxed">
               Established in 1986, Sedvik Industries has been designing and manufacturing precision
               rollforming machines for India&apos;s most demanding industrial applications. Our
-              founder brings 18+ years of experience from DEMAG AG and Tube Products of India —
+              founder brings 18+ years of experience from DEMAG AG and Tube Products of India -
               engineering excellence built into every machine we produce.
             </p>
 

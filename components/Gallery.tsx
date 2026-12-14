@@ -87,7 +87,7 @@ export default function Gallery() {
             GALLERY
           </h2>
           <p className="text-slate-600 dark:text-gray-400 text-sm max-w-xs leading-relaxed">
-            Close-tolerance profiles, precision tooling, and finished sections — straight from the
+            Close-tolerance profiles, precision tooling, and finished sections - straight from the
             floor.
           </p>
         </div>

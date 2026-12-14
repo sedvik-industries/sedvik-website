@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — Precision Roll Forming Machine Manufacturers (Est. 1986)`,
+    title: `${SITE_NAME} - Precision Roll Forming Machine Manufacturers (Est. 1986)`,
     description:
       "Custom rollforming machines and cold-formed steel sections designed with COPRA Germany software in Peenya, Bangalore. 300+ machines delivered globally.",
   },

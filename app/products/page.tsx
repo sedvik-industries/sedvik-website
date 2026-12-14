@@ -108,7 +108,7 @@ export default function ProductsIndexPage() {
                             <div className="relative w-full h-52 bg-white overflow-hidden border-b border-slate-200 dark:border-[#1F2937]">
                               <Image
                                 src={product.image}
-                                alt={`${product.name} — ${product.category} by Sedvik Industries`}
+                                alt={`${product.name} - ${product.category} by Sedvik Industries`}
                                 fill
                                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                                 className="object-contain object-center p-2 group-hover:scale-105 transition-transform duration-500"

@@ -37,7 +37,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       images: [
         {
           url: absoluteUrl(machine.image),
-          alt: `${machine.name} — Sedvik Industries`,
+          alt: `${machine.name} - Sedvik Industries`,
         },
       ],
     },
@@ -142,7 +142,7 @@ export default function MachinePage({ params }: { params: { slug: string } }) {
         <section className="py-16 lg:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-16">
-              {/* Left — Description, Features, Applications */}
+              {/* Left - Description, Features, Applications */}
               <div className="lg:col-span-2 space-y-14">
                 <div>
                   <div className="flex items-center gap-3 mb-5">
@@ -206,7 +206,7 @@ export default function MachinePage({ params }: { params: { slug: string } }) {
                 </div>
               </div>
 
-              {/* Right — Specs + CTA */}
+              {/* Right - Specs + CTA */}
               <aside className="space-y-8 lg:sticky lg:top-24 self-start">
                 <div>
                   <div className="flex items-center gap-3 mb-5">
@@ -283,7 +283,7 @@ export default function MachinePage({ params }: { params: { slug: string } }) {
         {/* Machine FAQs */}
         <FaqSection
           faqs={faqs}
-          title={`${machine.name.toUpperCase()} — FAQ`}
+          title={`${machine.name.toUpperCase()} - FAQ`}
           eyebrow="Machine Questions"
           id="machine-faq"
         />

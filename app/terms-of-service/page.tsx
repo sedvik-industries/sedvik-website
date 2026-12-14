@@ -8,7 +8,7 @@ import { COMPANY, absoluteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms of Service for sedvik.com — Sedvik Industries, Peenya Industrial Area, Bangalore.",
+    "Terms of Service for sedvik.com - Sedvik Industries, Peenya Industrial Area, Bangalore.",
   alternates: { canonical: absoluteUrl("/terms-of-service") },
 };
 

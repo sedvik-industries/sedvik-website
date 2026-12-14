@@ -45,7 +45,7 @@ export default function Footer() {
               suppliers in Peenya, Bangalore since 1986.
             </p>
             <div className="mt-6 flex flex-col gap-2">
-              {["Est. 1986, Bangalore", "COPRA Software — dataM Germany"].map((label) => (
+              {["Est. 1986, Bangalore", "COPRA Software - dataM Germany"].map((label) => (
                 <div key={label} className="flex items-center gap-2">
                   <div
                     className="w-8 h-8 bg-blue-600/10 border border-blue-600/20 flex items-center justify-center flex-shrink-0"

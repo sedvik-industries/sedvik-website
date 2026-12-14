@@ -96,7 +96,7 @@ export default function Navbar({ lightBg = false }: { lightBg?: boolean }) {
             className={`font-display text-3xl lg:text-4xl tracking-wider transition-colors duration-300 hover:text-blue-500 ${
               isScrolled ? "text-slate-900 dark:text-white" : "text-white"
             }`}
-            aria-label="Sedvik Industries — Home"
+            aria-label="Sedvik Industries - Home"
           >
             SED<span className="text-blue-500">VIK</span>
           </Link>

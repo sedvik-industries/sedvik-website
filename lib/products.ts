@@ -22,7 +22,7 @@ export const products: Product[] = [
     tagline: "Custom cold-formed steel sections to any specification",
     image: "/products/custom-rollforming-sections-v3.png",
     description:
-      "Sedvik manufactures custom cold-formed steel sections using precision rollforming equipment and COPRA-designed tooling. Any section profile — C, Z, U, hat, omega, or bespoke shapes — can be produced from mild steel, stainless steel, or galvanized coil to exact customer drawings with tight dimensional tolerances. Ideal for OEM component manufacturers, machine builders, and fabricators requiring consistent rollformed sections.",
+      "Sedvik manufactures custom cold-formed steel sections using precision rollforming equipment and COPRA-designed tooling. Any section profile - C, Z, U, hat, omega, or bespoke shapes - can be produced from mild steel, stainless steel, or galvanized coil to exact customer drawings with tight dimensional tolerances. Ideal for OEM component manufacturers, machine builders, and fabricators requiring consistent rollformed sections.",
     specs: [
       { label: "Material", value: "MS / SS / GI" },
       { label: "Profile", value: "As per drawing" },

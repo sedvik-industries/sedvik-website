@@ -8,7 +8,7 @@ export function GET() {
   return NextResponse.json(
     {
       version: "https://jsonfeed.org/version/1.1",
-      title: `${COMPANY.name} — Engineering Guides & Comparisons`,
+      title: `${COMPANY.name} - Engineering Guides & Comparisons`,
       home_page_url: `${SITE_URL}/blog`,
       feed_url: `${SITE_URL}/blog/index.json`,
       language: "en-IN",

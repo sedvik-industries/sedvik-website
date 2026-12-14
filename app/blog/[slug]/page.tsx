@@ -125,7 +125,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-50 dark:bg-[#111827] border border-slate-200 dark:border-[#1F2937] p-4">
               <div>
                 <div className="text-sm font-semibold text-slate-900 dark:text-white">
-                  {post.author.name} — {post.author.role}
+                  {post.author.name} - {post.author.role}
                 </div>
                 <div className="text-xs text-slate-600 dark:text-gray-400 mt-0.5">
                   {post.author.credentials}

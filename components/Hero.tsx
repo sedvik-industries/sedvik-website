@@ -18,7 +18,7 @@ export default function Hero() {
       className="relative min-h-screen flex flex-col overflow-hidden"
       aria-label="Hero"
     >
-      {/* Factory photo background — priority LCP image with explicit sizes */}
+      {/* Factory photo background - priority LCP image with explicit sizes */}
       <div className="absolute inset-0">
         <Image
           src="/factory.jpg"
@@ -44,7 +44,7 @@ export default function Hero() {
         />
       </div>
 
-      {/* Content — painted immediately (no opacity:0 delay hurting LCP) */}
+      {/* Content - painted immediately (no opacity:0 delay hurting LCP) */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 flex-1 flex flex-col justify-center">
         <div className="flex items-center gap-3 mb-6">
           <span className="block w-8 h-px bg-blue-500" aria-hidden="true" />
@@ -61,7 +61,7 @@ export default function Hero() {
             INDUSTRIES
           </span>
           <span className="sr-only">
-            {" "}— Precision Roll Forming Machine Manufacturers &amp; Custom Cold-Formed Metal Sections in Bangalore, India
+            {" "}- Precision Roll Forming Machine Manufacturers &amp; Custom Cold-Formed Metal Sections in Bangalore, India
           </span>
         </h1>
 
